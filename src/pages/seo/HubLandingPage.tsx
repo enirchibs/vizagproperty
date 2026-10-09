@@ -5,8 +5,7 @@ import { Property } from '../../types';
 import { CategorySiloBar } from '../../components/CategorySiloBar';
 import { PropertyCard } from '../../components/PropertyCard';
 import { SEOHead } from '../../components/SEOHead';
-import { sortPropertiesGlobalPreference, PUBLIC_LISTING_FIELDS } from '../../lib/searchFilters';
-import { FALLBACK_VERIFIED_PROPERTIES } from '../../data/fallbackProperties';
+import { sortPropertiesGlobalPreference } from '../../lib/searchFilters';
 import { openWhatsApp } from '../../lib/whatsapp';
 import { Building2, ArrowRight, MessageCircle, Phone } from 'lucide-react';
 import { VIZAG_PROPERTY_PHONE_WITH_CODE } from '../../config/contact';
@@ -294,10 +293,10 @@ export function HubLandingPage() {
       try {
         let query = supabase
           .from('properties')
-          .select(PUBLIC_LISTING_FIELDS)
+          .select('*, localities!inner(name, slug, city)')
           .eq('status', 'approved')
           .order('created_at', { ascending: false })
-          .limit(20);
+          .limit(40);
 
         if (config.categoryFilter === 'plot') {
           query = query.or('property_type.eq.plot_land,category.eq.plot');
@@ -316,22 +315,26 @@ export function HubLandingPage() {
         const { data, error } = await query;
         if (error) throw error;
         
-        let fetchedProps: Property[] = (data as unknown as Property[]) || [];
-        if (fetchedProps.length === 0) {
-          fetchedProps = FALLBACK_VERIFIED_PROPERTIES;
+        let fetchedProps = data || [];
+        if (fetchedProps.length < 4) {
+          const { data: fallbackData } = await supabase
+            .from('properties')
+            .select('*, localities!inner(name, slug, city)')
+            .eq('status', 'approved')
+            .limit(20);
+          fetchedProps = fallbackData || [];
         }
 
         setProperties(sortPropertiesGlobalPreference(fetchedProps));
       } catch (err) {
         console.error('Hub load error:', err);
-        setProperties(sortPropertiesGlobalPreference(FALLBACK_VERIFIED_PROPERTIES));
       } finally {
         setLoading(false);
       }
     }
 
     loadHubData();
-  }, [config.categoryFilter, config.listingTypeFilter]);
+  }, [config]);
 
   const schema = [
     {

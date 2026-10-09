@@ -4,20 +4,17 @@ import { supabase } from '../lib/supabase'
 import { Property } from '../types'
 import { WhatsAppButton } from '../components/WhatsAppButton'
 import { openWhatsApp, getWhatsAppLink } from '../lib/whatsapp'
-import { FALLBACK_VERIFIED_PROPERTIES } from '../data/fallbackProperties'
 import { SEOHead } from '../components/SEOHead'
 
-import { PUBLIC_LISTING_FIELDS } from '../lib/searchFilters'
-
-export default function MadhurawadaPage() {
+export function MadhurawadaPage() {
   const [properties, setProperties] = useState<Property[]>([])
   const [loading, setLoading] = useState(true)
 
   useEffect(() => {
-    document.title = 'Flats & Plots in Madhurawada Vizag | Real Estate Properties'
+    document.title = 'Property in Madhurawada Vizag | Flats, Villas & Plots for Sale'
     const metaDescription = document.querySelector('meta[name="description"]')
     if (metaDescription) {
-      metaDescription.setAttribute('content', 'Explore 2 & 3 BHK flats, villas, and VMRDA approved plots for sale in Madhurawada, Visakhapatnam. Near IT SEZ & Gitam College.')
+      metaDescription.setAttribute('content', 'Find verified flats, villas and plots for sale & rent in Madhurawada, Vizag. AI-powered property search with transparent pricing.')
     }
 
     loadMadhurawadaProperties()
@@ -27,17 +24,15 @@ export default function MadhurawadaPage() {
     try {
       const { data, error } = await supabase
         .from('properties')
-        .select(PUBLIC_LISTING_FIELDS)
+        .select('*, localities!inner(name, slug, city)')
+        .eq('localities.city', 'Visakhapatnam')
         .eq('status', 'approved')
         .order('created_at', { ascending: false })
-        .limit(20)
+        .limit(50)
 
       if (error) throw error
-      const fetchedList = data && data.length > 0 ? data : FALLBACK_VERIFIED_PROPERTIES
-      setProperties(fetchedList)
+      setProperties(data || [])
     } catch (error) {
-      console.error('Error in loadMadhurawadaProperties:', error)
-      setProperties(FALLBACK_VERIFIED_PROPERTIES)
     } finally {
       setLoading(false)
     }
@@ -409,5 +404,3 @@ export default function MadhurawadaPage() {
     </div>
   )
 }
-
-export { MadhurawadaPage }

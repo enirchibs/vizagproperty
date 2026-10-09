@@ -5,8 +5,7 @@ import { Property } from '../../types';
 import { PropertyCard } from '../../components/PropertyCard';
 import { SEOHead } from '../../components/SEOHead';
 import { LocalitySiloBar } from '../../components/LocalitySiloBar';
-import { sortPropertiesGlobalPreference, PUBLIC_LISTING_FIELDS } from '../../lib/searchFilters';
-import { FALLBACK_VERIFIED_PROPERTIES } from '../../data/fallbackProperties';
+import { sortPropertiesGlobalPreference } from '../../lib/searchFilters';
 import { openWhatsApp } from '../../lib/whatsapp';
 import { MapPin, MessageCircle } from 'lucide-react';
 
@@ -212,28 +211,33 @@ export function LocalityHubPage() {
       try {
         const { data, error } = await supabase
           .from('properties')
-          .select(PUBLIC_LISTING_FIELDS)
+          .select('*, localities!inner(name, slug, city)')
+          .ilike('localities.name', `%${info.name}%`)
           .eq('status', 'approved')
-          .limit(20);
+          .limit(40);
 
         if (error) throw error;
         
-        let fetchedProps: Property[] = (data as unknown as Property[]) || [];
-        if (fetchedProps.length === 0) {
-          fetchedProps = FALLBACK_VERIFIED_PROPERTIES;
+        let fetchedProps = data || [];
+        if (fetchedProps.length < 3) {
+          const { data: fallbackData } = await supabase
+            .from('properties')
+            .select('*, localities!inner(name, slug, city)')
+            .eq('status', 'approved')
+            .limit(20);
+          fetchedProps = fallbackData || [];
         }
 
         setProperties(sortPropertiesGlobalPreference(fetchedProps, undefined, info.name));
       } catch (err) {
         console.error('Locality load error:', err);
-        setProperties(sortPropertiesGlobalPreference(FALLBACK_VERIFIED_PROPERTIES, undefined, info.name));
       } finally {
         setLoading(false);
       }
     }
 
     loadLocalityProperties();
-  }, [slug, info.name]);
+  }, [info.name, slug]);
 
   const filteredProperties = properties.filter(p => {
     if (selectedTab === 'all') return true;

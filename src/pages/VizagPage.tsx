@@ -3,16 +3,13 @@ import { Home, TrendingUp, MapPin, DollarSign, Building2, Landmark, CheckCircle,
 import { supabase } from '../lib/supabase'
 import { Property } from '../types'
 import { WhatsAppButton } from '../components/WhatsAppButton'
-import { FALLBACK_VERIFIED_PROPERTIES } from '../data/fallbackProperties'
 
-import { PUBLIC_LISTING_FIELDS } from '../lib/searchFilters'
-
-export default function VizagPage() {
+export function VizagPage() {
   const [properties, setProperties] = useState<Property[]>([])
   const [loading, setLoading] = useState(true)
 
   useEffect(() => {
-    document.title = 'Real Estate in Vizag | Properties for Sale & Rent in Visakhapatnam'
+    document.title = 'Vizag Property – Flats, Villas & Plots for Sale in Visakhapatnam'
     const metaDescription = document.querySelector('meta[name="description"]')
     if (metaDescription) {
       metaDescription.setAttribute('content', 'Explore verified flats, villas and plots for sale & rent in Vizag. AI-powered search, fair pricing insights & WhatsApp support.')
@@ -25,16 +22,15 @@ export default function VizagPage() {
     try {
       const { data, error } = await supabase
         .from('properties')
-        .select(PUBLIC_LISTING_FIELDS)
+        .select('*, localities!inner(name, slug, city)')
+        .eq('localities.city', 'Visakhapatnam')
         .eq('status', 'approved')
         .order('created_at', { ascending: false })
-        .limit(20)
+        .limit(50)
 
       if (error) throw error
-      setProperties(data && data.length > 0 ? data : FALLBACK_VERIFIED_PROPERTIES)
+      setProperties(data || [])
     } catch (error) {
-      console.error('Error in loadVizagProperties:', error)
-      setProperties(FALLBACK_VERIFIED_PROPERTIES)
     } finally {
       setLoading(false)
     }
@@ -369,5 +365,3 @@ export default function VizagPage() {
     </div>
   )
 }
-
-export { VizagPage }

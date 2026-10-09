@@ -5,8 +5,6 @@ import { PropertyCard } from '../../components/PropertyCard';
 import { SEOHead } from '../../components/SEOHead';
 import { ShieldCheck, Search, HelpCircle, MessageCircle, Building2 } from 'lucide-react';
 import { openWhatsApp } from '../../lib/whatsapp';
-import { FALLBACK_VERIFIED_PROPERTIES } from '../../data/fallbackProperties';
-import { PUBLIC_LISTING_FIELDS } from '../../lib/searchFilters';
 
 export function RERAAuthorityPage() {
   const [projects, setProjects] = useState<Property[]>([]);
@@ -22,13 +20,12 @@ export function RERAAuthorityPage() {
       try {
         const { data } = await supabase
           .from('properties')
-          .select(PUBLIC_LISTING_FIELDS)
+          .select('*, localities!inner(name, slug, city)')
           .eq('status', 'approved')
-          .limit(20);
-        setProjects(data && data.length > 0 ? data : FALLBACK_VERIFIED_PROPERTIES);
+          .limit(24);
+        setProjects(data || []);
       } catch (err) {
         console.error(err);
-        setProjects(FALLBACK_VERIFIED_PROPERTIES);
       } finally {
         setLoading(false);
       }

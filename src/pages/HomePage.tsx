@@ -14,9 +14,7 @@ import { SponsoredBanners } from '../components/SponsoredBanners'
 import { SeoKeywordsSection } from '../components/SeoKeywordsSection'
 
 import { PropertyCard } from '../components/PropertyCard'
-import { sortPropertiesGlobalPreference, PUBLIC_LISTING_FIELDS } from '../lib/searchFilters'
-import { trackCallOrWhatsAppLead } from '../lib/callTracker'
-import { FALLBACK_VERIFIED_PROPERTIES } from '../data/fallbackProperties'
+import { sortPropertiesGlobalPreference } from '../lib/searchFilters'
 
 export function HomePage() {
   const [latestProperties, setLatestProperties] = useState<Property[]>([])
@@ -27,23 +25,22 @@ export function HomePage() {
     loadLatestProperties()
   }, [])
 
+
+
   const loadLatestProperties = async () => {
     setLoading(true)
     try {
       const { data, error } = await supabase
         .from('properties')
-        .select(PUBLIC_LISTING_FIELDS)
+        .select('*, localities!inner(name, slug, city)')
         .eq('status', 'approved')
         .order('created_at', { ascending: false })
-        .limit(12)
+        .limit(20)
 
-      if (error || !data || data.length === 0) {
-        setLatestProperties(sortPropertiesGlobalPreference(FALLBACK_VERIFIED_PROPERTIES, undefined, 'visakhapatnam'))
-      } else {
-        setLatestProperties(sortPropertiesGlobalPreference(data, undefined, 'visakhapatnam'))
-      }
+      if (error) throw error
+      setLatestProperties(sortPropertiesGlobalPreference(data || [], undefined, 'visakhapatnam'))
     } catch (err) {
-      setLatestProperties(sortPropertiesGlobalPreference(FALLBACK_VERIFIED_PROPERTIES, undefined, 'visakhapatnam'))
+      console.error('Error loading latest properties:', err)
     } finally {
       setLoading(false)
     }
@@ -89,106 +86,39 @@ export function HomePage() {
         className="relative flex flex-col justify-center items-center text-white px-4 pt-8 md:pt-12 pb-10 md:pb-14 bg-cover bg-center overflow-hidden"
         style={{ backgroundImage: `url('/vizag_beach_kailasagiri.png')` }}
       >
-        <div className="absolute inset-0 bg-gradient-to-b from-slate-950/90 via-slate-950/80 to-slate-950/95 z-0 backdrop-blur-[2px]"></div>
+        <div className="absolute inset-0 bg-slate-950/75 z-0 backdrop-blur-[2px]"></div>
 
         {/* Animated ambient glow spheres */}
-        <div className="absolute -top-20 -left-20 w-80 h-80 bg-sky-500/30 rounded-full blur-3xl animate-pulse pointer-events-none"></div>
-        <div className="absolute -bottom-20 -right-20 w-80 h-80 bg-amber-500/30 rounded-full blur-3xl animate-pulse pointer-events-none" style={{ animationDelay: '1.5s' }}></div>
+        <div className="absolute -top-20 -left-20 w-80 h-80 bg-sky-500/20 rounded-full blur-3xl animate-pulse pointer-events-none"></div>
+        <div className="absolute -bottom-20 -right-20 w-80 h-80 bg-amber-500/20 rounded-full blur-3xl animate-pulse pointer-events-none" style={{ animationDelay: '1.5s' }}></div>
 
         <div className="relative z-10 w-full max-w-6xl mx-auto flex flex-col items-center text-center space-y-3">
           
-          {/* Professional Red Background Call Button for 7207550499 with White Text */}
+          {/* Pulsing Shrink & Expand Call Badge for 7207550499 */}
           <a
             href="tel:7207550499"
-            onClick={() => {
-              trackCallOrWhatsAppLead({
-                property_title: 'Hero Banner Direct Call Button',
-                target_phone: '7207550499',
-                contact_type: 'call',
-                source: 'homepage_hero'
-              })
-            }}
-            className="inline-flex items-center gap-2 bg-red-600 hover:bg-red-700 text-white font-extrabold px-6 py-2.5 rounded-full shadow-lg border border-red-500 text-xs md:text-sm transition-all duration-300 hover:scale-105 group cursor-pointer"
+            className="inline-flex items-center gap-2 bg-gradient-to-r from-emerald-600 via-teal-600 to-emerald-600 text-white font-extrabold px-5 py-2 rounded-full shadow-xl border border-emerald-400/50 text-xs md:text-sm animate-pulse hover:scale-110 transition-all duration-700 transform hover:-translate-y-0.5 group cursor-pointer"
           >
-            <Phone className="w-4 h-4 text-white fill-current group-hover:rotate-12 transition-transform" />
-            <span className="uppercase tracking-wider text-white font-extrabold">Call Now:</span>
-            <span className="tracking-wider font-black text-white text-sm md:text-base underline underline-offset-2">7207550499</span>
+            <span className="relative flex h-3 w-3">
+              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-amber-400 opacity-75"></span>
+              <span className="relative inline-flex rounded-full h-3 w-3 bg-amber-400"></span>
+            </span>
+            <Phone className="w-4 h-4 text-amber-300 group-hover:rotate-12 transition-transform" />
+            <span>Call Now:</span>
+            <span className="tracking-wider font-black text-yellow-300 underline">7207550499</span>
           </a>
 
-          {/* Small Clickable Banners Beside / Above Title */}
-          <div className="flex flex-wrap justify-center items-center gap-2 max-w-4xl py-1.5">
-            <a
-              href="/vmrda-approved-plots-vizag"
-              className="relative group inline-flex items-center gap-1.5 px-4 py-1.5 bg-amber-400 hover:bg-amber-300 text-slate-950 font-black text-xs md:text-sm rounded-full shadow-md border border-amber-300 animate-pulse hover:scale-105 transition-all cursor-pointer"
-            >
-              <span className="relative flex h-2 w-2">
-                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-red-600 opacity-75"></span>
-                <span className="relative inline-flex rounded-full h-2 w-2 bg-red-600"></span>
-              </span>
-              <span className="tracking-wide">🔥 VMRDA LP Search</span>
-            </a>
-
-            <a
-              href="/flats-for-sale-in-vizag"
-              className="inline-flex items-center gap-1.5 px-4 py-1.5 bg-blue-600 hover:bg-blue-500 text-white font-bold text-xs md:text-sm rounded-full shadow-sm border border-blue-400/40 hover:scale-105 transition-all cursor-pointer"
-            >
-              <span>⚡ Verified Flats</span>
-            </a>
-
-            <a
-              href="/villas-in-vizag"
-              className="inline-flex items-center gap-1.5 px-4 py-1.5 bg-purple-600 hover:bg-purple-500 text-white font-bold text-xs md:text-sm rounded-full shadow-sm border border-purple-400/40 hover:scale-105 transition-all cursor-pointer"
-            >
-              <span>🏰 Luxury Villas</span>
-            </a>
-
-            <a
-              href="/legal-verification"
-              className="inline-flex items-center gap-1.5 px-4 py-1.5 bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs md:text-sm rounded-full shadow-sm border border-emerald-400/40 hover:scale-105 transition-all cursor-pointer"
-            >
-              <span>🛡️ 100% Legal Clear</span>
-            </a>
+          {/* Shrink and Expand Breathing Title */}
+          <div className="animate-pulse duration-1000">
+            <h1 className="text-3xl md:text-5xl lg:text-6xl font-extrabold text-white leading-tight tracking-tight drop-shadow-xl transform hover:scale-105 transition-transform duration-500">
+              Find Your <span className="text-yellow-400 drop-shadow-md">Dream Property</span> <br className="md:hidden" />
+              <span className="text-teal-400 drop-shadow-md">in Vizag</span>
+            </h1>
           </div>
 
-          {/* Main Title Container */}
-          <div className="flex flex-col md:flex-row items-center justify-center gap-3 w-full my-1">
-            {/* Left Side VMRDA Banner Badge on Desktop with Subtle Pulse */}
-            <a
-              href="/vmrda-approved-plots-vizag"
-              className="hidden lg:inline-flex items-center gap-2 px-4 py-2 bg-amber-400 hover:bg-amber-300 text-slate-950 font-black text-xs rounded-xl shadow-md border border-amber-300 animate-pulse hover:scale-105 transition-transform cursor-pointer whitespace-nowrap"
-            >
-              <span className="relative flex h-2 w-2">
-                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-red-600 opacity-75"></span>
-                <span className="relative inline-flex rounded-full h-2 w-2 bg-red-600"></span>
-              </span>
-              <span>🔥 VMRDA LP Plots</span>
-            </a>
-
-            {/* Clean Professional Title */}
-            <div>
-              <h1 className="text-3xl md:text-5xl lg:text-6xl font-black text-white leading-tight tracking-tight drop-shadow-[0_4px_16px_rgba(0,0,0,0.9)]">
-                Find Your <span className="text-amber-300 drop-shadow-[0_4px_16px_rgba(245,158,11,0.9)]">Dream Property</span> <br className="md:hidden" />
-                <span className="text-cyan-300 drop-shadow-[0_4px_16px_rgba(6,182,212,0.9)]">in Vizag</span>
-              </h1>
-            </div>
-
-            {/* Right Side Red Call Button Badge on Desktop */}
-            <a
-              href="tel:7207550499"
-              className="hidden lg:inline-flex items-center gap-2 px-4 py-2 bg-red-600 hover:bg-red-700 text-white font-extrabold text-xs rounded-xl shadow-md border border-red-500 hover:scale-105 transition-transform cursor-pointer whitespace-nowrap"
-            >
-              <Phone className="w-3.5 h-3.5 text-white fill-current" />
-              <span>Call 7207550499</span>
-            </a>
-          </div>
-
-          <div className="bg-slate-900/90 backdrop-blur-md px-4 py-1.5 rounded-full border border-amber-400/40 shadow-lg my-1">
-            <p className="text-xs md:text-sm text-yellow-300 font-extrabold tracking-wide flex flex-wrap justify-center gap-x-3 gap-y-1">
-              <span>Visakhapatnam Real Estate</span>
-              <span>•</span>
-              <span>Top 100% Verified Properties for Sale</span>
-            </p>
-          </div>
+          <p className="text-sm md:text-lg text-gray-200 font-semibold max-w-3xl flex flex-wrap justify-center gap-x-4 gap-y-1">
+            <span>Visakhapatnam Real Estate • Top Verified Properties for Sale</span>
+          </p>
 
           <div className="flex flex-wrap justify-center items-center gap-2.5 text-xs md:text-sm text-gray-200 font-medium pt-1">
             <span className="flex items-center gap-1.5 bg-white/10 backdrop-blur-md px-3 py-1 rounded-full border border-white/20 shadow-sm">
