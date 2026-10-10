@@ -33,3 +33,4 @@ Thumbs.db
 *.sw?
 backups/
 .wrangler/
+scratch/
