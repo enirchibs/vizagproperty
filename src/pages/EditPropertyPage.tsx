@@ -4,6 +4,7 @@ import { useAuth } from '../contexts/AuthContext'
 import { supabase } from '../lib/supabase'
 import { Home, Upload, X, ArrowLeft } from 'lucide-react'
 import { VizagLocality, Property } from '../types'
+import { compressImage, extensionFor } from '../lib/imageCompression'
 
 export function EditPropertyPage() {
   const { id } = useParams()
@@ -205,13 +206,14 @@ export function EditPropertyPage() {
     try {
       const uploadedUrls: string[] = []
 
-      for (const file of selectedFiles) {
-        const fileExt = file.name.split('.').pop()
+      for (const original of selectedFiles) {
+        const file = await compressImage(original)
+        const fileExt = extensionFor(file)
         const fileName = `${Math.random().toString(36).substring(2)}-${Date.now()}.${fileExt}`
 
         const { error: uploadError } = await supabase.storage
           .from('property-images')
-          .upload(fileName, file)
+          .upload(fileName, file, { cacheControl: '31536000', contentType: file.type || 'image/jpeg' })
 
         if (uploadError) throw uploadError
 

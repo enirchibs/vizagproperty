@@ -5,6 +5,7 @@ import { Home, Upload, X, Camera, MessageCircle } from 'lucide-react'
 import { VizagLocality, PropertyCategory, ResidentialPropertyType, CommercialPropertyType, PropertyType, ListingType } from '../types'
 import { AuthGuard } from '../components/AuthGuard'
 import { openWhatsApp } from '../lib/whatsapp'
+import { compressImage, extensionFor } from '../lib/imageCompression'
 
 interface PropertyDetails {
   [key: string]: string
@@ -295,20 +296,21 @@ export function AddPropertyPage() {
     const uploadedUrls: string[] = []
 
     try {
-      for (const file of selectedFiles) {
-        const fileExt = (file.name.split('.').pop() || 'jpg').toLowerCase()
+      for (const original of selectedFiles) {
+        const file = await compressImage(original)
+        const fileExt = extensionFor(file)
         const fileName = `${user!.id}/${Date.now()}-${Math.random().toString(36).substring(7)}.${fileExt}`
 
         const { error: uploadError } = await supabase.storage
           .from('property-images')
           .upload(fileName, file, {
             upsert: false,
-            cacheControl: '3600',
+            cacheControl: '31536000',
             contentType: file.type || 'image/jpeg'
           })
 
         if (uploadError) {
-          throw new Error(`Upload failed for ${file.name}: ${uploadError.message} (${(uploadError as any).statusCode || 'unknown status'})`)
+          throw new Error(`Upload failed for ${original.name}: ${uploadError.message} (${(uploadError as any).statusCode || 'unknown status'})`)
         }
 
         const { data: { publicUrl } } = supabase.storage
