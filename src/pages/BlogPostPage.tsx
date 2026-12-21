@@ -4,6 +4,8 @@ import { supabase } from '../lib/supabase';
 import ReactMarkdown from 'react-markdown';
 import { Calendar, Clock, ArrowLeft, User, Tag } from 'lucide-react';
 import { SEOHead } from '../components/SEOHead';
+import { isHiddenBlogSlug } from '../lib/hiddenBlogPosts';
+import { NotFoundPage } from './NotFoundPage';
 import { AdSenseInArticle } from '../components/AdSenseInArticle';
 import { AdSenseStickySidebar } from '../components/AdSenseStickySidebar';
 import { injectInternalLinks } from '../utils/seo/autoLinker';
@@ -35,6 +37,11 @@ export function BlogPostPage() {
   useEffect(() => {
     async function fetchBlog() {
       if (!slug) return;
+      if (isHiddenBlogSlug(slug)) {
+        setError('Blog not found');
+        setLoading(false);
+        return;
+      }
       
       try {
         const { data, error } = await supabase
@@ -67,6 +74,10 @@ export function BlogPostPage() {
         <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-primary-600"></div>
       </div>
     );
+  }
+
+  if (isHiddenBlogSlug(slug)) {
+    return <NotFoundPage />;
   }
 
   if (error || !blog) {

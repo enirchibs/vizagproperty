@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react';
 import { supabase } from '../lib/supabase';
+import { HIDDEN_BLOG_SLUGS_FILTER } from '../lib/hiddenBlogPosts';
 import { ArrowRight, Clock, User } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
@@ -26,6 +27,7 @@ export function HomeBlogSection() {
           .from('blog_posts')
           .select('id, title, slug, excerpt, og_image, author_name, reading_time_min, published_at, category')
           .eq('published', true)
+          .not('slug', 'in', HIDDEN_BLOG_SLUGS_FILTER)
           .order('published_at', { ascending: false })
           .limit(3);
 

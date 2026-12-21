@@ -46,7 +46,8 @@ const urls = STATIC.map(p => ({ loc: BASE + p, lastmod: day() }));
 const props = await rows('properties?select=id,updated_at,created_at&status=eq.approved');
 props.forEach(p => urls.push({ loc: `${BASE}/property/${p.id}`, lastmod: day(p.updated_at || p.created_at) }));
 
-const posts = await rows('blog_posts?select=slug,updated_at,created_at&published=eq.true');
+const hidden = new Set(JSON.parse(fs.readFileSync(path.join(root, 'src', 'data', 'hiddenBlogSlugs.json'), 'utf8')));
+const posts = (await rows('blog_posts?select=slug,updated_at,created_at&published=eq.true')).filter(p => !hidden.has(p.slug));
 posts.forEach(p => urls.push({ loc: `${BASE}/blog/${encodeURIComponent(p.slug)}`, lastmod: day(p.updated_at || p.created_at) }));
 
 const xml = `<?xml version="1.0" encoding="UTF-8"?>
