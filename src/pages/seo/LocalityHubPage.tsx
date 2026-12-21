@@ -27,8 +27,8 @@ const LOCALITY_DATA: Record<string, LocalityDetails> = {
     keywords: 'madhurawada property, flats for sale in madhurawada vizag, plots for sale in madhurawada, madhurawada real estate',
     avgPriceSqFt: '₹4,500 - ₹6,500 / sq.ft.',
     topHighlights: ['Hill No. 3 IT SEZ & Tech Parks', 'ACA-VDCA Cricket Stadium', 'CBIT & Engineering Colleges', 'Direct Beach Road Connectivity'],
-    description: 'Madhurawada is Visakhapatnam’s primary IT and residential growth hub. Known for its elevated topography, lush green surrounding hills, and high concentration of tech professionals, Madhurawada offers exceptional capital appreciation.',
-    priceTrends: '15.4% appreciation over the last 3 years due to IT expansion and coastal corridor demand.'
+    description: 'Madhurawada is Visakhapatnam’s primary IT and residential growth hub. Known for its elevated topography, lush green surrounding hills, and high concentration of tech professionals, Madhurawada is one of the most sought-after areas for IT employees.',
+    priceTrends: 'Demand from IT companies in the IT SEZ, and proposed data centres nearby, could push prices up.'
   },
   'yendada': {
     name: 'Yendada',
@@ -38,7 +38,7 @@ const LOCALITY_DATA: Record<string, LocalityDetails> = {
     avgPriceSqFt: '₹5,800 - ₹8,200 / sq.ft.',
     topHighlights: ['Proximity to GITAM University', 'DSNLU Law University', '5 Minutes to Rushikonda Beach', 'High-End Luxury Townships'],
     description: 'Yendada stands out as one of Vizag’s premier high-end residential corridors. Nestled between Madhurawada and MVP Colony, Yendada is famous for luxury sea-view apartments, gated villas, and elite educational institutions.',
-    priceTrends: '18.2% appreciation over the last 3 years driven by luxury gated community developments.'
+    priceTrends: 'Gated communities close to the IT hill and the beach road keep demand steady.'
   },
   'rushikonda': {
     name: 'Rushikonda',
@@ -48,7 +48,7 @@ const LOCALITY_DATA: Record<string, LocalityDetails> = {
     avgPriceSqFt: '₹6,500 - ₹9,500 / sq.ft.',
     topHighlights: ['Blue Flag Rushikonda Beach', 'IT SEZ Hill No. 1, 2 & 3', 'Luxury Resort Corridors', 'Panoramic Ocean Views'],
     description: 'Rushikonda is Vizag’s flagship coastal & technology hub. Known globally for its pristine Blue Flag beach and IT SEZ hilltops, property in Rushikonda commands premium rental yields from tech executives and tourism operators.',
-    priceTrends: '20.1% appreciation over the last 3 years with ultra-strong demand for sea-facing units.'
+    priceTrends: 'IT hill offices and sea-facing homes on the beach road keep demand strong.'
   },
   'pm-palem': {
     name: 'PM Palem',
@@ -58,7 +58,7 @@ const LOCALITY_DATA: Record<string, LocalityDetails> = {
     avgPriceSqFt: '₹4,000 - ₹5,800 / sq.ft.',
     topHighlights: ['Adjacent to International Cricket Stadium', 'Sanketika Engineering College', 'Excellent Bus & Highway Connectivity', 'Peaceful Residential Enclaves'],
     description: 'PM Palem (Pothinamallayya Palem) is a highly desirable residential hub offering affordable to mid-segment housing. Its proximity to National Highway 16 and Madhurawada makes it ideal for families and working professionals.',
-    priceTrends: '14.1% appreciation with steady rental demand from college students and IT staff.'
+    priceTrends: 'Students and IT staff keep rental demand steady.'
   },
   'gajuwaka': {
     name: 'Gajuwaka',
@@ -68,7 +68,7 @@ const LOCALITY_DATA: Record<string, LocalityDetails> = {
     avgPriceSqFt: '₹3,800 - ₹5,500 / sq.ft.',
     topHighlights: ['Vizag Steel Plant (RINL) Corridor', 'Autonagar Industrial Hub', 'Duvvada Railway Station Proximity', 'Bustling Commercial Marketplaces'],
     description: 'Gajuwaka is South India’s largest industrial hub, home to major manufacturing plants, steel industries, and commercial centers. Property in Gajuwaka enjoys continuous rental demand from industrial workforce personnel.',
-    priceTrends: '11.8% consistent annual capital growth with high commercial rental yields.'
+    priceTrends: 'Jobs at Vizag Steel Plant, the port and nearby industries support demand for homes and shops.'
   },
   'mvp-colony': {
     name: 'MVP Colony',
@@ -78,7 +78,7 @@ const LOCALITY_DATA: Record<string, LocalityDetails> = {
     avgPriceSqFt: '₹7,000 - ₹10,500 / sq.ft.',
     topHighlights: ['Asia’s Largest Planned Residential Colony', 'Tenneti Park & Beach Road', 'Top Hospitals & Shopping Malls', 'Established Civic Infrastructure'],
     description: 'MVP Colony is Visakhapatnam’s most prestigious and established residential enclave. With tree-lined avenues, top healthcare facilities, premium schools, and beach road proximity, property in MVP Colony retains elite market value.',
-    priceTrends: '12.5% steady value appreciation with premium resale liquidity.'
+    priceTrends: 'A central, established area with little new land, so resale demand stays strong.'
   },
   'kommadi': {
     name: 'Kommadi',
@@ -88,7 +88,7 @@ const LOCALITY_DATA: Record<string, LocalityDetails> = {
     avgPriceSqFt: '₹3,500 - ₹5,000 / sq.ft.',
     topHighlights: ['Rapidly Developing Educational Hub', 'Direct NH16 Highway Access', 'Affordable Land & Layout Prices', 'Proximity to IT Expansion Zone'],
     description: 'Kommadi is one of Vizag’s fastest-growing affordable residential corridors located immediately north of Madhurawada. It is an investment hot-spot for open layout plots and upcoming gated apartment complexes.',
-    priceTrends: '16.7% appreciation over 3 years driven by plot layout developments.'
+    priceTrends: 'New plot layouts close to the IT corridor are drawing buyers.'
   },
   'seethammadhara': {
     name: 'Seethammadhara',
@@ -98,7 +98,7 @@ const LOCALITY_DATA: Record<string, LocalityDetails> = {
     avgPriceSqFt: '₹6,200 - ₹8,800 / sq.ft.',
     topHighlights: ['Prime Central Vizag Location', 'Top Schools & Specialty Hospitals', 'HB Colony & Maddilapalem Proximity', 'High Resale & Rental Liquidity'],
     description: 'Seethammadhara is a highly coveted central residential neighborhood in Visakhapatnam. Offering quiet green residential streets alongside top commercial centers, property here commands premium appreciation.',
-    priceTrends: '13.2% annual growth with strong demand for 3 BHK luxury apartments.'
+    priceTrends: 'Central location with established schools and hospitals keeps demand for larger flats steady.'
   },
   'bheemili': {
     name: 'Bheemili',
@@ -108,7 +108,7 @@ const LOCALITY_DATA: Record<string, LocalityDetails> = {
     avgPriceSqFt: '₹3,200 - ₹5,500 / sq.ft.',
     topHighlights: ['Historic Beachfront Heritage Town', 'Scenic Vizag-Bheemili Beach Road', 'Bhogapuram Airport Corridor Access', 'Rapid Coastal Tourism Growth'],
     description: 'Bheemili (Bheemunipatnam) is a historic coastal enclave undergoing dramatic infrastructure expansion. Located along the world-famous Vizag Beach Road, Bheemili land and plot developments offer huge long-term upside.',
-    priceTrends: '22.4% appreciation over 3 years due to Beach Road widening and airport proximity.'
+    priceTrends: 'Beach road widening and the new airport could raise demand here.'
   },
   'bheemunipatnam': {
     name: 'Bheemunipatnam',
@@ -118,7 +118,7 @@ const LOCALITY_DATA: Record<string, LocalityDetails> = {
     avgPriceSqFt: '₹3,200 - ₹5,500 / sq.ft.',
     topHighlights: ['Beach Highway Corridor', 'High Plot Capital Growth', 'VMRDA Approved Layout Townships', 'Serene Coastal Living'],
     description: 'Bheemunipatnam offers prime coastal real estate opportunities for open plot investors and holiday villa buyers looking for long-term appreciation in the VMRDA master plan region.',
-    priceTrends: '22.4% capital growth rate along the coastal highway corridor.'
+    priceTrends: 'The coastal highway corridor and the new airport could raise demand here.'
   },
   'pendurthi': {
     name: 'Pendurthi',
@@ -128,7 +128,7 @@ const LOCALITY_DATA: Record<string, LocalityDetails> = {
     avgPriceSqFt: '₹3,200 - ₹4,800 / sq.ft.',
     topHighlights: ['Pendurthi Junction & Railway Station', 'BRTS Road Corridor Connectivity', 'Affordable Mid-Segment Housing', 'Fast-Growing Residential Belt'],
     description: 'Pendurthi is a major residential and transit junction in western Visakhapatnam. With excellent BRTS bus corridor connectivity, Pendurthi offers affordable apartments and plot layouts for budget-conscious buyers.',
-    priceTrends: '13.8% steady capital growth driven by transit connectivity upgrades.'
+    priceTrends: 'Better road and rail connectivity is bringing more buyers.'
   },
   'tagarapuvalasa': {
     name: 'Tagarapuvalasa',
@@ -138,7 +138,7 @@ const LOCALITY_DATA: Record<string, LocalityDetails> = {
     avgPriceSqFt: '₹2,800 - ₹4,200 / sq.ft.',
     topHighlights: ['NH16 Kolkata Highway Frontage', 'Anandapuram Junction Proximity', 'Bhogapuram Airport Access Corridor', 'High Land Appreciation Yield'],
     description: 'Tagarapuvalasa is a strategic northern entrance corridor to Visakhapatnam along NH16. Popular for VMRDA approved open plots and gated residential layouts, Tagarapuvalasa offers exceptional multi-year ROI.',
-    priceTrends: '19.5% capital growth driven by airport corridor land acquisitions.'
+    priceTrends: 'Its position on the airport corridor could raise land demand.'
   },
   'duvvada': {
     name: 'Duvvada',
@@ -148,7 +148,7 @@ const LOCALITY_DATA: Record<string, LocalityDetails> = {
     avgPriceSqFt: '₹3,400 - ₹4,800 / sq.ft.',
     topHighlights: ['Duvvada Express Railway Station', 'Visakhapatnam Special Economic Zone (VSEZ)', 'Vignan Engineering University', 'Gajuwaka Industrial Proximity'],
     description: 'Duvvada is a thriving residential and transit hub anchored by Duvvada Railway Station and VSEZ IT/manufacturing zone. It provides high rental yields from railway, IT, and industrial employees.',
-    priceTrends: '12.9% consistent annual rental and capital growth.'
+    priceTrends: 'Industrial jobs, the railway station and Steel Plant access support steady demand.'
   },
   'visalakshi-nagar': {
     name: 'Visalakshi Nagar',
@@ -158,7 +158,7 @@ const LOCALITY_DATA: Record<string, LocalityDetails> = {
     avgPriceSqFt: '₹6,000 - ₹8,500 / sq.ft.',
     topHighlights: ['Kailasagiri Hilltop Ocean View', 'Health City Arilova Proximity', '5 Mins to Beach Road & Tenneti Park', 'Exclusive Upscale Residential Hillside'],
     description: 'Visalakshi Nagar is an upscale hilltop residential neighborhood overlooking the Bay of Bengal and Kailasagiri. Renowned for luxury sea-facing apartments and peaceful surroundings near Health City.',
-    priceTrends: '16.2% annual value growth with high luxury demand.'
+    priceTrends: 'Close to the beach road, with steady demand for premium homes.'
   },
   'bhogapuram': {
     name: 'Property in Bhogapuram',
@@ -166,9 +166,9 @@ const LOCALITY_DATA: Record<string, LocalityDetails> = {
     metaDesc: 'Buy open plots for sale in Bhogapuram, Vizag. Verified VMRDA & DTCP layouts near Bhogapuram International Airport & 6-lane beach expressway.',
     keywords: 'bhogapuram plots, property in bhogapuram vizag, land in bhogapuram, vmrda plots bhogapuram',
     avgPriceSqFt: '₹2,500 - ₹4,200 / sq.ft.',
-    topHighlights: ['Upcoming Bhogapuram International Airport', '6-Lane Beach Expressway', 'VMRDA Master Plan Megacity Zone', '25%+ Annual Land Appreciation'],
-    description: 'Bhogapuram is Andhra Pradesh’s top real estate investment corridor. Anchored by the greenfield Bhogapuram International Airport construction, land plots here offer explosive capital growth.',
-    priceTrends: '24.6% rapid appreciation year-over-year.'
+    topHighlights: ['Upcoming Bhogapuram International Airport', '6-Lane Beach Expressway', 'VMRDA Master Plan Megacity Zone'],
+    description: 'Bhogapuram is one of the fastest-changing areas around Visakhapatnam. Anchored by the greenfield Bhogapuram International Airport construction, which is drawing strong interest in land here.',
+    priceTrends: 'The new international airport is the main reason buyers are looking at land here.'
   }
 };
 
@@ -199,7 +199,7 @@ export function LocalityHubPage() {
     avgPriceSqFt: '₹3,500 - ₹6,500 / sq.ft.',
     topHighlights: ['Good Road Connectivity', 'Access to Schools & Hospitals', 'High Capital Growth Potential'],
     description: `${slug.charAt(0).toUpperCase() + slug.slice(1)} is a key growth neighborhood in Visakhapatnam offering strong potential for home buyers and real estate investors.`,
-    priceTrends: 'Steady annual capital appreciation with strong localized demand.'
+    priceTrends: 'Demand depends on local infrastructure and connectivity.'
   };
 
   const canonicalUrl = `https://vizagproperty.co.in/localities/${slug}`;
@@ -318,7 +318,7 @@ export function LocalityHubPage() {
               <span className="text-gray-300">Avg Apartment Rate:</span> <strong className="text-yellow-300">{info.avgPriceSqFt}</strong>
             </div>
             <div className="bg-white/10 backdrop-blur-md px-4 py-2 rounded-xl border border-white/20">
-              <span className="text-gray-300">3-Yr Capital Growth:</span> <strong className="text-emerald-300">{info.priceTrends}</strong>
+              <span className="text-gray-300">Demand outlook:</span> <strong className="text-emerald-300">{info.priceTrends}</strong>
             </div>
           </div>
         </div>
@@ -367,19 +367,19 @@ export function LocalityHubPage() {
                   <td className="py-3.5 px-4 font-bold text-gray-900">Apartments / Flats</td>
                   <td className="py-3.5 px-4 text-primary-700 font-bold">{info.avgPriceSqFt}</td>
                   <td className="py-3.5 px-4">₹12,000 - ₹28,000 / mo</td>
-                  <td className="py-3.5 px-4 text-emerald-600 font-bold">High Growth 📈</td>
+                  <td className="py-3.5 px-4 text-emerald-600 font-bold">Growth potential</td>
                 </tr>
                 <tr>
                   <td className="py-3.5 px-4 font-bold text-gray-900">Open Residential Plots</td>
                   <td className="py-3.5 px-4 text-primary-700 font-bold">₹25,000 - ₹65,000 / sq.yd</td>
                   <td className="py-3.5 px-4">Land Lease Opportunity</td>
-                  <td className="py-3.5 px-4 text-emerald-600 font-bold">18%+ Appreciation 📈</td>
+                  <td className="py-3.5 px-4 text-emerald-600 font-bold">Growth potential</td>
                 </tr>
                 <tr>
                   <td className="py-3.5 px-4 font-bold text-gray-900">Gated Villas</td>
                   <td className="py-3.5 px-4 text-primary-700 font-bold">₹1.2 Cr - ₹3.5 Cr</td>
                   <td className="py-3.5 px-4">₹40,000 - ₹75,000 / mo</td>
-                  <td className="py-3.5 px-4 text-emerald-600 font-bold">20%+ Appreciation 📈</td>
+                  <td className="py-3.5 px-4 text-emerald-600 font-bold">Growth potential</td>
                 </tr>
               </tbody>
             </table>
@@ -499,7 +499,7 @@ export function LocalityHubPage() {
                 💰 Property Prices & Rental Market in {info.name}
               </h3>
               <p className="text-sm text-gray-700 leading-relaxed">
-                Current <strong>property prices in {info.name}</strong> average <strong>{info.avgPriceSqFt}</strong>, with 3-year historical capital appreciation standing at <strong>{info.priceTrends}</strong>. High demand from IT employees and university faculty makes <strong>property for rent in {info.name}</strong> a steady monthly cash-flow generator.
+                Current <strong>property prices in {info.name}</strong> average <strong>{info.avgPriceSqFt}</strong>. {info.priceTrends} Prices vary a lot by project, so compare a few listings and check recent registration values before deciding.
               </p>
             </div>
           </div>

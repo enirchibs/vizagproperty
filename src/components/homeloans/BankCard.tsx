@@ -27,9 +27,6 @@ export function BankCard({ bank, onApply, onCompareToggle, isCompared = false }:
           </div>
           <div>
             <h3 className="text-xl font-bold text-gray-900 leading-tight mb-1">{bank.name}</h3>
-            <div className="flex items-center gap-1 bg-yellow-50 text-yellow-700 px-2 py-0.5 rounded-full text-xs font-bold w-fit">
-              ⭐ {bank.rating} / 5.0
-            </div>
           </div>
         </div>
 

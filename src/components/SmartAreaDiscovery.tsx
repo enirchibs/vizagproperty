@@ -60,7 +60,7 @@ export function SmartAreaDiscovery({ userWorkLocation, currentCity }: SmartAreaD
         average_price: 7500000,
         commute_hubs: { tech_parks: '5-15 min', airport: '45 min', downtown: '35 min' },
         lifestyle_score: 8.5,
-        appreciation_trend: 'Strong growth (12-15% annually)',
+        appreciation_trend: 'Strong demand from IT companies and new projects',
         insights_data: { hidden_gem: true, reason: 'Tech hub with great infrastructure' }
       },
       {
@@ -69,7 +69,7 @@ export function SmartAreaDiscovery({ userWorkLocation, currentCity }: SmartAreaD
         average_price: 6800000,
         commute_hubs: { tech_parks: '10-20 min', airport: '50 min', downtown: '30 min' },
         lifestyle_score: 8.0,
-        appreciation_trend: 'Steady growth (10-12% annually)',
+        appreciation_trend: 'Steady demand',
         insights_data: { hidden_gem: true, reason: 'Emerging area with upcoming metro' }
       },
       {
@@ -78,7 +78,7 @@ export function SmartAreaDiscovery({ userWorkLocation, currentCity }: SmartAreaD
         average_price: 5500000,
         commute_hubs: { tech_parks: '5-10 min', airport: '60 min', downtown: '40 min' },
         lifestyle_score: 7.5,
-        appreciation_trend: 'Moderate growth (8-10% annually)',
+        appreciation_trend: 'Moderate demand',
         insights_data: { hidden_gem: true, reason: 'Budget-friendly with IT presence' }
       }
     ]

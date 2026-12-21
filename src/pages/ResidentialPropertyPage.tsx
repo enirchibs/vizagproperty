@@ -23,7 +23,7 @@ export default function ResidentialPropertyPage() {
 
     const metaDescription = document.querySelector('meta[name="description"]')
     if (metaDescription) {
-      metaDescription.setAttribute('content', 'Buy residential property in Vizag with 150-180% appreciation. Explore vizag houses for sale, villas, colonies in Madhurawada, PM Palem, Yendada. Premium vizag real estate.')
+      metaDescription.setAttribute('content', 'Buy residential property in Vizag. Explore vizag houses for sale, villas, colonies in Madhurawada, PM Palem, Yendada. Premium vizag real estate.')
     }
 
     const faqSchema = {
@@ -211,20 +211,20 @@ export default function ResidentialPropertyPage() {
         <div className="max-w-7xl mx-auto">
           <div className="prose prose-lg max-w-none">
             <p className="text-gray-700 leading-relaxed text-lg">
-              Looking for <strong>residential property in Vizag</strong>? Visakhapatnam has emerged as a fast-growing residential hub offering diverse housing options including <strong>vizag flats for sale</strong>, villas, independent houses, and well-planned gated communities. <strong>Vizag real estate</strong> has witnessed exceptional growth driven by IT corridor expansion, port development, and world-class infrastructure projects. <strong>Vizag colony</strong> areas like MVP Colony, Madhurawada, and Seethammadhara provide family-friendly environments with excellent schools, hospitals, and shopping centers. With <strong>vizag real estate prices</strong> showing remarkable appreciation of up to 180% in just 5 years, investing in a <strong>vizag house for sale</strong> offers both lifestyle enhancement and outstanding returns in one of India's most livable cities.
+              Looking for <strong>residential property in Vizag</strong>? Visakhapatnam has emerged as a fast-growing residential hub offering diverse housing options including <strong>vizag flats for sale</strong>, villas, independent houses, and well-planned gated communities. <strong>Vizag real estate</strong> has witnessed exceptional growth driven by IT corridor expansion, port development, and world-class infrastructure projects. <strong>Vizag colony</strong> areas like MVP Colony, Madhurawada, and Seethammadhara provide family-friendly environments with excellent schools, hospitals, and shopping centers. With data centres, IT companies and the steel and industrial sector bringing new jobs to the city, a <strong>vizag house for sale</strong> can be a sound long-term choice in one of India's most livable cities.
             </p>
           </div>
 
           <div className="grid md:grid-cols-4 gap-6 mt-12">
             <div className="bg-gradient-to-br from-green-50 to-white p-6 rounded-2xl border-2 border-green-200 text-center">
-              <div className="text-4xl font-bold text-green-600 mb-2">150-180%</div>
-              <div className="text-gray-700 font-semibold">Appreciation</div>
-              <div className="text-sm text-gray-500 mt-1">Last 5 years</div>
+              <div className="text-4xl font-bold text-green-600 mb-2">Growing</div>
+              <div className="text-gray-700 font-semibold">Demand</div>
+              <div className="text-sm text-gray-500 mt-1">IT, steel & data centres</div>
             </div>
             <div className="bg-gradient-to-br from-primary-50 to-white p-6 rounded-2xl border-2 border-primary-200 text-center">
-              <div className="text-4xl font-bold text-primary-600 mb-2">500+</div>
-              <div className="text-gray-700 font-semibold">Houses Available</div>
-              <div className="text-sm text-gray-500 mt-1">In top colonies</div>
+              <div className="text-4xl font-bold text-primary-600 mb-2">Direct</div>
+              <div className="text-gray-700 font-semibold">Owner & builder listings</div>
+              <div className="text-sm text-gray-500 mt-1">Contact on WhatsApp</div>
             </div>
             <div className="bg-gradient-to-br from-orange-50 to-white p-6 rounded-2xl border-2 border-orange-200 text-center">
               <div className="text-4xl font-bold text-orange-600 mb-2">₹40L-2Cr</div>
@@ -513,7 +513,7 @@ export default function ResidentialPropertyPage() {
             Residential Property Price Trends in Vizag
           </h2>
           <p className="text-gray-700 leading-relaxed text-lg mb-8">
-            Vizag real estate prices have shown exceptional growth over the past 5 years, with residential properties in prime localities appreciating by <span className="text-green-600 font-bold text-xl">150-180%</span>. Areas like Madhurawada, which was considered peripheral just 5 years ago, has transformed into a premium residential hub with property values tripling in some gated communities. MVP Colony and Seethammadhara continue to command premium prices due to their established infrastructure and central location. Even budget-friendly areas like PM Palem and Gajuwaka have witnessed 120-150% appreciation as infrastructure development spreads across the city. With ongoing metro rail construction, expanded IT parks, and port modernization, vizag real estate prices are projected to continue their upward trajectory, making now an opportune time to invest in residential property.
+            Residential prices in Vizag differ a lot between localities, so we don't publish growth percentages. MVP Colony and Seethammadhara command higher prices because of their central location and established infrastructure, while Madhurawada has grown into a major residential area around the IT corridor. Prices could rise further as new data centres, IT companies and the steel and industrial sector bring more jobs to the city. Compare recent registration values and several listings before you decide.
           </p>
 
           <div className="bg-gradient-to-br from-green-50 to-white p-8 rounded-2xl border-2 border-green-200">

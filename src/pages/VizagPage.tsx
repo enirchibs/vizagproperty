@@ -196,7 +196,7 @@ export function VizagPage() {
           </h2>
           <div className="mb-12">
             <p className="text-gray-700 leading-relaxed mb-6">
-              Visakhapatnam's real estate market has demonstrated steady growth over the past decade, driven by IT sector expansion, infrastructure development, and the city's strategic importance as a port city. Property prices have appreciated by approximately 8-12% annually in prime localities, while emerging areas show even higher growth potential.
+              Visakhapatnam's real estate market has demonstrated steady growth over the past decade, driven by IT sector expansion, infrastructure development, and the city's strategic importance as a port city. Prices could rise further as data centres, IT companies and the steel and industrial sector bring more jobs to the city.
             </p>
             <div className="bg-white rounded-2xl shadow-lg border border-gray-200 overflow-hidden">
               <div className="overflow-x-auto">

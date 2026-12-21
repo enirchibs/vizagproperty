@@ -114,7 +114,7 @@ export function YendadaPage() {
                 Property prices in Yendada reflect its premium positioning, with 3 BHK apartments starting from 1.2 crores and extending up to 3.5 crores for penthouses with private terraces and panoramic ocean views. The area hosts several iconic residential towers developed by reputed national and international builders, offering amenities such as rooftop infinity pools, sky lounges, private theatres, spa facilities, and multi-tier security systems. Most projects are IGBC-certified green buildings with rainwater harvesting and solar power integration.
               </p>
               <p className="text-gray-700 leading-relaxed mb-6">
-                Living in Yendada provides unmatched lifestyle advantages including morning beach walks, water sports access, and proximity to premium restaurants, cafes, and boutique shopping centers. The locality enjoys excellent connectivity to the city center, IT parks, and international schools. Property appreciation in Yendada has consistently outperformed other Vizag localities, averaging 12-15% annually, driven by limited land availability and sustained demand from high-net-worth individuals and NRIs seeking vacation homes.
+                Living in Yendada provides unmatched lifestyle advantages including morning beach walks, water sports access, and proximity to premium restaurants, cafes, and boutique shopping centers. The locality enjoys excellent connectivity to the city center, IT parks, and international schools. Limited land near the beach and demand from NRIs and IT professionals keep prices here high.
               </p>
 
               <div className="bg-gradient-to-br from-blue-50 to-white p-6 rounded-2xl border border-blue-100 shadow-sm mb-8">
@@ -168,7 +168,7 @@ export function YendadaPage() {
                 Current land rates in Yendada vary dramatically based on beach proximity, with beachfront plots commanding 40,000 to 60,000 per square yard, while inland plots range from 25,000 to 35,000 per square yard. All land sales undergo stringent verification with clear VUDA approvals, proper documentation, and no encumbrance certificates. Plots facing the beach or with elevated positions offering sea views attract significant premiums and are often pre-booked before public listing.
               </p>
               <p className="text-gray-700 leading-relaxed mb-6">
-                Buyers of Yendada plots typically engage renowned architects to design custom luxury homes maximizing views and utilizing vastu-compliant layouts. Construction regulations are stringent with height restrictions, setback requirements, and aesthetic guidelines to maintain the locality's premium character. The combination of limited supply, beachfront location, and infrastructure development has resulted in land appreciation of 15-20% annually, making Yendada plots excellent long-term investment vehicles for wealth preservation and generational property holdings.
+                Buyers of Yendada plots typically engage renowned architects to design custom luxury homes maximizing views and utilizing vastu-compliant layouts. Construction regulations are stringent with height restrictions, setback requirements, and aesthetic guidelines to maintain the locality's premium character. Limited supply and the beachfront location keep demand for Yendada plots strong.
               </p>
 
               <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6 flex items-center gap-3">
@@ -176,13 +176,13 @@ export function YendadaPage() {
                 Yendada Property Prices
               </h2>
               <p className="text-gray-700 leading-relaxed mb-4">
-                Yendada commands Visakhapatnam's highest property prices, justified by its beachfront location, premium infrastructure, and exclusive community profile. Current apartment prices average 8,000 to 12,000 per square foot for luxury high-rises, significantly higher than the city average. Sea-facing apartments and penthouses with unobstructed ocean views command premiums of 20-30% over their inland counterparts within the same project, reflecting the immense value placed on coastal living experiences.
+                Yendada commands Visakhapatnam's highest property prices, justified by its beachfront location, premium infrastructure, and exclusive community profile. Current apartment prices average 8,000 to 12,000 per square foot for luxury high-rises, significantly higher than the city average. Sea-facing apartments and penthouses with unobstructed ocean views usually cost more than inland units in the same project, reflecting the immense value placed on coastal living experiences.
               </p>
               <p className="text-gray-700 leading-relaxed mb-4">
-                The rental market in Yendada is robust and sophisticated, catering to corporate executives, expatriates, and affluent families. A 3 BHK luxury apartment generates monthly rents between 50,000 to 80,000, while 4 BHK penthouses fetch 1 to 1.5 lakhs per month. Furnished properties with modern amenities command additional premiums. Rental yields typically range from 3-4% annually, which while modest percentage-wise, represent substantial absolute returns given the high property values.
+                The rental market in Yendada is robust and sophisticated, catering to corporate executives, expatriates, and affluent families. A 3 BHK luxury apartment generates monthly rents between 50,000 to 80,000, while 4 BHK penthouses fetch 1 to 1.5 lakhs per month. Furnished properties with modern amenities command additional premiums. Rental demand comes mainly from corporate tenants and families relocating to Vizag.
               </p>
               <p className="text-gray-700 leading-relaxed mb-6">
-                Market analysts predict continued appreciation in Yendada driven by Visakhapatnam's emergence as a major economic hub, increasing affluence levels, and limited coastal land availability. The proposed beach road extension, new convention center, and luxury hotel developments will further enhance the locality's appeal. Properties purchased five years ago have nearly doubled in value, and experts forecast another 60-70% appreciation over the next five years, making current prices attractive entry points for long-term investors.
+                Demand in Yendada could keep growing with Visakhapatnam's emergence as a major economic hub, increasing affluence levels, and limited coastal land availability. The proposed beach road extension, new convention center, and luxury hotel developments will further enhance the locality's appeal. Prices here could rise further as data centres, IT companies and the steel and industrial sector bring more professionals to Vizag.
               </p>
 
               <div className="bg-white rounded-2xl shadow-lg border border-gray-200 p-6 mb-8">
@@ -267,7 +267,7 @@ export function YendadaPage() {
                   <CheckCircle className="h-8 w-8 text-blue-600 mb-3" />
                   <h3 className="text-lg font-semibold text-gray-900 mb-2">Investment Returns</h3>
                   <p className="text-gray-700 text-sm">
-                    Superior appreciation rates of 12-15% annually, strong rental demand from corporates and expatriates, limited supply driving long-term value, and status symbol appeal maintaining premium positioning.
+                    Strong rental demand from corporate tenants, limited supply near the beach, and growth potential as IT companies and data centres come to Vizag.
                   </p>
                 </div>
               </div>

@@ -106,7 +106,7 @@ export function MVPColonyPage() {
                 Property prices in MVP Colony range from 55 lakhs for 2 BHK apartments in older buildings to 1.3 crores for spacious 3 BHK units in newer constructions with modern amenities. The locality's established nature means many properties are resale apartments with clear titles and immediate possession, attractive to buyers seeking ready-to-move options without construction delays. Recent apartment complexes offer amenities including elevators, covered parking, generators, and water supply, while older buildings provide lower maintenance costs and established living environments.
               </p>
               <p className="text-gray-700 leading-relaxed mb-6">
-                Living in MVP Colony provides residents with mature tree-lined streets, well-maintained roads, comprehensive drainage systems, and established public services rarely found in newer developments. The locality benefits from decades of infrastructure investment resulting in reliable utilities, established schools, multiple healthcare facilities, diverse shopping options, and vibrant community life. Property appreciation has been steady at 7-9% annually, offering stability rather than speculative gains, making it suitable for conservative investors and long-term residents seeking proven neighborhood quality.
+                Living in MVP Colony provides residents with mature tree-lined streets, well-maintained roads, comprehensive drainage systems, and established public services rarely found in newer developments. The locality benefits from decades of infrastructure investment resulting in reliable utilities, established schools, multiple healthcare facilities, diverse shopping options, and vibrant community life. Prices here are stable rather than speculative, which suits long-term residents who want a proven neighbourhood.
               </p>
 
               <div className="bg-gradient-to-br from-orange-50 to-white p-6 rounded-2xl border border-orange-100 shadow-sm mb-8">
@@ -160,7 +160,7 @@ export function MVPColonyPage() {
                 Current land rates in MVP Colony range from 15,000 to 22,000 per square yard reflecting the locality's established status, central location, and comprehensive infrastructure. While higher than peripheral areas, these rates represent value for buyers prioritizing proven neighborhoods over emerging localities with uncertain development trajectories. Plots in MVP Colony come with inherent advantages including functioning civic services, established drainage systems, mature tree cover, and neighborhood security from long-term resident communities.
               </p>
               <p className="text-gray-700 leading-relaxed mb-6">
-                Buyers of MVP Colony plots benefit from predictable construction experiences with established contractor networks, known building material suppliers, and clear regulatory frameworks developed over decades of neighborhood evolution. The absence of speculative price volatility common in newer areas provides stability for planned construction projects with multi-year timelines. Land appreciation in MVP Colony has been consistent at 8-10% annually, driven by scarcity rather than development speculation, appealing to conservative investors seeking stable asset appreciation.
+                Buyers of MVP Colony plots benefit from predictable construction experiences with established contractor networks, known building material suppliers, and clear regulatory frameworks developed over decades of neighborhood evolution. The absence of speculative price volatility common in newer areas provides stability for planned construction projects with multi-year timelines. Land values here are supported by scarcity rather than speculation, which suits buyers looking for stability.
               </p>
 
               <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6 flex items-center gap-3">
@@ -174,7 +174,7 @@ export function MVPColonyPage() {
                 The rental market in MVP Colony is characterized by stable demand from Steel Plant employees, government staff, and families seeking established neighborhoods with schools and amenities. A 2 BHK apartment generates monthly rents of 12,000 to 20,000, while 3 BHK units fetch 20,000 to 35,000 per month. Rental yields average 3.5-4.5% annually, providing steady income streams for investor landlords. Tenant retention tends to be high due to neighborhood stability, reducing vacancy periods and turnover costs compared to transient localities.
               </p>
               <p className="text-gray-700 leading-relaxed mb-6">
-                Market outlook for MVP Colony emphasizes stability over explosive growth, with appreciation driven by inflation, income growth, and scarcity rather than infrastructure development speculation. The locality's mature status means most infrastructure benefits are already realized, setting realistic expectations for buyers and investors. Properties purchased a decade ago have appreciated 80-100%, demonstrating solid returns without speculative volatility. Current prices offer fair value for buyers prioritizing proven neighborhoods, established communities, and predictable ownership experiences over potential high-growth emerging localities.
+                Market outlook for MVP Colony emphasizes stability over explosive growth, with appreciation driven by inflation, income growth, and scarcity rather than infrastructure development speculation. The locality's mature status means most infrastructure benefits are already realized, setting realistic expectations for buyers and investors. Current prices offer fair value for buyers prioritizing proven neighborhoods, established communities, and predictable ownership experiences over potential high-growth emerging localities.
               </p>
 
               <div className="bg-white rounded-2xl shadow-lg border border-gray-200 p-6 mb-8">
@@ -259,7 +259,7 @@ export function MVPColonyPage() {
                   <CheckCircle className="h-8 w-8 text-orange-600 mb-3" />
                   <h3 className="text-lg font-semibold text-gray-900 mb-2">Stable Appreciation</h3>
                   <p className="text-gray-700 text-sm">
-                    Consistent appreciation of 7-9% annually without speculative volatility, strong resale market with active transactions, proven neighborhood quality, and predictable long-term value growth.
+                    Stable prices without speculative swings, an active resale market and proven neighbourhood quality.
                   </p>
                 </div>
               </div>

@@ -110,7 +110,7 @@ export function MadhurawadaPage() {
                 Madhurawada has emerged as one of Visakhapatnam's most sought-after residential localities, offering a perfect blend of modern living and strategic location advantages. The area features numerous gated apartment communities with contemporary amenities including swimming pools, gymnasiums, children's play areas, and 24/7 security. Property seekers find Madhurawada attractive for its proximity to IT parks, educational institutions, and healthcare facilities.
               </p>
               <p className="text-gray-700 leading-relaxed mb-4">
-                Apartments in Madhurawada range from compact 2 BHK units starting at 65 lakhs to spacious 4 BHK penthouses priced up to 1.5 crores. The locality has witnessed consistent appreciation of 10-12% annually over the past five years, driven by excellent infrastructure development and growing employment opportunities in nearby IT corridors. Builder projects from reputed developers offer ready-to-move and under-construction options with modern specifications.
+                Apartments in Madhurawada range from compact 2 BHK units starting at 65 lakhs to spacious 4 BHK penthouses priced up to 1.5 crores. Demand here comes from IT companies in the nearby IT SEZ, and prices could rise further as new data centres and IT offices open around Vizag. Builder projects from reputed developers offer ready-to-move and under-construction options with modern specifications.
               </p>
               <p className="text-gray-700 leading-relaxed mb-6">
                 The area's well-planned road network, regular public transport connectivity, and proximity to the proposed metro corridor make it an ideal choice for working professionals and families. Most apartments offer stunning views of the surrounding hills and are designed with modern architecture featuring premium fixtures, modular kitchens, and efficient space utilization. Residents enjoy easy access to supermarkets, restaurants, banks, and entertainment options within the locality.
@@ -178,7 +178,7 @@ export function MadhurawadaPage() {
                 Property prices in Madhurawada have shown consistent growth over the past decade, establishing it as a prime investment destination in Visakhapatnam. The average property price currently stands at 5,500 to 7,000 per square foot for apartments and 12,000 to 20,000 per square yard for residential plots. These rates reflect the locality's superior infrastructure, connectivity advantages, and proximity to employment centers.
               </p>
               <p className="text-gray-700 leading-relaxed mb-4">
-                Market trends indicate that properties in gated communities with modern amenities command 10-15% premium over standalone apartments. New builder projects offer attractive payment plans and early-bird discounts, making property purchases more accessible. The rental market is equally robust, with 2 BHK apartments fetching monthly rents of 15,000 to 25,000, while 3 BHK units generate 25,000 to 40,000 per month, ensuring good rental yields for investors.
+                Market trends indicate that properties in gated communities with modern amenities usually cost more than standalone apartments. New builder projects offer attractive payment plans and early-bird discounts, making property purchases more accessible. The rental market is equally robust, with 2 BHK apartments fetching monthly rents of 15,000 to 25,000, while 3 BHK units generate 25,000 to 40,000 per month, ensuring good rental yields for investors.
               </p>
               <p className="text-gray-700 leading-relaxed mb-6">
                 Analysts project continued appreciation in Madhurawada property values driven by upcoming infrastructure projects including the Visakhapatnam Metro Rail and further expansion of IT parks in the vicinity. Properties within 2 km radius of the IT corridor are experiencing higher demand and faster appreciation rates. The area's transition from an emerging locality to an established residential hub is reflected in steady price growth and increasing transaction volumes year over year.
@@ -266,7 +266,7 @@ export function MadhurawadaPage() {
                   <CheckCircle className="h-8 w-8 text-blue-600 mb-3" />
                   <h3 className="text-lg font-semibold text-gray-900 mb-2">High Appreciation Potential</h3>
                   <p className="text-gray-700 text-sm">
-                    Consistent property value growth of 10-12% annually, driven by ongoing infrastructure development, increasing employment opportunities, and limited land availability for future construction.
+                    Growth potential from IT companies, proposed data centres, ongoing infrastructure work and limited land for new construction.
                   </p>
                 </div>
               </div>

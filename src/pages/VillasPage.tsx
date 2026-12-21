@@ -25,7 +25,7 @@ export default function VillasPage() {
 
     const metaDescription = document.querySelector('meta[name="description"]')
     if (metaDescription) {
-      metaDescription.setAttribute('content', 'Discover premium villas in Vizag including independent villas, luxury gated community villas, and beach-facing homes. Ideal for end-users and investors with 150-180% appreciation potential in next 5 years.')
+      metaDescription.setAttribute('content', 'Discover premium villas in Vizag including independent villas, luxury gated community villas, and beach-facing homes. Suitable for families and long-term buyers.')
     }
 
     const faqSchema = {
@@ -133,7 +133,7 @@ export default function VillasPage() {
               Villas in Vizag
             </h1>
             <p className="text-xl text-primary-50 mb-8">
-              Discover premium villas in Vizag including independent villas, luxury gated community villas, and beach-facing homes. Ideal for end-users and investors with 150-180% appreciation potential in next 5 years.
+              Discover premium villas in Vizag including independent villas, luxury gated community villas, and beach-facing homes. Suitable for families and long-term buyers.
             </p>
 
             <div className="bg-white rounded-2xl shadow-2xl p-2">
@@ -326,20 +326,20 @@ export default function VillasPage() {
             </div>
 
             <p className="text-gray-700 leading-relaxed text-lg">
-              All villa types in Visakhapatnam feature <strong>3-5 BHK configurations</strong> with modern amenities, VMRDA-approved layouts, clear titles, and exceptional appreciation potential of <span className="text-primary-600 font-bold">150-180% in the next 5 years</span>. Whether you're an end-user seeking luxury living or an investor targeting high returns, <strong>vizag villas</strong> offer unmatched value at prices 40-50% lower than Hyderabad and Bengaluru.
+              All villa types in Visakhapatnam feature <strong>3-5 BHK configurations</strong> with modern amenities, VMRDA-approved layouts, clear titles, and long-term growth potential as data centres, IT companies and the steel and industrial sector bring more jobs to the city. Whether you're an end-user seeking luxury living or an investor targeting high returns, <strong>vizag villas</strong> usually cost less than comparable homes in Hyderabad and Bengaluru.
             </p>
           </div>
 
           <div className="grid md:grid-cols-4 gap-6 mt-12">
             <div className="bg-gradient-to-br from-green-50 to-white p-6 rounded-2xl border-2 border-green-200 text-center">
-              <div className="text-4xl font-bold text-green-600 mb-2">150-180%</div>
-              <div className="text-gray-700 font-semibold">Appreciation</div>
-              <div className="text-sm text-gray-500 mt-1">Next 5 years potential</div>
+              <div className="text-4xl font-bold text-green-600 mb-2">Growing</div>
+              <div className="text-gray-700 font-semibold">Demand</div>
+              <div className="text-sm text-gray-500 mt-1">IT, steel & data centres</div>
             </div>
             <div className="bg-gradient-to-br from-primary-50 to-white p-6 rounded-2xl border-2 border-primary-200 text-center">
-              <div className="text-4xl font-bold text-primary-600 mb-2">200+</div>
-              <div className="text-gray-700 font-semibold">Luxury Villas</div>
-              <div className="text-sm text-gray-500 mt-1">Premium locations</div>
+              <div className="text-4xl font-bold text-primary-600 mb-2">Direct</div>
+              <div className="text-gray-700 font-semibold">Owner & builder listings</div>
+              <div className="text-sm text-gray-500 mt-1">Contact on WhatsApp</div>
             </div>
             <div className="bg-gradient-to-br from-orange-50 to-white p-6 rounded-2xl border-2 border-orange-200 text-center">
               <div className="text-4xl font-bold text-orange-600 mb-2">₹1Cr-5Cr</div>
@@ -368,7 +368,7 @@ export default function VillasPage() {
               </div>
               <h3 className="text-2xl font-bold text-gray-900 mb-4">Exceptional Appreciation</h3>
               <p className="text-gray-700 leading-relaxed">
-                Independent villas, gated community villas, and beach-facing homes in premium Vizag localities offer 150-180% appreciation potential in next 5 years, making them ideal for both end-users and investors.
+                Independent villas, gated community villas, and beach-facing homes in Vizag's established localities suit both families and long-term buyers.
               </p>
             </div>
 
@@ -413,13 +413,13 @@ export default function VillasPage() {
                   <TrendingUp className="h-8 w-8 text-green-600" />
                 </div>
                 <div>
-                  <div className="text-4xl font-bold text-green-600">150-180%</div>
-                  <div className="text-sm text-gray-600">Expected Growth</div>
+                  <div className="text-3xl font-bold text-green-600">Growing</div>
+                  <div className="text-sm text-gray-600">Demand</div>
                 </div>
               </div>
-              <h3 className="text-xl font-bold text-gray-900 mb-3">Exceptional Appreciation</h3>
+              <h3 className="text-xl font-bold text-gray-900 mb-3">Growth Potential</h3>
               <p className="text-gray-700 leading-relaxed mb-4">
-                Villas in premium Vizag locations are projected to appreciate by 150-180% over the next 5 years, driven by IT sector expansion, infrastructure development, and growing demand from professionals and NRIs.
+                Villa prices in Vizag could rise as data centres, IT companies and the steel and industrial sector bring more professionals to the city, along with demand from NRIs.
               </p>
               <div className="space-y-2 text-sm">
                 <div className="flex items-center gap-2 text-gray-600">
@@ -449,7 +449,7 @@ export default function VillasPage() {
               </div>
               <h3 className="text-xl font-bold text-gray-900 mb-3">NRIs & IT Professionals</h3>
               <p className="text-gray-700 leading-relaxed mb-4">
-                Strong demand from NRI investors seeking secure assets and IT professionals relocating to Vizag's growing tech corridor ensures consistent appreciation and rental yields for villa properties.
+                Strong demand from NRI investors seeking secure assets and IT professionals relocating to Vizag's growing tech corridor supports steady demand for villa properties.
               </p>
               <div className="space-y-2 text-sm">
                 <div className="flex items-center gap-2 text-gray-600">
@@ -462,7 +462,7 @@ export default function VillasPage() {
                 </div>
                 <div className="flex items-center gap-2 text-gray-600">
                   <CheckCircle2 className="h-4 w-4 text-primary-600" />
-                  <span>Premium rental yields 4-6%</span>
+                  <span>Rental demand from professionals</span>
                 </div>
               </div>
             </div>
@@ -479,7 +479,7 @@ export default function VillasPage() {
               </div>
               <h3 className="text-xl font-bold text-gray-900 mb-3">Prime Growth Corridors</h3>
               <p className="text-gray-700 leading-relaxed mb-4">
-                Madhurawada IT Hub, Rushikonda beach corridor, and Yendada coastal belt are Vizag's fastest-appreciating villa zones with world-class infrastructure and lifestyle amenities.
+                Madhurawada IT Hub, Rushikonda beach corridor, and Yendada coastal belt are Vizag's most popular villa areas, with world-class infrastructure and lifestyle amenities.
               </p>
               <div className="space-y-2 text-sm">
                 <div className="flex items-center gap-2 text-gray-600">
@@ -505,7 +505,7 @@ export default function VillasPage() {
                 <ul className="space-y-3">
                   <li className="flex items-start gap-3">
                     <CheckCircle2 className="h-6 w-6 flex-shrink-0 mt-0.5" />
-                    <span>40-50% lower prices compared to Hyderabad and Bengaluru for similar luxury</span>
+                    <span>Lower prices than Hyderabad and Bengaluru for similar luxury</span>
                   </li>
                   <li className="flex items-start gap-3">
                     <CheckCircle2 className="h-6 w-6 flex-shrink-0 mt-0.5" />
@@ -576,7 +576,7 @@ export default function VillasPage() {
           </h2>
           <div className="prose prose-lg max-w-none">
             <p className="text-gray-700 leading-relaxed">
-              <strong>Vizag real estate</strong> offers exceptional investment opportunities with <strong>independent villas</strong>, <strong>luxury gated community villas</strong>, and <strong>beach-facing homes</strong> in premium localities showing <span className="text-green-600 font-bold">150-180% appreciation potential in the next 5 years</span>. <strong>Villas in Vizag</strong> in prime areas like Madhurawada, Yendada, and Rushikonda are ideal for both end-users seeking premium lifestyle and investors targeting high returns. The city's transformation into a smart city with expanding IT sector, improving infrastructure, and coastal development projects continue to drive strong demand for luxury villa properties.
+              <strong>Vizag real estate</strong> offers exceptional investment opportunities with <strong>independent villas</strong>, <strong>luxury gated community villas</strong>, and <strong>beach-facing homes</strong> in established localities. <strong>Villas in Vizag</strong> in prime areas like Madhurawada, Yendada, and Rushikonda are ideal for both end-users seeking premium lifestyle and investors targeting high returns. The city's transformation into a smart city with expanding IT sector, improving infrastructure, and coastal development projects continue to drive strong demand for luxury villa properties.
             </p>
           </div>
 
@@ -639,7 +639,7 @@ export default function VillasPage() {
           </h2>
           <div className="prose prose-lg max-w-none mb-10">
             <p className="text-gray-700 leading-relaxed">
-              <strong>Gated community villas in Vizag</strong> offer the perfect blend of luxury, security, and community living. These premium residential layouts provide world-class amenities including clubhouse facilities, swimming pools, sports courts, gymnasiums, children's play areas, and landscaped gardens. With 24/7 security, professional property management, and well-maintained infrastructure, gated communities ensure a hassle-free lifestyle. Popular gated villa communities in Madhurawada, Yendada, PM Palem, and MVP Colony feature <strong>3-5 BHK villas</strong> with modern architecture, smart home features, and VMRDA approvals. These properties offer 150-180% appreciation potential in next 5 years, making them ideal for families, professionals, and investors seeking premium lifestyle with strong returns.
+              <strong>Gated community villas in Vizag</strong> offer the perfect blend of luxury, security, and community living. These premium residential layouts provide world-class amenities including clubhouse facilities, swimming pools, sports courts, gymnasiums, children's play areas, and landscaped gardens. With 24/7 security, professional property management, and well-maintained infrastructure, gated communities ensure a hassle-free lifestyle. Popular gated villa communities in Madhurawada, Yendada, PM Palem, and MVP Colony feature <strong>3-5 BHK villas</strong> with modern architecture, smart home features, and VMRDA approvals. They suit families and professionals looking for a premium lifestyle.
             </p>
           </div>
 
@@ -785,7 +785,7 @@ export default function VillasPage() {
           </h2>
           <div className="prose prose-lg max-w-none mb-10">
             <p className="text-gray-700 leading-relaxed">
-              <strong>Luxury villas in Vizag</strong> redefine premium living with world-class amenities and sophisticated designs. From <strong>independent villas</strong> with spacious private gardens to <strong>gated community villas</strong> featuring clubhouse facilities, swimming pools, sports courts, and landscaped gardens, Visakhapatnam offers diverse luxury options. <strong>Beach-facing homes</strong> in Yendada and Rushikonda provide stunning ocean views and exclusive coastal living. All luxury villas feature smart home automation, modern architecture, premium finishes, and VMRDA-approved layouts ensuring complete legal safety, clear titles, and 150-180% appreciation potential in next 5 years, making them ideal for both end-users and investors.
+              <strong>Luxury villas in Vizag</strong> redefine premium living with world-class amenities and sophisticated designs. From <strong>independent villas</strong> with spacious private gardens to <strong>gated community villas</strong> featuring clubhouse facilities, swimming pools, sports courts, and landscaped gardens, Visakhapatnam offers diverse luxury options. <strong>Beach-facing homes</strong> in Yendada and Rushikonda provide stunning ocean views and exclusive coastal living. All luxury villas feature smart home automation, modern architecture, premium finishes, and VMRDA-approved layouts with clear titles. Always verify approvals and documents before you buy.
             </p>
           </div>
 
@@ -843,7 +843,7 @@ export default function VillasPage() {
             Ready to Invest in Premium Villas in Vizag?
           </h2>
           <p className="text-xl text-primary-50 mb-8">
-            Discover independent villas, gated community villas, and beach-facing homes with 150-180% appreciation potential. Perfect for end-users and investors.
+            Discover independent villas, gated community villas, and beach-facing homes across Vizag.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link

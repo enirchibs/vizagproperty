@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react'
 import { Link } from 'react-router-dom'
-import { Shield, Building2, TrendingUp, Search, MessageCircle, Star, Quote, Phone } from 'lucide-react'
+import { Shield, Building2, TrendingUp, Search, MessageCircle, Phone } from 'lucide-react'
 import { supabase } from '../lib/supabase'
 import { Property } from '../types'
 import { HeroSearch } from '../components/HeroSearch'
@@ -230,35 +230,6 @@ export function HomePage() {
         </div>
       </section>
 
-      {/* 7. Testimonials */}
-      <section className="py-20 px-4 bg-gray-50">
-        <div className="max-w-7xl mx-auto">
-          <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-4xl font-extrabold text-gray-900 mb-4">What Our Customers Say</h2>
-            <p className="text-gray-600">Real stories from real buyers in Visakhapatnam.</p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {[
-              { name: "Rahul S.", location: "Madhurawada", text: "Found a VMRDA plot within 3 days. The AI search understood exactly what I wanted. Saved me weeks of hunting!" },
-              { name: "Priya M.", location: "Yendada", text: "The WhatsApp integration is genius. I got property details straight to my phone and connected with the builder directly." },
-              { name: "Kiran Kumar", location: "MVP Colony", text: "Best real estate platform in Vizag. No fake listings, everything is verified. Highly recommend to anyone buying property." }
-            ].map((t, i) => (
-              <div key={i} className="bg-white p-8 rounded-3xl shadow-sm border border-gray-100 relative">
-                <Quote className="absolute top-6 right-6 w-12 h-12 text-gray-100" />
-                <div className="flex gap-1 mb-6">
-                  {[1, 2, 3, 4, 5].map(star => <Star key={star} className="w-5 h-5 fill-accent-400 text-accent-400" />)}
-                </div>
-                <p className="text-gray-700 italic mb-6 relative z-10 leading-relaxed">"{t.text}"</p>
-                <div>
-                  <h4 className="font-bold text-gray-900">{t.name}</h4>
-                  <p className="text-sm text-gray-500">Bought in {t.location}</p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
 
 
 

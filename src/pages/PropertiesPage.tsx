@@ -6,7 +6,6 @@ import { Property, SearchFilters } from '../types'
 import { LocationAutocomplete } from '../components/LocationAutocomplete'
 import { PropertyCard } from '../components/PropertyCard'
 import { GoogleMapView } from '../components/GoogleMapView'
-import { AdSenseInFeedCard } from '../components/AdSenseInFeedCard'
 import { useVoiceSearch } from '../hooks/useVoiceSearch'
 import { openWhatsApp } from '../lib/whatsapp'
 import { sortPropertiesGlobalPreference } from '../lib/searchFilters'
@@ -613,14 +612,9 @@ export function PropertiesPage() {
           /* Grid View (default) */
           <div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-              {properties.map((property, index) => (
+              {properties.map((property) => (
                 <React.Fragment key={property.id}>
                   <PropertyCard property={property} />
-                  {(index + 1) % 6 === 0 && (
-                    <div className="col-span-1 sm:col-span-2 lg:col-span-3 flex justify-center">
-                      <AdSenseInFeedCard />
-                    </div>
-                  )}
                 </React.Fragment>
               ))}
             </div>

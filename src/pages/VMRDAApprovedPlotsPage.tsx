@@ -29,7 +29,7 @@ export default function VMRDAApprovedPlotsPage() {
 
     const metaDescription = document.querySelector('meta[name="description"]')
     if (metaDescription) {
-      metaDescription.setAttribute('content', 'Buy VMRDA approved plots in Vizag with 180% appreciation. Explore gated community plots, open plots, and residential plots in Madhurawada, PM Palem, Yendada. Safe & legal VMRDA plots.')
+      metaDescription.setAttribute('content', 'Buy VMRDA approved plots in Vizag. Explore gated community plots, open plots, and residential plots in Madhurawada, PM Palem, Yendada. Safe & legal VMRDA plots.')
     }
 
     const faqSchema = {
@@ -41,7 +41,7 @@ export default function VMRDAApprovedPlotsPage() {
           "name": "What are VMRDA approved plots in Vizag?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "VMRDA approved plots in Vizag are residential plots that have received official approval from the Visakhapatnam Metropolitan Region Development Authority. These plots come with clear title deeds, proper documentation, legal compliance, and guaranteed infrastructure development including roads, water supply, and electricity."
+            "text": "VMRDA approved plots in Vizag are residential plots that have received official approval from the Visakhapatnam Metropolitan Region Development Authority. These plots come with clear title deeds, proper documentation, legal compliance, and planned infrastructure including roads, water supply, and electricity."
           }
         },
         {
@@ -330,23 +330,23 @@ export default function VMRDAApprovedPlotsPage() {
         <div className="max-w-7xl mx-auto">
           <div className="prose prose-lg max-w-none">
             <p className="text-gray-700 leading-relaxed text-lg">
-              Looking for <strong>VMRDA approved plots in Vizag</strong>? Visakhapatnam's real estate market is experiencing unprecedented growth, making it one of India's most promising investment destinations. VMRDA (Visakhapatnam Metropolitan Region Development Authority) ensures that all approved plots meet stringent legal and infrastructure standards, providing complete safety to buyers. With the expanding IT corridor, port development, and metro rail projects, <strong>vizag plots for sale</strong> have shown remarkable appreciation of up to <span className="text-primary-600 font-bold">180% over the last 5 years</span> in key areas like Madhurawada, PM Palem, Yendada, and Kommadi.
+              Looking for <strong>VMRDA approved plots in Vizag</strong>? Visakhapatnam is growing quickly, with data centres, IT companies and the steel and industrial sector bringing new jobs to the city. VMRDA (Visakhapatnam Metropolitan Region Development Authority) sets legal and infrastructure standards for approved layouts. Always confirm the LP number with VMRDA before you buy. Demand for <strong>vizag plots for sale</strong> is strongest in areas like Madhurawada, PM Palem, Yendada and Kommadi, close to the IT corridor and the port.
             </p>
             <p className="text-gray-700 leading-relaxed text-lg mt-4">
-              Whether you're looking for <strong>vizag plots in gated community</strong>, open plots, or residential plots in established colonies, investing in VMRDA approved properties guarantees clear titles, proper documentation, and excellent infrastructure. The demand for <strong>vizag real estate</strong> continues to surge as more professionals move to the city for career opportunities, making <strong>residential property in vizag</strong> a smart long-term investment.
+              Whether you're looking for <strong>vizag plots in gated community</strong>, open plots, or residential plots in established colonies, choosing VMRDA approved properties makes clear titles, proper documentation and planned infrastructure much more likely. Always verify the documents yourself. The demand for <strong>vizag real estate</strong> continues to surge as more professionals move to the city for career opportunities, making <strong>residential property in vizag</strong> a smart long-term investment.
             </p>
           </div>
 
           <div className="grid md:grid-cols-4 gap-6 mt-12">
             <div className="bg-gradient-to-br from-green-50 to-white p-6 rounded-2xl border-2 border-green-200 text-center">
-              <div className="text-4xl font-bold text-green-600 mb-2">180%</div>
-              <div className="text-gray-700 font-semibold">Appreciation</div>
-              <div className="text-sm text-gray-500 mt-1">Last 5 years</div>
+              <div className="text-4xl font-bold text-green-600 mb-2">Growing</div>
+              <div className="text-gray-700 font-semibold">Demand</div>
+              <div className="text-sm text-gray-500 mt-1">IT, steel & data centres</div>
             </div>
             <div className="bg-gradient-to-br from-primary-50 to-white p-6 rounded-2xl border-2 border-primary-200 text-center">
-              <div className="text-4xl font-bold text-primary-600 mb-2">100+</div>
-              <div className="text-gray-700 font-semibold">VMRDA Plots</div>
-              <div className="text-sm text-gray-500 mt-1">Available now</div>
+              <div className="text-4xl font-bold text-primary-600 mb-2">Direct</div>
+              <div className="text-gray-700 font-semibold">Owner & builder listings</div>
+              <div className="text-sm text-gray-500 mt-1">Contact on WhatsApp</div>
             </div>
             <div className="bg-gradient-to-br from-orange-50 to-white p-6 rounded-2xl border-2 border-orange-200 text-center">
               <div className="text-4xl font-bold text-orange-600 mb-2">₹3K-8K</div>
@@ -375,7 +375,7 @@ export default function VMRDAApprovedPlotsPage() {
               </div>
               <h3 className="text-2xl font-bold text-gray-900 mb-4">100% Legal Safety & L.P. Number Search</h3>
               <p className="text-gray-700 leading-relaxed">
-                VMRDA approval guarantees clear title deeds, verified land records, and complete legal compliance. No risk of property disputes or illegal construction issues. Always perform a <strong>VMRDA L.P. number search</strong> to verify the plot's authenticity before buying.
+                VMRDA approval means the layout was checked against planning rules. You should still verify the title deed and land records yourself. No risk of property disputes or illegal construction issues. Always perform a <strong>VMRDA L.P. number search</strong> to verify the plot's authenticity before buying.
               </p>
             </div>
 
@@ -393,9 +393,9 @@ export default function VMRDAApprovedPlotsPage() {
               <div className="bg-orange-600 w-16 h-16 rounded-full flex items-center justify-center mb-6">
                 <TrendingUp className="h-8 w-8 text-white" />
               </div>
-              <h3 className="text-2xl font-bold text-gray-900 mb-4">Higher Appreciation</h3>
+              <h3 className="text-2xl font-bold text-gray-900 mb-4">Better Resale Value</h3>
               <p className="text-gray-700 leading-relaxed">
-                VMRDA approved plots appreciate 30-40% faster than non-approved plots due to legal clarity, better infrastructure, and higher buyer confidence.
+                VMRDA approved plots are easier to sell, get bank loans more easily, and attract more buyers because of their legal clarity and planned infrastructure.
               </p>
             </div>
           </div>
@@ -436,7 +436,7 @@ export default function VMRDAApprovedPlotsPage() {
           </h2>
           <div className="prose prose-lg max-w-none">
             <p className="text-gray-700 leading-relaxed">
-              <strong>Vizag real estate prices</strong> have witnessed exponential growth over the past five years, driven by rapid urbanization, IT sector expansion, and infrastructure development. VMRDA approved <strong>vizag plots</strong> in prime localities like Madhurawada, PM Palem, and Yendada have delivered returns of <span className="text-green-600 font-bold">150-180% appreciation</span>, significantly outperforming traditional investment options.
+              <strong>Vizag real estate prices</strong> have been rising with the city's growth. VMRDA approved <strong>vizag plots</strong> in localities like Madhurawada, PM Palem and Yendada could see further demand as data centres, IT companies and the steel and industrial sector bring more jobs to Visakhapatnam.
             </p>
           </div>
 
@@ -701,7 +701,7 @@ export default function VMRDAApprovedPlotsPage() {
           </h2>
           <div className="prose prose-lg max-w-none mb-10">
             <p className="text-gray-700 leading-relaxed">
-              <strong>Vizag plots in gated community</strong> offer premium amenities, 24/7 security, and world-class infrastructure. These planned residential layouts provide a modern lifestyle with clubhouse facilities, swimming pools, parks, and recreational areas. VMRDA approved gated communities in Vizag ensure complete legal safety, clear titles, and excellent appreciation potential. Popular gated communities in Madhurawada, PM Palem, and Yendada offer <strong>vizag plots for sale</strong> with sizes ranging from 150 sq yards to 500 sq yards, catering to diverse budgets.
+              <strong>Vizag plots in gated community</strong> offer premium amenities, 24/7 security, and world-class infrastructure. These planned residential layouts provide a modern lifestyle with clubhouse facilities, swimming pools, parks, and recreational areas. VMRDA approved gated communities in Vizag offer more legal safety and good long-term growth potential. Popular gated communities in Madhurawada, PM Palem, and Yendada offer <strong>vizag plots for sale</strong> with sizes ranging from 150 sq yards to 500 sq yards, catering to diverse budgets.
             </p>
           </div>
 

@@ -56,7 +56,7 @@ export function GoodDealAnalysis({ propertyId, currentPrice }: GoodDealAnalysisP
       fair_price_min: fairPriceMin,
       fair_price_max: fairPriceMax,
       area_average_price: areaAverage,
-      appreciation_potential: 'Moderate growth expected (8-12% annually)',
+      appreciation_potential: 'Growth potential depends on location and nearby IT, industrial and infrastructure projects',
       negotiation_margin: 'You can negotiate 5-8% from asking price',
       price_analysis: {
         market_position: currentPrice < areaAverage ? 'below_average' : 'above_average',

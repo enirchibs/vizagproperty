@@ -103,7 +103,7 @@ export function PMPalemPage() {
                 PM Palem has established itself as one of Visakhapatnam's most sought-after mid-range residential localities, offering excellent value propositions for homebuyers seeking quality apartments without premium pricing. The area features numerous apartment complexes ranging from budget-friendly 2 BHK units to spacious 3 BHK homes, all equipped with essential modern amenities including covered parking, power backup, water supply, and security services. The locality's strategic positioning between IT hubs and the city center makes it particularly attractive to working professionals.
               </p>
               <p className="text-gray-700 leading-relaxed mb-4">
-                Property prices in PM Palem are significantly more affordable compared to premium localities, with 2 BHK apartments starting from 45 lakhs and 3 BHK units ranging from 70 lakhs to 1.2 crores. Builder projects from established developers offer ready-to-move and under-construction options with flexible payment plans and bank loan facilitation. Most apartments feature vitrified tile flooring, modular kitchens, branded bathroom fittings, and adequate ventilation with balconies. The area has witnessed steady appreciation of 8-10% annually, providing solid investment returns.
+                Property prices in PM Palem are significantly more affordable compared to premium localities, with 2 BHK apartments starting from 45 lakhs and 3 BHK units ranging from 70 lakhs to 1.2 crores. Builder projects from established developers offer ready-to-move and under-construction options with flexible payment plans and bank loan facilitation. Most apartments feature vitrified tile flooring, modular kitchens, branded bathroom fittings, and adequate ventilation with balconies. Its position near the IT corridor keeps demand steady.
               </p>
               <p className="text-gray-700 leading-relaxed mb-6">
                 Living in PM Palem provides practical advantages including proximity to schools, colleges, hospitals, supermarkets, and public transport networks. The locality is well-served by government and private bus services, with auto-rickshaw and app-based cab availability ensuring convenient commuting. Recent infrastructure improvements including road widening, streetlight installations, and drainage systems have enhanced the living experience. The community atmosphere is family-friendly with parks, community halls, and religious establishments creating a cohesive neighborhood environment.
@@ -171,10 +171,10 @@ export function PMPalemPage() {
                 PM Palem offers some of Visakhapatnam's most competitive property prices while maintaining quality standards and essential amenities, making it an attractive destination for value-conscious homebuyers and investors. Average apartment prices currently range from 4,000 to 5,500 per square foot, significantly lower than premium localities while still providing modern living standards. This affordability factor has driven sustained demand from IT professionals, government employees, and middle-income families seeking quality homes within budget parameters.
               </p>
               <p className="text-gray-700 leading-relaxed mb-4">
-                The rental market in PM Palem is robust with consistent demand from working professionals, students attending nearby colleges, and small families. A 2 BHK apartment generates monthly rents between 10,000 to 18,000, while 3 BHK units fetch 18,000 to 30,000 per month. Rental yields are attractive at 4-5% annually, higher than premium localities, making PM Palem properties suitable for buy-to-let investment strategies. Vacancy periods are minimal due to strong demand, ensuring regular income for property investors.
+                The rental market in PM Palem is robust with consistent demand from working professionals, students attending nearby colleges, and small families. A 2 BHK apartment generates monthly rents between 10,000 to 18,000, while 3 BHK units fetch 18,000 to 30,000 per month. Lower purchase prices than premium localities make PM Palem a common choice for buy-to-let. Vacancy periods are minimal due to strong demand, ensuring regular income for property investors.
               </p>
               <p className="text-gray-700 leading-relaxed mb-6">
-                Market analysts predict continued steady appreciation in PM Palem driven by ongoing infrastructure development, increasing employment opportunities in nearby IT parks, and the locality's strategic position within Visakhapatnam's urban expansion trajectory. The area's transformation from a peripheral locality to an integrated residential hub has been remarkable, with properties purchased a decade ago showing 100-150% appreciation. Current prices represent attractive entry points for first-time homebuyers and long-term investors seeking stable returns without premium locality risks.
+                Demand in PM Palem could keep growing with ongoing infrastructure development, increasing employment opportunities in nearby IT parks, and the locality's strategic position within Visakhapatnam's urban expansion trajectory. The area has grown from a peripheral locality into an integrated residential hub. Current prices represent attractive entry points for first-time homebuyers and long-term investors seeking stable returns without premium locality risks.
               </p>
 
               <div className="bg-white rounded-2xl shadow-lg border border-gray-200 p-6 mb-8">
@@ -231,7 +231,7 @@ export function PMPalemPage() {
                   <CheckCircle className="h-8 w-8 text-green-600 mb-3" />
                   <h3 className="text-lg font-semibold text-gray-900 mb-2">Affordable Pricing</h3>
                   <p className="text-gray-700 text-sm">
-                    Property prices 30-40% lower than premium localities while offering comparable amenities and living standards, enabling homeownership for middle-income families without excessive financial burden.
+                    Property prices lower than premium localities while offering comparable amenities and living standards, enabling homeownership for middle-income families without excessive financial burden.
                   </p>
                 </div>
                 <div className="bg-gradient-to-br from-green-50 to-white p-6 rounded-xl border border-green-100 shadow-sm">
@@ -259,7 +259,7 @@ export function PMPalemPage() {
                   <CheckCircle className="h-8 w-8 text-green-600 mb-3" />
                   <h3 className="text-lg font-semibold text-gray-900 mb-2">Investment Potential</h3>
                   <p className="text-gray-700 text-sm">
-                    Steady appreciation of 8-10% annually, strong rental yields of 4-5%, established residential character providing stability, and ongoing infrastructure improvements supporting long-term value growth.
+                    Steady demand from IT staff and students, an established residential character and ongoing infrastructure improvements.
                   </p>
                 </div>
               </div>

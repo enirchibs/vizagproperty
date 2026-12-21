@@ -36,7 +36,7 @@ const HUB_CONFIGS: Record<string, HubPageConfig> = {
     subheadline: 'Visakhapatnam’s (Vizag) #1 digital real estate marketplace for buying, selling, and investing in coastal properties.',
     editorialText: [
       'Vizag, officially Visakhapatnam (also historically known as Waltair), is the executive capital, largest port city, and economic growth engine of Andhra Pradesh. Real estate in Vizag / Visakhapatnam offers unmatched capital appreciation driven by IT SEZ expansion in Madhurawada and Rushikonda, heavy industrial hubs in Gajuwaka, and the upcoming Bhogapuram International Airport.',
-      'Whether you are searching for ready-to-move 2 & 3 BHK flats in Visakhapatnam, high-yield VMRDA approved plots in Vizag, luxury sea-facing villas, or commercial spaces, VizagProperty provides 100% verified listings directly from owners and reputed developers.'
+      'Whether you are searching for ready-to-move 2 & 3 BHK flats in Visakhapatnam, VMRDA approved plots in Vizag, luxury sea-facing villas, or commercial spaces, VizagProperty lists properties directly from owners and developers.'
     ],
     faqs: [
       {
@@ -78,13 +78,13 @@ const HUB_CONFIGS: Record<string, HubPageConfig> = {
     headline: 'Vizag Real Estate / Visakhapatnam Property Market',
     subheadline: 'Your definitive guide to property investment, market rates, verified plots, and developer projects in Visakhapatnam (Vizag).',
     editorialText: [
-      'The real estate landscape in Visakhapatnam (Vizag) has witnessed consistent 12-18% annual capital appreciation across prime coastal and IT corridors. With major infrastructure developments underway, early-stage plot and apartment buyers enjoy high rental yields and long-term equity growth.',
+      'Visakhapatnam (Vizag) is growing as new data centres, IT companies and the steel and industrial sector bring more jobs to the city. Demand is strongest along the IT corridor and the coast, and major infrastructure projects are underway.',
       'Explore verified property listings, compare builder reputations, evaluate locality price trends, and calculate loan eligibility directly on VizagProperty.'
     ],
     faqs: [
       {
         question: 'What is the average real estate price growth in Vizag (Visakhapatnam)?',
-        answer: 'Prime areas like Madhurawada and Yendada have experienced 15-20% appreciation over 3 years due to IT hub development and beach corridor demand.'
+        answer: 'Madhurawada and Yendada are in high demand because of IT companies nearby and the beach road. New data centres and IT offices could push prices up further.'
       }
     ]
   },
@@ -203,13 +203,13 @@ const HUB_CONFIGS: Record<string, HubPageConfig> = {
     headline: 'Commercial Property in Vizag',
     subheadline: 'Prime office spaces, retail showrooms, commercial land, and IT park facilities in Visakhapatnam.',
     editorialText: [
-      'Vizag’s economic growth as an industrial and IT hub makes commercial real estate a high-yielding investment option. Office spaces near Siripuram, Dwaraka Nagar, and Madhurawada IT SEZ generate steady 7-10% rental yields.',
+      'Vizag’s economic growth as an industrial and IT hub keeps demand for commercial space steady. Office spaces near Siripuram, Dwaraka Nagar and the Madhurawada IT SEZ are in demand from IT and service companies.',
       'Browse retail shops, plug-and-play IT offices, commercial building floors, and main-road commercial plots across Vizag.'
     ],
     faqs: [
       {
         question: 'What is the average commercial rental yield in Vizag?',
-        answer: 'Commercial properties in prime Vizag business districts yield between 7% and 10% annually with multi-year lease agreements.'
+        answer: 'Returns depend on the location, the tenant and the lease terms. Check the lease agreement and the tenant before you buy.'
       }
     ]
   },
@@ -244,7 +244,7 @@ const HUB_CONFIGS: Record<string, HubPageConfig> = {
     headline: 'VMRDA Approved Layouts & LP Number Plots',
     subheadline: 'Invest with 100% legal safety in Visakhapatnam Metropolitan Region Development Authority layouts.',
     editorialText: [
-      'Buying a VMRDA (formerly VUDA) approved plot guarantees that your land parcel complies with statutory master plan zoning, 40-foot wide asphalt roads, open space reservations, public parks, and water supply infrastructure.',
+      'Buying a VMRDA (formerly VUDA) approved plot means your land parcel should comply with statutory master plan zoning, 40-foot wide asphalt roads, open space reservations, public parks, and water supply infrastructure.',
       'Every VMRDA layout listed on VizagProperty is verified with layout approval (LP) numbers and clear title history.'
     ],
     faqs: [

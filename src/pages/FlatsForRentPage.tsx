@@ -237,9 +237,9 @@ export default function FlatsForRentPage() {
               <div className="text-sm text-gray-500 mt-1">Per month</div>
             </div>
             <div className="bg-gradient-to-br from-primary-50 to-white p-6 rounded-2xl border-2 border-primary-200 text-center">
-              <div className="text-4xl font-bold text-primary-600 mb-2">2000+</div>
-              <div className="text-gray-700 font-semibold">Flats Available</div>
-              <div className="text-sm text-gray-500 mt-1">Across Vizag</div>
+              <div className="text-4xl font-bold text-primary-600 mb-2">Direct</div>
+              <div className="text-gray-700 font-semibold">Owner & builder listings</div>
+              <div className="text-sm text-gray-500 mt-1">Contact on WhatsApp</div>
             </div>
             <div className="bg-gradient-to-br from-green-50 to-white p-6 rounded-2xl border-2 border-green-200 text-center">
               <div className="text-4xl font-bold text-green-600 mb-2">Flexible</div>

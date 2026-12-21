@@ -20,7 +20,7 @@ export default function GatedCommunityPlotsPage() {
 
     const metaDescription = document.querySelector('meta[name="description"]')
     if (metaDescription) {
-      metaDescription.setAttribute('content', 'Buy plots in gated community in Vizag with 24/7 security, modern amenities, and VMRDA approval. Secure living with 180% appreciation in 5 years. Explore premium gated projects.')
+      metaDescription.setAttribute('content', 'Buy plots in gated community in Vizag with 24/7 security, modern amenities, and VMRDA approval. Secure living with growth potential as new data centres and IT companies come to Vizag. Explore gated projects.')
     }
 
     const faqSchema = {
@@ -118,7 +118,7 @@ export default function GatedCommunityPlotsPage() {
               Plots in Gated Community in Vizag
             </h1>
             <p className="text-xl text-green-50 mb-8">
-              Premium VMRDA approved plots with 24/7 security, modern amenities, and guaranteed appreciation
+              Premium VMRDA approved plots with 24/7 security, modern amenities, and long-term growth potential
             </p>
 
             <div className="bg-white rounded-2xl shadow-2xl p-2">
@@ -198,20 +198,20 @@ export default function GatedCommunityPlotsPage() {
         <div className="max-w-7xl mx-auto">
           <div className="prose prose-lg max-w-none">
             <p className="text-gray-700 leading-relaxed text-lg">
-              Discover premium <strong>vizag plots in gated community</strong> offering unparalleled secure living, world-class amenities, and exceptional high appreciation potential. <strong>Vizag real estate</strong> has witnessed explosive demand for gated community plots as families prioritize safety, lifestyle, and investment returns. These exclusive <strong>vizag plots for sale</strong> in gated townships feature 24/7 security with CCTV surveillance, clubhouses, swimming pools, landscaped gardens, children's play areas, jogging tracks, and rainwater harvesting. With <span className="text-green-600 font-bold text-xl">180% appreciation in just 5 years</span>, gated community plots in prime locations like Madhurawada IT corridor, beachside Yendada, and family-friendly PM Palem offer the perfect combination of secure family living and outstanding investment growth, making them the most sought-after <strong>vizag real estate</strong> investment today.
+              Discover premium <strong>vizag plots in gated community</strong> offering unparalleled secure living, world-class amenities, and good long-term growth potential. <strong>Vizag real estate</strong> has seen strong demand for gated community plots as families prioritize safety, lifestyle, and investment returns. These exclusive <strong>vizag plots for sale</strong> in gated townships feature 24/7 security with CCTV surveillance, clubhouses, swimming pools, landscaped gardens, children's play areas, jogging tracks, and rainwater harvesting. Gated community plots in prime locations like Madhurawada IT corridor, beachside Yendada, and family-friendly PM Palem offer a good combination of secure family living and long-term value, making them a sought-after <strong>vizag real estate</strong> investment today.
             </p>
           </div>
 
           <div className="grid md:grid-cols-4 gap-6 mt-12">
             <div className="bg-gradient-to-br from-green-50 to-white p-6 rounded-2xl border-2 border-green-200 text-center">
-              <div className="text-4xl font-bold text-green-600 mb-2">180%</div>
-              <div className="text-gray-700 font-semibold">Appreciation</div>
-              <div className="text-sm text-gray-500 mt-1">Last 5 years</div>
+              <div className="text-4xl font-bold text-green-600 mb-2">Growing</div>
+              <div className="text-gray-700 font-semibold">Demand</div>
+              <div className="text-sm text-gray-500 mt-1">IT, steel & data centres</div>
             </div>
             <div className="bg-gradient-to-br from-primary-50 to-white p-6 rounded-2xl border-2 border-primary-200 text-center">
-              <div className="text-4xl font-bold text-primary-600 mb-2">50+</div>
-              <div className="text-gray-700 font-semibold">Gated Projects</div>
-              <div className="text-sm text-gray-500 mt-1">Across Vizag</div>
+              <div className="text-4xl font-bold text-primary-600 mb-2">Direct</div>
+              <div className="text-gray-700 font-semibold">Owner & builder listings</div>
+              <div className="text-sm text-gray-500 mt-1">Contact on WhatsApp</div>
             </div>
             <div className="bg-gradient-to-br from-blue-50 to-white p-6 rounded-2xl border-2 border-blue-200 text-center">
               <div className="text-4xl font-bold text-blue-600 mb-2">₹35L-1.5Cr</div>
@@ -219,9 +219,9 @@ export default function GatedCommunityPlotsPage() {
               <div className="text-sm text-gray-500 mt-1">All plot sizes</div>
             </div>
             <div className="bg-gradient-to-br from-orange-50 to-white p-6 rounded-2xl border-2 border-orange-200 text-center">
-              <div className="text-4xl font-bold text-orange-600 mb-2">100%</div>
-              <div className="text-gray-700 font-semibold">VMRDA Approved</div>
-              <div className="text-sm text-gray-500 mt-1">Legal & verified</div>
+              <div className="text-4xl font-bold text-orange-600 mb-2">VMRDA</div>
+              <div className="text-gray-700 font-semibold">Approval check</div>
+              <div className="text-sm text-gray-500 mt-1">Verify the LP number</div>
             </div>
           </div>
         </div>
@@ -328,7 +328,7 @@ export default function GatedCommunityPlotsPage() {
             Benefits of Gated Community Plots in Vizag
           </h2>
           <p className="text-gray-700 leading-relaxed text-lg mb-8">
-            Gated community plots in Vizag offer unmatched advantages combining security, lifestyle, and investment returns. Unlike standalone plots, gated communities provide 24/7 manned security with CCTV surveillance, controlled entry gates, and perimeter walls ensuring complete family safety. Residents enjoy premium amenities including clubhouses with indoor games, swimming pools, gymnasiums, landscaped gardens, children's play zones, jogging tracks, and community halls for social gatherings. Infrastructure is superior with paved roads, underground drainage, rainwater harvesting, solar street lights, and centralized sewage treatment. The sense of community fosters friendships and creates a vibrant neighborhood atmosphere. Most importantly, gated community plots command 25-30% premium over regular plots due to their desirability, ensuring exceptional appreciation and easier resale. With VMRDA approval and bank loan availability, these plots offer the perfect foundation to build your dream home in a secure, well-planned environment.
+            Gated community plots in Vizag offer unmatched advantages combining security, lifestyle, and investment returns. Unlike standalone plots, gated communities provide 24/7 manned security with CCTV surveillance, controlled entry gates, and perimeter walls ensuring complete family safety. Residents enjoy premium amenities including clubhouses with indoor games, swimming pools, gymnasiums, landscaped gardens, children's play zones, jogging tracks, and community halls for social gatherings. Infrastructure is superior with paved roads, underground drainage, rainwater harvesting, solar street lights, and centralized sewage treatment. The sense of community fosters friendships and creates a vibrant neighborhood atmosphere. Gated community plots usually sell at a premium over regular plots and are easier to resell. With VMRDA approval and bank loan availability, these plots offer the perfect foundation to build your dream home in a secure, well-planned environment.
           </p>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -358,7 +358,7 @@ export default function GatedCommunityPlotsPage() {
               </div>
               <h3 className="text-xl font-bold text-gray-900 mb-2">High Appreciation</h3>
               <p className="text-gray-600 text-sm">
-                180% value growth in 5 years with 25-30% premium over regular plots and faster resale
+                Usually sell at a premium over regular plots, with easier resale
               </p>
             </div>
 
@@ -411,7 +411,7 @@ export default function GatedCommunityPlotsPage() {
                   <CheckCircle2 className="h-6 w-6 text-green-600 flex-shrink-0 mt-1" />
                   <div>
                     <div className="font-bold text-gray-900 mb-1">Better Appreciation</div>
-                    <p className="text-gray-600 text-sm">25-30% premium over regular plots with 180% value growth in 5 years</p>
+                    <p className="text-gray-600 text-sm">Usually sell at a premium over regular plots, with easier resale</p>
                   </div>
                 </div>
                 <div className="flex items-start gap-3">
@@ -447,7 +447,7 @@ export default function GatedCommunityPlotsPage() {
             Best Gated Community Projects in Vizag
           </h2>
           <p className="text-gray-700 leading-relaxed text-lg mb-8">
-            Vizag's real estate landscape features premium gated community projects by renowned developers offering unparalleled living experiences. Madhurawada IT corridor hosts tech-focused gated communities with smart infrastructure catering to IT professionals seeking modern amenities near workplaces. Yendada and Rushikonda showcase luxury beachside gated projects with sea-facing plots, infinity pools, and resort-style clubhouses for affluent buyers. PM Palem and Gajuwaka offer family-oriented affordable gated communities with spacious plots, children's play areas, and strong community bonds. These projects feature meticulously planned layouts with wide roads, ample green spaces, designated parking, and 24/7 security ensuring peaceful living. Top developers provide additional benefits like in-house construction assistance, architectural consultation, and guaranteed buyback options making these gated communities the preferred choice for discerning homebuyers and investors seeking secure, luxurious, and appreciating real estate investments in Visakhapatnam.
+            Vizag's real estate landscape features premium gated community projects by renowned developers offering unparalleled living experiences. Madhurawada IT corridor hosts tech-focused gated communities with smart infrastructure catering to IT professionals seeking modern amenities near workplaces. Yendada and Rushikonda showcase luxury beachside gated projects with sea-facing plots, infinity pools, and resort-style clubhouses for affluent buyers. PM Palem and Gajuwaka offer family-oriented affordable gated communities with spacious plots, children's play areas, and strong community bonds. These projects feature meticulously planned layouts with wide roads, ample green spaces, designated parking, and 24/7 security ensuring peaceful living. Top developers provide additional benefits like in-house construction assistance, architectural consultation, making these gated communities the preferred choice for discerning homebuyers and investors seeking secure, luxurious, and appreciating real estate investments in Visakhapatnam.
           </p>
 
           <div className="grid md:grid-cols-3 gap-6">
@@ -526,7 +526,7 @@ export default function GatedCommunityPlotsPage() {
             Amenities & Security in Gated Communities
           </h2>
           <p className="text-gray-700 leading-relaxed text-lg mb-8">
-            Modern gated communities in Vizag redefine residential living with world-class amenities and multi-layered security systems ensuring complete peace of mind. Security infrastructure includes professionally trained guards, high-resolution CCTV cameras covering all entry points and common areas, biometric access control, visitor management systems, and emergency response protocols. Lifestyle amenities rival luxury resorts with state-of-the-art clubhouses featuring indoor games rooms, air-conditioned gymnasiums with modern equipment, Olympic-size swimming pools with separate children's sections, landscaped gardens with walking paths, outdoor sports courts for badminton and tennis, dedicated children's play zones with safe equipment, and spacious community halls for events. Infrastructure excellence extends to wide paved roads, underground electrical cabling, street lighting with solar backup, rainwater harvesting systems, sewage treatment plants, waste segregation facilities, and dedicated parking areas. These comprehensive features create a self-sustained ecosystem where families enjoy resort-style living while property values consistently appreciate, making gated community plots the smartest real estate investment in Vizag.
+            Modern gated communities in Vizag redefine residential living with world-class amenities and multi-layered security systems ensuring complete peace of mind. Security infrastructure includes professionally trained guards, high-resolution CCTV cameras covering all entry points and common areas, biometric access control, visitor management systems, and emergency response protocols. Lifestyle amenities rival luxury resorts with state-of-the-art clubhouses featuring indoor games rooms, air-conditioned gymnasiums with modern equipment, Olympic-size swimming pools with separate children's sections, landscaped gardens with walking paths, outdoor sports courts for badminton and tennis, dedicated children's play zones with safe equipment, and spacious community halls for events. Infrastructure excellence extends to wide paved roads, underground electrical cabling, street lighting with solar backup, rainwater harvesting systems, sewage treatment plants, waste segregation facilities, and dedicated parking areas. These comprehensive features create a self-sustained ecosystem where families enjoy resort-style living and gated community plots remain one of the most popular choices in Vizag.
           </p>
 
           <div className="grid md:grid-cols-2 gap-8">
@@ -647,139 +647,12 @@ export default function GatedCommunityPlotsPage() {
       <section className="py-16 px-4 bg-gradient-to-b from-gray-50 to-white">
         <div className="max-w-7xl mx-auto">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
-            Price Appreciation - 180% Growth in 5 Years
+            What Could Push Plot Prices Up
           </h2>
           <p className="text-gray-700 leading-relaxed text-lg mb-8">
-            Gated community plots in Vizag have delivered exceptional <span className="text-green-600 font-bold text-xl">180% appreciation over the last 5 years</span>, significantly outperforming regular plots and other real estate investments. This remarkable growth is driven by multiple factors: Vizag's emergence as an IT hub attracting high-income professionals preferring secure gated living, port and industrial expansion creating massive employment opportunities, metro rail and smart city infrastructure boosting connectivity, and limited supply of premium gated projects meeting surging demand. Data shows plots in Madhurawada IT corridor appreciated from ₹25,000 per sq yard in 2019 to ₹70,000 in 2024 (180% growth), while Yendada beachside gated communities saw values jump from ₹40,000 to ₹1.1 lakh per sq yard (175% growth). Even affordable locations like PM Palem witnessed 150-160% appreciation. Gated community plots consistently command 25-30% premium over regular plots due to superior amenities, security, and lifestyle appeal. With Vizag's continued infrastructure development, IT expansion, and increasing preference for gated living, experts project sustained 12-15% annual appreciation making these plots the most lucrative real estate investment offering both lifestyle enhancement and wealth creation.
+            Plot prices in Vizag depend on location, approvals and amenities, so we don't quote growth percentages. What could push prices up: new data centres planned in Visakhapatnam, IT companies expanding in the Madhurawada and Rushikonda corridor, jobs at Vizag Steel Plant and nearby industries, port expansion, and the new Bhogapuram airport. Gated layouts with VMRDA approval are usually easier to resell and to get bank loans for. Check recent registration values in the area before you decide on a price.
           </p>
 
-          <div className="bg-gradient-to-br from-green-50 to-white p-8 rounded-2xl border-2 border-green-200">
-            <h3 className="text-2xl font-bold text-gray-900 mb-6 text-center">Area-wise Appreciation Analysis (2019-2024)</h3>
-            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-              <div className="bg-white p-6 rounded-xl border-2 border-green-200">
-                <div className="font-bold text-gray-900 text-lg mb-3">Madhurawada (IT Hub)</div>
-                <div className="space-y-2">
-                  <div className="flex justify-between items-center">
-                    <span className="text-gray-600 text-sm">2019 Price:</span>
-                    <span className="text-gray-900 font-semibold">₹25,000/sq yd</span>
-                  </div>
-                  <div className="flex justify-between items-center">
-                    <span className="text-gray-600 text-sm">2024 Price:</span>
-                    <span className="text-gray-900 font-semibold">₹70,000/sq yd</span>
-                  </div>
-                  <div className="border-t-2 border-green-200 pt-2 mt-2">
-                    <div className="flex justify-between items-center">
-                      <span className="text-gray-700 font-bold">Appreciation:</span>
-                      <span className="text-green-600 font-bold text-xl">180%</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <div className="bg-white p-6 rounded-xl border-2 border-green-200">
-                <div className="font-bold text-gray-900 text-lg mb-3">Yendada (Beachside)</div>
-                <div className="space-y-2">
-                  <div className="flex justify-between items-center">
-                    <span className="text-gray-600 text-sm">2019 Price:</span>
-                    <span className="text-gray-900 font-semibold">₹40,000/sq yd</span>
-                  </div>
-                  <div className="flex justify-between items-center">
-                    <span className="text-gray-600 text-sm">2024 Price:</span>
-                    <span className="text-gray-900 font-semibold">₹1,10,000/sq yd</span>
-                  </div>
-                  <div className="border-t-2 border-green-200 pt-2 mt-2">
-                    <div className="flex justify-between items-center">
-                      <span className="text-gray-700 font-bold">Appreciation:</span>
-                      <span className="text-green-600 font-bold text-xl">175%</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <div className="bg-white p-6 rounded-xl border-2 border-green-200">
-                <div className="font-bold text-gray-900 text-lg mb-3">MVP Colony (Premium)</div>
-                <div className="space-y-2">
-                  <div className="flex justify-between items-center">
-                    <span className="text-gray-600 text-sm">2019 Price:</span>
-                    <span className="text-gray-900 font-semibold">₹35,000/sq yd</span>
-                  </div>
-                  <div className="flex justify-between items-center">
-                    <span className="text-gray-600 text-sm">2024 Price:</span>
-                    <span className="text-gray-900 font-semibold">₹90,000/sq yd</span>
-                  </div>
-                  <div className="border-t-2 border-green-200 pt-2 mt-2">
-                    <div className="flex justify-between items-center">
-                      <span className="text-gray-700 font-bold">Appreciation:</span>
-                      <span className="text-green-600 font-bold text-xl">157%</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <div className="bg-white p-6 rounded-xl border-2 border-green-200">
-                <div className="font-bold text-gray-900 text-lg mb-3">PM Palem (Affordable)</div>
-                <div className="space-y-2">
-                  <div className="flex justify-between items-center">
-                    <span className="text-gray-600 text-sm">2019 Price:</span>
-                    <span className="text-gray-900 font-semibold">₹15,000/sq yd</span>
-                  </div>
-                  <div className="flex justify-between items-center">
-                    <span className="text-gray-600 text-sm">2024 Price:</span>
-                    <span className="text-gray-900 font-semibold">₹38,000/sq yd</span>
-                  </div>
-                  <div className="border-t-2 border-green-200 pt-2 mt-2">
-                    <div className="flex justify-between items-center">
-                      <span className="text-gray-700 font-bold">Appreciation:</span>
-                      <span className="text-green-600 font-bold text-xl">153%</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <div className="bg-white p-6 rounded-xl border-2 border-green-200">
-                <div className="font-bold text-gray-900 text-lg mb-3">Rushikonda (Beach)</div>
-                <div className="space-y-2">
-                  <div className="flex justify-between items-center">
-                    <span className="text-gray-600 text-sm">2019 Price:</span>
-                    <span className="text-gray-900 font-semibold">₹50,000/sq yd</span>
-                  </div>
-                  <div className="flex justify-between items-center">
-                    <span className="text-gray-600 text-sm">2024 Price:</span>
-                    <span className="text-gray-900 font-semibold">₹1,35,000/sq yd</span>
-                  </div>
-                  <div className="border-t-2 border-green-200 pt-2 mt-2">
-                    <div className="flex justify-between items-center">
-                      <span className="text-gray-700 font-bold">Appreciation:</span>
-                      <span className="text-green-600 font-bold text-xl">170%</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <div className="bg-white p-6 rounded-xl border-2 border-green-200">
-                <div className="font-bold text-gray-900 text-lg mb-3">Gajuwaka (Budget)</div>
-                <div className="space-y-2">
-                  <div className="flex justify-between items-center">
-                    <span className="text-gray-600 text-sm">2019 Price:</span>
-                    <span className="text-gray-900 font-semibold">₹12,000/sq yd</span>
-                  </div>
-                  <div className="flex justify-between items-center">
-                    <span className="text-gray-600 text-sm">2024 Price:</span>
-                    <span className="text-gray-900 font-semibold">₹30,000/sq yd</span>
-                  </div>
-                  <div className="border-t-2 border-green-200 pt-2 mt-2">
-                    <div className="flex justify-between items-center">
-                      <span className="text-gray-700 font-bold">Appreciation:</span>
-                      <span className="text-green-600 font-bold text-xl">150%</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <p className="text-sm text-gray-600 mt-6 text-center">
-              * Prices are for gated community plots. Data reflects market trends from Dec 2019 to Dec 2024. Actual prices vary by specific project and plot size.
-            </p>
-          </div>
 
           <div className="mt-8 bg-gradient-to-br from-blue-50 to-white p-8 rounded-2xl border-2 border-blue-200">
             <h3 className="text-xl font-bold text-gray-900 mb-4">Key Drivers of Appreciation</h3>
@@ -894,7 +767,7 @@ export default function GatedCommunityPlotsPage() {
             Ready to Invest in Gated Community Plots?
           </h2>
           <p className="text-xl text-green-50 mb-8">
-            Get expert guidance on the best gated community projects in Vizag with 180% appreciation potential
+            Get guidance on gated community projects in Vizag
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link

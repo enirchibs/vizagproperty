@@ -141,13 +141,9 @@ export function BankDetailsPage() {
               </p>
               
               <div className="bg-primary-50 p-4 rounded-xl mb-6">
-                <div className="flex items-center justify-between mb-2">
+                <div className="flex items-center justify-between">
                   <span className="text-sm font-semibold text-gray-600">Current Rate:</span>
                   <span className="font-black text-primary-700">{bank.interestRate.min}%</span>
-                </div>
-                <div className="flex items-center justify-between">
-                  <span className="text-sm font-semibold text-gray-600">Our Rating:</span>
-                  <span className="font-bold text-yellow-600">⭐ {bank.rating} / 5</span>
                 </div>
               </div>
 

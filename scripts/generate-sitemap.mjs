@@ -28,12 +28,12 @@ const STATIC = [
   // Category pages
   '/flats-for-sale-in-vizag', '/flats-for-rent-vizag', '/villas-in-vizag', '/pg-hostels-in-vizag',
   '/residential-property-in-vizag', '/gated-community-plots-vizag', '/vmrda-approved-plots-vizag',
-  '/plots/bhogapuram', '/commercial/office-space', '/projects',
+  '/projects',
   // Localities
   '/localities', '/madhurawada', '/yendada', '/pm-palem', '/mvp-colony', '/gajuwaka',
   // Tools and guides
   '/market-trends', '/legal-verification', '/nri-investments',
-  '/insights/bhogapuram-airport-impact', '/rera-approved-projects-vizag', '/vmrda-approved-layouts-vizag',
+  '/rera-approved-projects-vizag', '/vmrda-approved-layouts-vizag',
   '/vmrda/master-plan', '/vmrda/master-plan/land-use', '/vmrda/master-plan/roads',
   '/property-prices-vizag',
   '/home-loans', '/home-loans/compare', '/home-loans/emi-calculator', '/home-loans/eligibility',

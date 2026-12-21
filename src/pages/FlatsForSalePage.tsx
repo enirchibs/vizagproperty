@@ -247,20 +247,20 @@ export default function FlatsForSalePage() {
         <div className="max-w-7xl mx-auto">
           <div className="prose prose-lg max-w-none">
             <p className="text-gray-700 leading-relaxed text-lg">
-              Discover premium <strong>flats for sale in Vizag</strong> driven by booming IT sector growth, modern lifestyle aspirations, and unmatched affordability compared to metros. <strong>Vizag real estate</strong> has witnessed explosive demand for <strong>vizag apartments</strong> as IT professionals, young families, and investors flock to this smart city with world-class infrastructure. From budget-friendly 2 BHK <strong>vizag flats for sale</strong> starting at just ₹35 lakhs to ultra-luxury penthouses exceeding ₹3 crore, Visakhapatnam offers exceptional value. <strong>Vizag real estate prices</strong> have appreciated by <span className="text-blue-600 font-bold">150-180% in the last 5 years</span>, making apartments in prime localities like Madhurawada IT corridor, MVP Colony, and beachside Rushikonda highly sought-after investments combining lifestyle enhancement with outstanding returns.
+              Discover premium <strong>flats for sale in Vizag</strong> driven by booming IT sector growth, modern lifestyle aspirations, and unmatched affordability compared to metros. <strong>Vizag real estate</strong> has seen strong demand for <strong>vizag apartments</strong> as IT professionals, young families, and investors flock to this smart city with world-class infrastructure. From budget-friendly 2 BHK <strong>vizag flats for sale</strong> starting at just ₹35 lakhs to ultra-luxury penthouses exceeding ₹3 crore, Visakhapatnam offers exceptional value. Apartments in localities like the Madhurawada IT corridor, MVP Colony and beachside Rushikonda are in high demand, and prices could rise further as data centres, IT companies and the steel and industrial sector bring more jobs to Vizag.
             </p>
           </div>
 
           <div className="grid md:grid-cols-4 gap-6 mt-12">
             <div className="bg-gradient-to-br from-blue-50 to-white p-6 rounded-2xl border-2 border-blue-200 text-center">
-              <div className="text-4xl font-bold text-blue-600 mb-2">150-180%</div>
-              <div className="text-gray-700 font-semibold">Appreciation</div>
-              <div className="text-sm text-gray-500 mt-1">Last 5 years</div>
+              <div className="text-4xl font-bold text-blue-600 mb-2">Growing</div>
+              <div className="text-gray-700 font-semibold">Demand</div>
+              <div className="text-sm text-gray-500 mt-1">IT, steel & data centres</div>
             </div>
             <div className="bg-gradient-to-br from-primary-50 to-white p-6 rounded-2xl border-2 border-primary-200 text-center">
-              <div className="text-4xl font-bold text-primary-600 mb-2">1000+</div>
-              <div className="text-gray-700 font-semibold">Flats Available</div>
-              <div className="text-sm text-gray-500 mt-1">Ready & under construction</div>
+              <div className="text-4xl font-bold text-primary-600 mb-2">Direct</div>
+              <div className="text-gray-700 font-semibold">Owner & builder listings</div>
+              <div className="text-sm text-gray-500 mt-1">Contact on WhatsApp</div>
             </div>
             <div className="bg-gradient-to-br from-green-50 to-white p-6 rounded-2xl border-2 border-green-200 text-center">
               <div className="text-4xl font-bold text-green-600 mb-2">₹35L-2Cr</div>
@@ -268,9 +268,9 @@ export default function FlatsForSalePage() {
               <div className="text-sm text-gray-500 mt-1">All configurations</div>
             </div>
             <div className="bg-gradient-to-br from-orange-50 to-white p-6 rounded-2xl border-2 border-orange-200 text-center">
-              <div className="text-4xl font-bold text-orange-600 mb-2">8-10%</div>
-              <div className="text-gray-700 font-semibold">Rental Yield</div>
-              <div className="text-sm text-gray-500 mt-1">Prime locations</div>
+              <div className="text-4xl font-bold text-orange-600 mb-2">Steady</div>
+              <div className="text-gray-700 font-semibold">Rental demand</div>
+              <div className="text-sm text-gray-500 mt-1">Near IT & industry</div>
             </div>
           </div>
         </div>
@@ -583,7 +583,7 @@ export default function FlatsForSalePage() {
             Flat Price Trends in Vizag
           </h2>
           <p className="text-gray-700 leading-relaxed text-lg mb-8">
-            Vizag real estate prices for flats have shown remarkable growth trajectory over the past 5 years, with appreciation ranging from <span className="text-blue-600 font-bold text-xl">150-180%</span> in prime localities. The IT corridor expansion in Madhurawada has been a game-changer, with 2 BHK flat prices jumping from ₹40 lakhs in 2019 to ₹65-75 lakhs in 2024. MVP Colony and Seethammadhara, being established areas, continue to command premium with 3 BHK apartments now touching ₹1.2-1.5 crore. Even affordable zones like PM Palem and Gajuwaka have witnessed 120-130% appreciation. With metro rail construction, port expansion, and increasing IT investments, flat prices in Vizag are projected to maintain strong upward momentum, making current valuations attractive for both end-users and investors seeking capital appreciation alongside rental income.
+            Flat prices in Vizag vary a lot by locality and project, so we don't publish growth percentages. The IT corridor in Madhurawada has become one of the most popular areas for flats. MVP Colony and Seethammadhara, being established areas, continue to command premium with 3 BHK apartments now touching ₹1.2-1.5 crore. PM Palem and Gajuwaka remain more affordable. Prices could rise as data centres, IT companies and the steel and industrial sector, along with port expansion, bring more jobs to Vizag. Compare recent registration values and several listings before you decide.
           </p>
 
           <div className="bg-gradient-to-br from-blue-50 to-white p-8 rounded-2xl border-2 border-blue-200">

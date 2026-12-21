@@ -54,9 +54,6 @@ const ContactUsPage = lazyWithRetry(() => import('./pages/ContactUsPage').then(m
 const PrivacyPolicyPage = lazyWithRetry(() => import('./pages/PrivacyPolicyPage').then(m => ({ default: m.PrivacyPolicyPage })))
 const TermsAndConditionsPage = lazyWithRetry(() => import('./pages/TermsAndConditionsPage').then(m => ({ default: m.TermsAndConditionsPage })))
 const DisclaimerPage = lazyWithRetry(() => import('./pages/DisclaimerPage').then(m => ({ default: m.DisclaimerPage })))
-const BhogapuramPlotsPage = lazyWithRetry(() => import('./pages/BhogapuramPlotsPage').then(m => ({ default: m.BhogapuramPlotsPage })))
-const OfficeSpacePage = lazyWithRetry(() => import('./pages/OfficeSpacePage').then(m => ({ default: m.OfficeSpacePage })))
-const BhogapuramImpactPage = lazyWithRetry(() => import('./pages/BhogapuramImpactPage').then(m => ({ default: m.BhogapuramImpactPage })))
 const PartnersPage = lazyWithRetry(() => import('./pages/PartnersPage').then(m => ({ default: m.PartnersPage })))
 const AdminPartnersPage = lazyWithRetry(() => import('./pages/AdminPartnersPage').then(m => ({ default: m.AdminPartnersPage })))
 const PartnerApplyPage = lazyWithRetry(() => import('./pages/partner/PartnerApplyPage').then(m => ({ default: m.PartnerApplyPage })))
@@ -171,9 +168,9 @@ function AppContent() {
               <Route path="/home-loans/documents" element={<DocumentChecklistPage />} />
               
               {/* New SEO Silo Routes */}
-              <Route path="/plots/bhogapuram" element={<BhogapuramPlotsPage />} />
-              <Route path="/commercial/office-space" element={<OfficeSpacePage />} />
-              <Route path="/insights/bhogapuram-airport-impact" element={<BhogapuramImpactPage />} />
+              <Route path="/plots/bhogapuram" element={<Navigate to="/localities/bhogapuram" replace />} />
+              <Route path="/commercial/office-space" element={<Navigate to="/commercial-property-vizag" replace />} />
+              <Route path="/insights/bhogapuram-airport-impact" element={<Navigate to="/localities/bhogapuram" replace />} />
               
               {/* PHASE 2 — Master SEO Website Architecture Routes */}
               <Route path="/property-in-vizag" element={<HubLandingPage />} />

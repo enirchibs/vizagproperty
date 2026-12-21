@@ -12,7 +12,7 @@ interface MarketPriceConfig {
   keywords: string;
   heading: string;
   subheading: string;
-  priceData: { locality: string; flatRate: string; plotRate: string; rentalYield: string; trend: string }[];
+  priceData: { locality: string; flatRate: string; plotRate: string; driver: string }[];
 }
 
 const MARKET_CONFIGS: Record<string, MarketPriceConfig> = {
@@ -24,13 +24,13 @@ const MARKET_CONFIGS: Record<string, MarketPriceConfig> = {
     heading: 'Vizag Property Prices & Rates 2026',
     subheading: 'Comprehensive price index for apartments, open plots, villas, and commercial real estate in Visakhapatnam.',
     priceData: [
-      { locality: 'Madhurawada', flatRate: '₹4,500 - ₹6,500/sq.ft', plotRate: '₹35,000 - ₹65,000/sq.yd', rentalYield: '4.8%', trend: '+15.4%' },
-      { locality: 'Yendada', flatRate: '₹5,800 - ₹8,200/sq.ft', plotRate: '₹50,000 - ₹85,000/sq.yd', rentalYield: '4.2%', trend: '+18.2%' },
-      { locality: 'Rushikonda', flatRate: '₹6,500 - ₹9,500/sq.ft', plotRate: '₹60,000 - ₹1,10,000/sq.yd', rentalYield: '5.1%', trend: '+20.1%' },
-      { locality: 'PM Palem', flatRate: '₹4,000 - ₹5,800/sq.ft', plotRate: '₹30,000 - ₹52,000/sq.yd', rentalYield: '4.5%', trend: '+14.1%' },
-      { locality: 'MVP Colony', flatRate: '₹7,000 - ₹10,500/sq.ft', plotRate: '₹80,000 - ₹1,40,000/sq.yd', rentalYield: '3.9%', trend: '+12.5%' },
-      { locality: 'Gajuwaka', flatRate: '₹3,800 - ₹5,500/sq.ft', plotRate: '₹25,000 - ₹48,000/sq.yd', rentalYield: '5.5%', trend: '+11.8%' },
-      { locality: 'Bhogapuram', flatRate: '₹3,200 - ₹4,500/sq.ft', plotRate: '₹15,000 - ₹32,000/sq.yd', rentalYield: '3.5%', trend: '+24.6%' }
+      { locality: 'Madhurawada', flatRate: '₹4,500 - ₹6,500/sq.ft', plotRate: '₹35,000 - ₹65,000/sq.yd', driver: 'IT companies in the IT SEZ and proposed data centres' },
+      { locality: 'Yendada', flatRate: '₹5,800 - ₹8,200/sq.ft', plotRate: '₹50,000 - ₹85,000/sq.yd', driver: 'Nearby IT hill offices and the beach road' },
+      { locality: 'Rushikonda', flatRate: '₹6,500 - ₹9,500/sq.ft', plotRate: '₹60,000 - ₹1,10,000/sq.yd', driver: 'IT hill offices and the beach road' },
+      { locality: 'PM Palem', flatRate: '₹4,000 - ₹5,800/sq.ft', plotRate: '₹30,000 - ₹52,000/sq.yd', driver: 'Close to the IT SEZ and the cricket stadium' },
+      { locality: 'MVP Colony', flatRate: '₹7,000 - ₹10,500/sq.ft', plotRate: '₹80,000 - ₹1,40,000/sq.yd', driver: 'Established central area with little new land' },
+      { locality: 'Gajuwaka', flatRate: '₹3,800 - ₹5,500/sq.ft', plotRate: '₹25,000 - ₹48,000/sq.yd', driver: 'Vizag Steel Plant, the port and industrial jobs' },
+      { locality: 'Bhogapuram', flatRate: '₹3,200 - ₹4,500/sq.ft', plotRate: '₹15,000 - ₹32,000/sq.yd', driver: 'New Bhogapuram international airport' }
     ]
   },
   'plot-prices-vizag': {
@@ -41,11 +41,11 @@ const MARKET_CONFIGS: Record<string, MarketPriceConfig> = {
     heading: 'Vizag Plot Prices & Land Rates per Sq. Yard',
     subheading: 'Verified VMRDA & DTCP layout plot pricing index across key growth corridors of Visakhapatnam.',
     priceData: [
-      { locality: 'Bhogapuram Highway Corridor', flatRate: 'N/A', plotRate: '₹15,000 - ₹32,000/sq.yd', rentalYield: 'N/A', trend: '+24.6%' },
-      { locality: 'Madhurawada IT Corridor', flatRate: 'N/A', plotRate: '₹35,000 - ₹65,000/sq.yd', rentalYield: 'N/A', trend: '+15.4%' },
-      { locality: 'Anandapuram Junction', flatRate: 'N/A', plotRate: '₹20,000 - ₹38,000/sq.yd', rentalYield: 'N/A', trend: '+19.2%' },
-      { locality: 'Kothavalasa Corridor', flatRate: 'N/A', plotRate: '₹10,000 - ₹22,000/sq.yd', rentalYield: 'N/A', trend: '+17.0%' },
-      { locality: 'Yendada Sea View Plots', flatRate: 'N/A', plotRate: '₹50,000 - ₹85,000/sq.yd', rentalYield: 'N/A', trend: '+18.2%' }
+      { locality: 'Bhogapuram Highway Corridor', flatRate: 'N/A', plotRate: '₹15,000 - ₹32,000/sq.yd', driver: 'New Bhogapuram international airport' },
+      { locality: 'Madhurawada IT Corridor', flatRate: 'N/A', plotRate: '₹35,000 - ₹65,000/sq.yd', driver: 'IT companies in the IT SEZ and proposed data centres' },
+      { locality: 'Anandapuram Junction', flatRate: 'N/A', plotRate: '₹20,000 - ₹38,000/sq.yd', driver: 'Airport road and highway connectivity' },
+      { locality: 'Kothavalasa Corridor', flatRate: 'N/A', plotRate: '₹10,000 - ₹22,000/sq.yd', driver: 'Highway connectivity and lower entry prices' },
+      { locality: 'Yendada Sea View Plots', flatRate: 'N/A', plotRate: '₹50,000 - ₹85,000/sq.yd', driver: 'Nearby IT hill offices and the beach road' }
     ]
   },
   'flat-prices-vizag': {
@@ -56,11 +56,11 @@ const MARKET_CONFIGS: Record<string, MarketPriceConfig> = {
     heading: 'Vizag Apartment & Flat Rates per Sq. Ft.',
     subheading: 'Price trends, builder rate comparisons, and affordability index for 2 & 3 BHK apartments in Vizag.',
     priceData: [
-      { locality: 'Madhurawada', flatRate: '₹4,500 - ₹6,500/sq.ft', plotRate: 'N/A', rentalYield: '4.8%', trend: '+15.4%' },
-      { locality: 'Yendada', flatRate: '₹5,800 - ₹8,200/sq.ft', plotRate: 'N/A', rentalYield: '4.2%', trend: '+18.2%' },
-      { locality: 'MVP Colony', flatRate: '₹7,000 - ₹10,500/sq.ft', plotRate: 'N/A', rentalYield: '3.9%', trend: '+12.5%' },
-      { locality: 'PM Palem', flatRate: '₹4,000 - ₹5,800/sq.ft', plotRate: 'N/A', rentalYield: '4.5%', trend: '+14.1%' },
-      { locality: 'Gajuwaka', flatRate: '₹3,800 - ₹5,500/sq.ft', plotRate: 'N/A', rentalYield: '5.5%', trend: '+11.8%' }
+      { locality: 'Madhurawada', flatRate: '₹4,500 - ₹6,500/sq.ft', plotRate: 'N/A', driver: 'IT companies in the IT SEZ and proposed data centres' },
+      { locality: 'Yendada', flatRate: '₹5,800 - ₹8,200/sq.ft', plotRate: 'N/A', driver: 'Nearby IT hill offices and the beach road' },
+      { locality: 'MVP Colony', flatRate: '₹7,000 - ₹10,500/sq.ft', plotRate: 'N/A', driver: 'Established central area with little new land' },
+      { locality: 'PM Palem', flatRate: '₹4,000 - ₹5,800/sq.ft', plotRate: 'N/A', driver: 'Close to the IT SEZ and the cricket stadium' },
+      { locality: 'Gajuwaka', flatRate: '₹3,800 - ₹5,500/sq.ft', plotRate: 'N/A', driver: 'Vizag Steel Plant, the port and industrial jobs' }
     ]
   },
   'vizag-real-estate-market': {
@@ -71,9 +71,9 @@ const MARKET_CONFIGS: Record<string, MarketPriceConfig> = {
     heading: 'Vizag Real Estate Market & Growth Report',
     subheading: 'In-depth analysis of coastal infrastructure, commercial expansion, and investment trends in Visakhapatnam.',
     priceData: [
-      { locality: 'IT Corridor (Madhurawada/Rushikonda)', flatRate: '₹5,500/sq.ft', plotRate: '₹50,000/sq.yd', rentalYield: '5.0%', trend: '+18.5%' },
-      { locality: 'Airport Corridor (Bhogapuram)', flatRate: '₹3,800/sq.ft', plotRate: '₹22,000/sq.yd', rentalYield: '3.5%', trend: '+24.6%' },
-      { locality: 'Industrial Corridor (Gajuwaka/Duvvada)', flatRate: '₹4,200/sq.ft', plotRate: '₹32,000/sq.yd', rentalYield: '5.5%', trend: '+11.8%' }
+      { locality: 'IT Corridor (Madhurawada/Rushikonda)', flatRate: '₹5,500/sq.ft', plotRate: '₹50,000/sq.yd', driver: 'IT companies in the IT SEZ and proposed data centres' },
+      { locality: 'Airport Corridor (Bhogapuram)', flatRate: '₹3,800/sq.ft', plotRate: '₹22,000/sq.yd', driver: 'New Bhogapuram international airport' },
+      { locality: 'Industrial Corridor (Gajuwaka/Duvvada)', flatRate: '₹4,200/sq.ft', plotRate: '₹32,000/sq.yd', driver: 'Vizag Steel Plant, the port and industrial jobs' }
     ]
   },
   'property-investment-vizag': {
@@ -85,9 +85,9 @@ const MARKET_CONFIGS: Record<string, MarketPriceConfig> = {
     heading: 'Property Investment in Vizag',
     subheading: 'Maximize capital returns with high-growth land plots and rental properties in Andhra Pradesh’s top coastal city.',
     priceData: [
-      { locality: 'Bhogapuram Airport Belt', flatRate: '₹3,500/sq.ft', plotRate: '₹20,000/sq.yd', rentalYield: '3.5%', trend: '+24.6%' },
-      { locality: 'Madhurawada IT Hub', flatRate: '₹5,200/sq.ft', plotRate: '₹48,000/sq.yd', rentalYield: '4.8%', trend: '+15.4%' },
-      { locality: 'Rushikonda Beach Road', flatRate: '₹8,000/sq.ft', plotRate: '₹85,000/sq.yd', rentalYield: '5.2%', trend: '+20.1%' }
+      { locality: 'Bhogapuram Airport Belt', flatRate: '₹3,500/sq.ft', plotRate: '₹20,000/sq.yd', driver: 'New Bhogapuram international airport' },
+      { locality: 'Madhurawada IT Hub', flatRate: '₹5,200/sq.ft', plotRate: '₹48,000/sq.yd', driver: 'IT companies in the IT SEZ and proposed data centres' },
+      { locality: 'Rushikonda Beach Road', flatRate: '₹8,000/sq.ft', plotRate: '₹85,000/sq.yd', driver: 'IT hill offices and the beach road' }
     ]
   }
 };
@@ -167,8 +167,7 @@ export function PropertyPricesPage() {
                   <th className="py-4 px-4">Locality / Corridor</th>
                   <th className="py-4 px-4">Flat Rate (/sq.ft)</th>
                   <th className="py-4 px-4">Plot Rate (/sq.yd)</th>
-                  <th className="py-4 px-4">Rental Yield</th>
-                  <th className="py-4 px-4">3-Yr Growth</th>
+                  <th className="py-4 px-4">What could push prices up</th>
                   <th className="py-4 px-4">Action</th>
                 </tr>
               </thead>
@@ -178,8 +177,7 @@ export function PropertyPricesPage() {
                     <td className="py-4 px-4 font-bold text-gray-900">{row.locality}</td>
                     <td className="py-4 px-4">{row.flatRate}</td>
                     <td className="py-4 px-4 text-emerald-700 font-bold">{row.plotRate}</td>
-                    <td className="py-4 px-4">{row.rentalYield}</td>
-                    <td className="py-4 px-4 text-emerald-600 font-extrabold">{row.trend}</td>
+                    <td className="py-4 px-4 text-gray-700">{row.driver}</td>
                     <td className="py-4 px-4">
                       <Link
                         to="/properties"

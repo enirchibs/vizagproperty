@@ -135,17 +135,6 @@ export function CompareBanksPage() {
                     </td>
                   ))}
                 </tr>
-
-                <tr>
-                  <td className="p-5 bg-gray-50 font-bold text-gray-700 border-r border-gray-200 sticky left-0 z-10">Customer Rating</td>
-                  {banksToCompare.map((bank) => (
-                    <td key={bank.id} className="p-5 text-center">
-                      <span className="inline-block bg-yellow-50 text-yellow-700 px-3 py-1 rounded-full text-sm font-bold">
-                        ⭐ {bank.rating} / 5.0
-                      </span>
-                    </td>
-                  ))}
-                </tr>
               </tbody>
             </table>
           </div>
