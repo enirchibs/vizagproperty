@@ -21,12 +21,7 @@ export default function FlatsForRentPage() {
   const [showZeroResultsModal, setShowZeroResultsModal] = useState(false)
 
   useEffect(() => {
-    document.title = 'Flats for Rent in Vizag | 1 BHK, 2 BHK, 3 BHK Rental Apartments in Visakhapatnam'
 
-    const metaDescription = document.querySelector('meta[name="description"]')
-    if (metaDescription) {
-      metaDescription.setAttribute('content', 'Find flats for rent in Vizag starting from ₹8,000/month. Explore 1 BHK, 2 BHK, 3 BHK rental apartments in Madhurawada, MVP Colony, PM Palem. Best vizag rental properties.')
-    }
 
     const faqSchema = {
       "@context": "https://schema.org",

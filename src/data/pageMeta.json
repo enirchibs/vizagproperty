@@ -1,0 +1,158 @@
+{
+  "/": {
+    "title": "Vizag Real Estate | Flats, Plots & Villas for Sale in Visakhapatnam",
+    "description": "Vizag real estate listings from owners and builders: flats, plots, villas and rentals across Visakhapatnam. Compare localities and prices, then contact sellers directly on WhatsApp."
+  },
+  "/properties": {
+    "title": "Properties for Sale & Rent in Vizag | Visakhapatnam Listings",
+    "description": "Browse current property listings in Vizag: flats, plots, villas, houses and rentals in Madhurawada, Yendada, PM Palem, MVP Colony, Gajuwaka and more."
+  },
+  "/property-prices-vizag": {
+    "title": "Vizag Real Estate Prices 2026 | Land, Plot & Flat Rates Visakhapatnam",
+    "description": "Vizag land prices, plot rates per sq. yard and flat prices per sq. ft. by locality, plus what could push prices up: IT companies, data centres, the steel plant and the new airport."
+  },
+  "/plots-for-sale-vizag": {
+    "title": "Plots for Sale in Vizag | Open & Residential Plots in Visakhapatnam",
+    "description": "Vizag plots for sale: open plots, residential plots and villa plots in Visakhapatnam, from Madhurawada and Yendada to Anandapuram, Kothavalasa and Bhogapuram."
+  },
+  "/vmrda-approved-plots-vizag": {
+    "title": "VMRDA Approved Plots for Sale in Vizag | Visakhapatnam Layouts",
+    "description": "Buy VMRDA approved plots in Vizag and learn how to check a layout's LP number with VMRDA before you pay. Plots in Madhurawada, PM Palem, Yendada and more."
+  },
+  "/gated-community-plots-vizag": {
+    "title": "Plots in Gated Community in Vizag | Visakhapatnam Gated Layouts",
+    "description": "Plots in gated communities in Vizag with security, internal roads and amenities. Compare gated layouts across Visakhapatnam and check VMRDA approval before buying."
+  },
+  "/flats-for-sale-in-vizag": {
+    "title": "Flats for Sale in Vizag | 2 BHK & 3 BHK Flats in Visakhapatnam",
+    "description": "Vizag flats for sale: ready-to-move and under-construction 2 BHK and 3 BHK flats in Visakhapatnam. Contact owners and builders directly."
+  },
+  "/flats-for-rent-vizag": {
+    "title": "Flats for Rent in Vizag | Rental Flats in Visakhapatnam",
+    "description": "Rental flats in Vizag: 1, 2 and 3 BHK flats for rent in Madhurawada, MVP Colony, PM Palem, Gajuwaka and other Visakhapatnam localities."
+  },
+  "/villas-in-vizag": {
+    "title": "Villas for Sale in Vizag | Villa Projects in Visakhapatnam",
+    "description": "Vizag villas for sale: independent villas, gated villa projects and beach-side homes in Visakhapatnam. Compare localities and contact sellers directly."
+  },
+  "/pg-hostels-in-vizag": {
+    "title": "Hostels in Vizag for Students, Men & Women | PG Visakhapatnam",
+    "description": "Hostels and PGs in Vizag for students, working men and women, with prices. Options near GITAM, Andhra University, MVP Colony, Dwaraka Nagar and the beach."
+  },
+  "/residential-property-in-vizag": {
+    "title": "Residential Property in Vizag | Houses for Sale in Visakhapatnam",
+    "description": "Residential property in Vizag: independent houses, flats and villas in established colonies such as MVP Colony, Seethammadhara and Madhurawada."
+  },
+  "/property-in-vizag": {
+    "title": "Property in Visakhapatnam | Buy Property in Vizag",
+    "description": "Buy property in Visakhapatnam: flats, plots, villas and commercial property across Vizag, with locality guides and checks to do before you buy."
+  },
+  "/houses-for-sale-vizag": {
+    "title": "Independent Houses for Sale in Vizag | Visakhapatnam",
+    "description": "Independent houses and duplex homes for sale in Vizag, from owners and builders across Visakhapatnam localities."
+  },
+  "/commercial-property-vizag": {
+    "title": "Commercial Property in Vizag | Shops & Office Space Visakhapatnam",
+    "description": "Commercial property for sale and rent in Vizag: shops, showrooms and office space in Visakhapatnam's business areas."
+  },
+  "/projects": {
+    "title": "New Projects in Vizag | Apartments & Layouts in Visakhapatnam",
+    "description": "New residential projects in Vizag: apartments, villa projects and plotted developments listed on Vizag Property."
+  },
+  "/localities": {
+    "title": "Best Areas to Live in Vizag | Visakhapatnam Locality Guide",
+    "description": "Compare Vizag localities: Madhurawada, Yendada, Rushikonda, MVP Colony, PM Palem, Gajuwaka, Bhogapuram and more, with prices and what drives demand in each."
+  },
+  "/madhurawada": {
+    "title": "Plots & Flats for Sale in Madhurawada, Vizag | Property Guide",
+    "description": "Madhurawada plots and flats for sale near the IT SEZ in Vizag. Prices, connectivity, schools and current listings in Madhurawada, Visakhapatnam."
+  },
+  "/yendada": {
+    "title": "Plots & Flats in Yendada, Visakhapatnam | Property for Sale",
+    "description": "Plots and flats in Yendada, Visakhapatnam, close to the beach road and IT hill. Prices, lifestyle and current listings."
+  },
+  "/pm-palem": {
+    "title": "Flats & Plots for Sale in PM Palem, Vizag | Property Guide",
+    "description": "Affordable flats and plots in PM Palem, Vizag, near the IT corridor and the cricket stadium. Prices, rentals and listings."
+  },
+  "/mvp-colony": {
+    "title": "Property in MVP Colony, Vizag | Flats & Houses for Sale",
+    "description": "Flats and houses in MVP Colony, Vizag's established central neighbourhood. Prices, rentals and current listings."
+  },
+  "/gajuwaka": {
+    "title": "Property in Gajuwaka, Vizag | Flats, Houses & Shops for Sale",
+    "description": "Flats, houses and shops in Gajuwaka near Vizag Steel Plant and the port. Affordable prices and steady rental demand."
+  },
+  "/localities/rushikonda": {
+    "title": "Plots & Flats near Rushikonda, Visakhapatnam | Property for Sale",
+    "description": "Plots, sea-view flats and villas near Rushikonda, Visakhapatnam, close to the IT hill and the beach road."
+  },
+  "/localities/kommadi": {
+    "title": "Plots & Flats in Kommadi, Vizag | Property for Sale",
+    "description": "Plots and apartments in Kommadi, Vizag, close to the Madhurawada IT corridor."
+  },
+  "/localities/seethammadhara": {
+    "title": "Property in Seethammadhara, Vizag | Flats & Houses for Sale",
+    "description": "Flats and houses in Seethammadhara, a central Vizag neighbourhood with established schools and hospitals."
+  },
+  "/localities/bheemili": {
+    "title": "Plots in Bheemili, Vizag | Beach-side Land & Villas for Sale",
+    "description": "Plots, land and villas in Bheemili on the Vizag–Bheemili beach road."
+  },
+  "/localities/bheemunipatnam": {
+    "title": "Property in Bheemunipatnam, Vizag | Plots & Houses",
+    "description": "Layout plots and houses in Bheemunipatnam along the coastal highway north of Vizag."
+  },
+  "/localities/pendurthi": {
+    "title": "Plots & Flats in Pendurthi, Vizag | Budget Property",
+    "description": "Budget plots, flats and houses in Pendurthi, Vizag, with improving road and rail connectivity."
+  },
+  "/localities/tagarapuvalasa": {
+    "title": "Plots in Tagarapuvalasa, Vizag | Highway & Airport Corridor",
+    "description": "Plots and land in Tagarapuvalasa on the Vizag–Bhogapuram airport corridor."
+  },
+  "/localities/duvvada": {
+    "title": "Flats & Houses in Duvvada, Vizag | Near Railway Station",
+    "description": "Flats and houses in Duvvada, Vizag, near the railway station and industrial areas."
+  },
+  "/localities/visalakshi-nagar": {
+    "title": "Plots & Flats in Visalakshi Nagar, Vizag | Property for Sale",
+    "description": "Plots, flats and houses in Visalakshi Nagar, Vizag, close to the beach road."
+  },
+  "/localities/bhogapuram": {
+    "title": "Plots for Sale in Bhogapuram, Vizag | Airport Area Land",
+    "description": "Plots and land near the new Bhogapuram international airport, north of Visakhapatnam."
+  },
+  "/home-loans/stamp-duty": {
+    "title": "Flat Registration Charges in Vizag | Stamp Duty Calculator AP",
+    "description": "Work out flat and plot registration charges and stamp duty in Vizag, Andhra Pradesh, before you buy."
+  },
+  "/home-loans": {
+    "title": "Home Loans in Vizag | Compare Banks & EMI Calculators",
+    "description": "Compare home loan options from banks for property in Vizag and use EMI, eligibility and affordability calculators."
+  },
+  "/home-loans/emi-calculator": {
+    "title": "Home Loan EMI Calculator | Vizag Property",
+    "description": "Calculate your monthly home loan EMI for a flat or plot in Vizag."
+  },
+  "/legal-verification": {
+    "title": "Property Legal Verification Checklist | Vizag & Andhra Pradesh",
+    "description": "Documents to check before buying property in Vizag: title deed, encumbrance certificate, VMRDA approval, RERA registration and more."
+  },
+  "/vmrda-approved-layouts-vizag": {
+    "title": "How to Check VMRDA Layout Approval (LP Number) | Vizag",
+    "description": "How to verify a VMRDA approved layout and LP number in Visakhapatnam before you buy a plot."
+  },
+  "/rera-approved-projects-vizag": {
+    "title": "RERA Approved Projects in Vizag | How to Check AP RERA",
+    "description": "How to check whether a Vizag project is registered with AP RERA, and what RERA registration protects."
+  },
+  "/about": {
+    "title": "About Vizag Property | Real Estate Platform for Visakhapatnam",
+    "description": "Vizag Property helps buyers, renters and sellers in Visakhapatnam connect directly, with locality guides and buying checklists."
+  },
+  "/contact": {
+    "title": "Contact Vizag Property | Real Estate Help in Visakhapatnam",
+    "description": "Contact the Vizag Property team by phone or WhatsApp for help buying, selling or renting property in Visakhapatnam."
+  }
+}

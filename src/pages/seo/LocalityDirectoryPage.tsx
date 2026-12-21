@@ -6,12 +6,12 @@ export function LocalityDirectoryPage() {
   const canonicalUrl = 'https://vizagproperty.co.in/localities';
 
   const localities = [
-    { name: 'Madhurawada', slug: '/localities/madhurawada', type: 'IT & Residential Hub', price: '₹4,500 - ₹6,500/sq.ft', growth: 'IT companies in the IT SEZ and proposed data centres' },
-    { name: 'Yendada', slug: '/localities/yendada', type: 'Luxury Gated Communities', price: '₹5,800 - ₹8,200/sq.ft', growth: 'Nearby IT hill offices and the beach road' },
+    { name: 'Madhurawada', slug: '/madhurawada', type: 'IT & Residential Hub', price: '₹4,500 - ₹6,500/sq.ft', growth: 'IT companies in the IT SEZ and proposed data centres' },
+    { name: 'Yendada', slug: '/yendada', type: 'Luxury Gated Communities', price: '₹5,800 - ₹8,200/sq.ft', growth: 'Nearby IT hill offices and the beach road' },
     { name: 'Rushikonda', slug: '/localities/rushikonda', type: 'Sea View & IT SEZ', price: '₹6,500 - ₹9,500/sq.ft', growth: 'IT hill offices and the beach road' },
-    { name: 'PM Palem', slug: '/localities/pm-palem', type: 'Affordable Residential', price: '₹4,000 - ₹5,800/sq.ft', growth: 'Close to the IT SEZ and the cricket stadium' },
-    { name: 'Gajuwaka', slug: '/localities/gajuwaka', type: 'Industrial & Commercial', price: '₹3,800 - ₹5,500/sq.ft', growth: 'Vizag Steel Plant, the port and industrial jobs' },
-    { name: 'MVP Colony', slug: '/localities/mvp-colony', type: 'Prime Central Enclave', price: '₹7,000 - ₹10,500/sq.ft', growth: 'Established central area with little new land' },
+    { name: 'PM Palem', slug: '/pm-palem', type: 'Affordable Residential', price: '₹4,000 - ₹5,800/sq.ft', growth: 'Close to the IT SEZ and the cricket stadium' },
+    { name: 'Gajuwaka', slug: '/gajuwaka', type: 'Industrial & Commercial', price: '₹3,800 - ₹5,500/sq.ft', growth: 'Vizag Steel Plant, the port and industrial jobs' },
+    { name: 'MVP Colony', slug: '/mvp-colony', type: 'Prime Central Enclave', price: '₹7,000 - ₹10,500/sq.ft', growth: 'Established central area with little new land' },
     { name: 'Kommadi', slug: '/localities/kommadi', type: 'Affordable Layout Hub', price: '₹3,500 - ₹5,000/sq.ft', growth: 'Close to the IT corridor' },
     { name: 'Bhogapuram', slug: '/localities/bhogapuram', type: 'Airport Growth Belt', price: '₹15,000 - ₹32,000/sq.yd', growth: 'New Bhogapuram international airport' }
   ];

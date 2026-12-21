@@ -1,3 +1,4 @@
+import { SEOHead } from '../components/SEOHead'
 import { useState, useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import { Search, MapPin, Home, Building2, TrendingUp, ArrowRight, Phone, CheckCircle2, Mic, MicOff, X, MessageCircle } from 'lucide-react'
@@ -19,12 +20,7 @@ export default function ResidentialPropertyPage() {
   const [selectedBudget, setSelectedBudget] = useState('')
 
   useEffect(() => {
-    document.title = 'Residential Property in Vizag | Houses, Villas & Colonies in Visakhapatnam'
 
-    const metaDescription = document.querySelector('meta[name="description"]')
-    if (metaDescription) {
-      metaDescription.setAttribute('content', 'Buy residential property in Vizag. Explore vizag houses for sale, villas, colonies in Madhurawada, PM Palem, Yendada. Premium vizag real estate.')
-    }
 
     const faqSchema = {
       "@context": "https://schema.org",
@@ -114,6 +110,11 @@ export default function ResidentialPropertyPage() {
 
   return (
     <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">
+      <SEOHead
+        title="Residential Property in Vizag | Houses for Sale in Visakhapatnam"
+        description="Residential property in Vizag: independent houses, flats and villas in established colonies such as MVP Colony, Seethammadhara and Madhurawada."
+        canonicalUrl="https://vizagproperty.co.in/residential-property-in-vizag"
+      />
       <section className="relative bg-gradient-to-r from-green-600 to-green-700 text-white py-20 px-4">
         <div className="absolute inset-0 bg-black/10"></div>
         <div className="relative max-w-7xl mx-auto">

@@ -1,5 +1,9 @@
 import { useEffect } from 'react';
 import { generateBreadcrumbSchema } from '../lib/schemaUtils';
+import pageMeta from '../data/pageMeta.json';
+
+// One title/description per URL, shared with the build step that writes static HTML.
+const PAGE_META: Record<string, { title: string; description: string }> = pageMeta;
 
 interface SEOHeadProps {
   title: string;
@@ -13,8 +17,8 @@ interface SEOHeadProps {
 }
 
 export function SEOHead({
-  title,
-  description,
+  title: titleProp,
+  description: descriptionProp,
   schema,
   ogImage = 'https://vizagproperty.co.in/og-image.jpg',
   url,
@@ -22,6 +26,10 @@ export function SEOHead({
   keywords,
   noindex = false
 }: SEOHeadProps) {
+  const known = typeof window !== 'undefined' ? PAGE_META[window.location.pathname.replace(/\/$/, '') || '/'] : undefined;
+  const title = known?.title ?? titleProp;
+  const description = known?.description ?? descriptionProp;
+
   useEffect(() => {
     // 1. Update Document Title
     document.title = title;

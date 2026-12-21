@@ -1,3 +1,4 @@
+import { SEOHead } from '../components/SEOHead'
 import { useEffect, useState } from 'react'
 import { Home, TrendingUp, MapPin, DollarSign, Building2, Landmark, CheckCircle, ArrowLeft, MessageCircle } from 'lucide-react'
 import { supabase } from '../lib/supabase'
@@ -11,11 +12,6 @@ export function PMPalemPage() {
   const [loading, setLoading] = useState(true)
 
   useEffect(() => {
-    document.title = 'Property in PM Palem Vizag | Affordable Flats, Villas & Plots for Sale'
-    const metaDescription = document.querySelector('meta[name="description"]')
-    if (metaDescription) {
-      metaDescription.setAttribute('content', 'Find affordable flats, villas and plots for sale & rent in PM Palem, Vizag. Well-connected locality with excellent value for money properties.')
-    }
 
     loadPMPalemProperties()
   }, [])
@@ -39,13 +35,18 @@ export function PMPalemPage() {
   }
 
   const nearbyAreas = [
-    { name: 'Madhurawada', distance: '3 km', link: '/vizag/madhurawada' },
-    { name: 'Yendada', distance: '6 km', link: '/vizag/yendada' },
-    { name: 'Gajuwaka', distance: '8 km', link: '/vizag/gajuwaka' },
+    { name: 'Madhurawada', distance: '3 km', link: '/madhurawada' },
+    { name: 'Yendada', distance: '6 km', link: '/yendada' },
+    { name: 'Gajuwaka', distance: '8 km', link: '/gajuwaka' },
   ]
 
   return (
     <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">
+      <SEOHead
+        title="Flats & Plots for Sale in PM Palem, Vizag | Property Guide"
+        description="Affordable flats and plots in PM Palem, Vizag, near the IT corridor and the cricket stadium. Prices, rentals and listings."
+        canonicalUrl="https://vizagproperty.co.in/pm-palem"
+      />
       <section className="bg-gradient-to-br from-green-600 to-green-800 text-white py-12 px-4">
         <div className="max-w-7xl mx-auto">
           <a

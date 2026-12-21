@@ -16,12 +16,7 @@ export default function PGHostelsPage() {
   const [selectedBudget, setSelectedBudget] = useState('')
 
   useEffect(() => {
-    document.title = 'PG & Hostels in Vizag | Best Paying Guest Accommodation for Students & Professionals'
 
-    const metaDescription = document.querySelector('meta[name="description"]')
-    if (metaDescription) {
-      metaDescription.setAttribute('content', 'Find affordable PG & hostels in Vizag from ₹3,000/month for students, IT employees, working professionals. Men PG, women PG, co-living spaces near colleges & IT companies in Madhurawada, MVP Colony, Gajuwaka.')
-    }
 
     const faqSchema = {
       "@context": "https://schema.org",

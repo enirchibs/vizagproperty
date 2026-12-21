@@ -1,3 +1,4 @@
+import { SEOHead } from '../components/SEOHead'
 import { useEffect, useState } from 'react'
 import { Home, TrendingUp, MapPin, DollarSign, Building2, Landmark, CheckCircle, Search } from 'lucide-react'
 import { supabase } from '../lib/supabase'
@@ -9,11 +10,6 @@ export function VizagPage() {
   const [loading, setLoading] = useState(true)
 
   useEffect(() => {
-    document.title = 'Vizag Property – Flats, Villas & Plots for Sale in Visakhapatnam'
-    const metaDescription = document.querySelector('meta[name="description"]')
-    if (metaDescription) {
-      metaDescription.setAttribute('content', 'Explore verified flats, villas and plots for sale & rent in Vizag. AI-powered search, fair pricing insights & WhatsApp support.')
-    }
 
     loadVizagProperties()
   }, [])
@@ -37,16 +33,21 @@ export function VizagPage() {
   }
 
   const localities = [
-    { name: 'Madhurawada', description: 'Emerging IT hub with modern apartments', link: '/vizag/madhurawada' },
-    { name: 'Yendada', description: 'Premium residential area near beach', link: '/vizag/yendada' },
-    { name: 'PM Palem', description: 'Well-connected with affordable options', link: '/vizag/pm-palem' },
-    { name: 'MVP Colony', description: 'Established locality with amenities', link: '/vizag/mvp-colony' },
-    { name: 'Gajuwaka', description: 'Budget-friendly residential area', link: '/vizag/gajuwaka' },
+    { name: 'Madhurawada', description: 'Emerging IT hub with modern apartments', link: '/madhurawada' },
+    { name: 'Yendada', description: 'Premium residential area near beach', link: '/yendada' },
+    { name: 'PM Palem', description: 'Well-connected with affordable options', link: '/pm-palem' },
+    { name: 'MVP Colony', description: 'Established locality with amenities', link: '/mvp-colony' },
+    { name: 'Gajuwaka', description: 'Budget-friendly residential area', link: '/gajuwaka' },
     { name: 'Rushikonda', description: 'Beachside living with scenic views', link: '/properties?location=Visakhapatnam&locality=Rushikonda' }
   ]
 
   return (
     <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">
+      <SEOHead
+        title="Vizag Property – Flats, Villas & Plots for Sale in Visakhapatnam"
+        description="Flats, villas and plots for sale across Visakhapatnam."
+        canonicalUrl="https://vizagproperty.co.in/"
+      />
       <section className="bg-gradient-to-br from-primary-600 to-primary-800 text-white py-16 px-4">
         <div className="max-w-7xl mx-auto">
           <div className="max-w-4xl">

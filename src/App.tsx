@@ -189,6 +189,11 @@ function AppContent() {
               <Route path="/rera-approved-projects-vizag" element={<RERAAuthorityPage />} />
               
               <Route path="/localities" element={<LocalityDirectoryPage />} />
+              <Route path="/localities/madhurawada" element={<Navigate to="/madhurawada" replace />} />
+              <Route path="/localities/yendada" element={<Navigate to="/yendada" replace />} />
+              <Route path="/localities/pm-palem" element={<Navigate to="/pm-palem" replace />} />
+              <Route path="/localities/mvp-colony" element={<Navigate to="/mvp-colony" replace />} />
+              <Route path="/localities/gajuwaka" element={<Navigate to="/gajuwaka" replace />} />
               <Route path="/localities/:localitySlug" element={<LocalityHubPage />} />
               
               <Route path="/projects" element={<NewProjectsPage />} />

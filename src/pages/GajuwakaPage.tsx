@@ -1,3 +1,4 @@
+import { SEOHead } from '../components/SEOHead'
 import { useEffect, useState } from 'react'
 import { Home, TrendingUp, MapPin, DollarSign, Building2, Landmark, CheckCircle, ArrowLeft, MessageCircle } from 'lucide-react'
 import { supabase } from '../lib/supabase'
@@ -11,11 +12,6 @@ export function GajuwakaPage() {
   const [loading, setLoading] = useState(true)
 
   useEffect(() => {
-    document.title = 'Property in Gajuwaka Vizag | Budget-Friendly Flats, Villas & Plots for Sale'
-    const metaDescription = document.querySelector('meta[name="description"]')
-    if (metaDescription) {
-      metaDescription.setAttribute('content', 'Find budget-friendly flats, villas and plots for sale & rent in Gajuwaka, Vizag. Affordable properties with good connectivity and growing infrastructure.')
-    }
 
     loadGajuwakaProperties()
   }, [])
@@ -39,13 +35,18 @@ export function GajuwakaPage() {
   }
 
   const nearbyAreas = [
-    { name: 'MVP Colony', distance: '5 km', link: '/vizag/mvp-colony' },
-    { name: 'PM Palem', distance: '8 km', link: '/vizag/pm-palem' },
-    { name: 'Madhurawada', distance: '12 km', link: '/vizag/madhurawada' },
+    { name: 'MVP Colony', distance: '5 km', link: '/mvp-colony' },
+    { name: 'PM Palem', distance: '8 km', link: '/pm-palem' },
+    { name: 'Madhurawada', distance: '12 km', link: '/madhurawada' },
   ]
 
   return (
     <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">
+      <SEOHead
+        title="Property in Gajuwaka, Vizag | Flats, Houses & Shops for Sale"
+        description="Flats, houses and shops in Gajuwaka near Vizag Steel Plant and the port. Affordable prices and steady rental demand."
+        canonicalUrl="https://vizagproperty.co.in/gajuwaka"
+      />
       <section className="bg-gradient-to-br from-teal-600 to-teal-800 text-white py-12 px-4">
         <div className="max-w-7xl mx-auto">
           <a

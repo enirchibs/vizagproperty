@@ -4,6 +4,7 @@ import { supabase } from '../../lib/supabase';
 import { Property } from '../../types';
 import { PropertyCard } from '../../components/PropertyCard';
 import { SEOHead } from '../../components/SEOHead';
+import { NotFoundPage } from '../NotFoundPage';
 import { sortPropertiesGlobalPreference } from '../../lib/searchFilters';
 import { openWhatsApp } from '../../lib/whatsapp';
 import { MapPin, MessageCircle } from 'lucide-react';
@@ -289,6 +290,11 @@ export function LocalityHubPage() {
     }
   ];
 
+  // Only localities we have real information about get a page; anything else is a 404.
+  if (!LOCALITY_DATA[slug]) {
+    return <NotFoundPage />
+  }
+
   return (
     <div className="min-h-screen bg-gray-50 pb-16">
       <SEOHead
@@ -517,12 +523,12 @@ export function LocalityHubPage() {
             </span>
             <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-3 mt-3">
               {[
-                { name: 'Madhurawada', slug: '/localities/madhurawada' },
-                { name: 'Yendada', slug: '/localities/yendada' },
+                { name: 'Madhurawada', slug: '/madhurawada' },
+                { name: 'Yendada', slug: '/yendada' },
                 { name: 'Rushikonda', slug: '/localities/rushikonda' },
-                { name: 'PM Palem', slug: '/localities/pm-palem' },
-                { name: 'Gajuwaka', slug: '/localities/gajuwaka' },
-                { name: 'MVP Colony', slug: '/localities/mvp-colony' }
+                { name: 'PM Palem', slug: '/pm-palem' },
+                { name: 'Gajuwaka', slug: '/gajuwaka' },
+                { name: 'MVP Colony', slug: '/mvp-colony' }
               ].map(l => (
                 <Link
                   key={l.name}

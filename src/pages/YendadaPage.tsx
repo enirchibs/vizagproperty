@@ -12,11 +12,6 @@ export function YendadaPage() {
   const [loading, setLoading] = useState(true)
 
   useEffect(() => {
-    document.title = 'Property in Yendada Vizag | Premium Flats, Villas & Plots for Sale'
-    const metaDescription = document.querySelector('meta[name="description"]')
-    if (metaDescription) {
-      metaDescription.setAttribute('content', 'Find premium flats, villas and plots for sale & rent in Yendada, Vizag. Beachside living with luxury apartments and excellent amenities.')
-    }
 
     loadYendadaProperties()
   }, [])
@@ -40,9 +35,9 @@ export function YendadaPage() {
   }
 
   const nearbyAreas = [
-    { name: 'Madhurawada', distance: '4 km', link: '/vizag/madhurawada' },
+    { name: 'Madhurawada', distance: '4 km', link: '/madhurawada' },
     { name: 'Rushikonda', distance: '2 km', link: '/properties?location=Rushikonda' },
-    { name: 'PM Palem', distance: '6 km', link: '/vizag/pm-palem' },
+    { name: 'PM Palem', distance: '6 km', link: '/pm-palem' },
   ]
 
   return (

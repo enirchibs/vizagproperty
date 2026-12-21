@@ -25,12 +25,7 @@ export default function VMRDAApprovedPlotsPage() {
   const [showZeroResultsModal, setShowZeroResultsModal] = useState(false)
 
   useEffect(() => {
-    document.title = 'VMRDA L.P. Number Search & Approved Plots in Vizag'
 
-    const metaDescription = document.querySelector('meta[name="description"]')
-    if (metaDescription) {
-      metaDescription.setAttribute('content', 'Buy VMRDA approved plots in Vizag. Explore gated community plots, open plots, and residential plots in Madhurawada, PM Palem, Yendada. Safe & legal VMRDA plots.')
-    }
 
     const faqSchema = {
       "@context": "https://schema.org",

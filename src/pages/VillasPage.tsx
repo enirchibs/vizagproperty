@@ -21,12 +21,7 @@ export default function VillasPage() {
   const [selectedBHK, setSelectedBHK] = useState('')
 
   useEffect(() => {
-    document.title = 'Villas in Vizag | Luxury Villas for Sale in Visakhapatnam'
 
-    const metaDescription = document.querySelector('meta[name="description"]')
-    if (metaDescription) {
-      metaDescription.setAttribute('content', 'Discover premium villas in Vizag including independent villas, luxury gated community villas, and beach-facing homes. Suitable for families and long-term buyers.')
-    }
 
     const faqSchema = {
       "@context": "https://schema.org",

@@ -40,6 +40,10 @@ const STATIC = [
   '/home-loans/affordability', '/home-loans/stamp-duty', '/home-loans/documents',
 ];
 
+// Every page in the shared title table is a real page, so list those too.
+const pageMeta = JSON.parse(fs.readFileSync(path.join(root, 'src', 'data', 'pageMeta.json'), 'utf8'));
+for (const r of Object.keys(pageMeta)) if (!STATIC.includes(r)) STATIC.push(r);
+
 const day = d => (d ? new Date(d) : new Date()).toISOString().slice(0, 10);
 const urls = STATIC.map(p => ({ loc: BASE + p, lastmod: day() }));
 

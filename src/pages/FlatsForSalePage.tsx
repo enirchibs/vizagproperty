@@ -23,12 +23,7 @@ export default function FlatsForSalePage() {
   const [showZeroResultsModal, setShowZeroResultsModal] = useState(false)
 
   useEffect(() => {
-    document.title = 'Flats for Sale in Vizag | 2 BHK, 3 BHK Apartments in Visakhapatnam'
 
-    const metaDescription = document.querySelector('meta[name="description"]')
-    if (metaDescription) {
-      metaDescription.setAttribute('content', 'Buy flats in Vizag with best prices. Explore 2 BHK, 3 BHK apartments for sale in Madhurawada, MVP Colony, PM Palem. Premium vizag flats for sale with excellent amenities.')
-    }
 
     const faqSchema = {
       "@context": "https://schema.org",

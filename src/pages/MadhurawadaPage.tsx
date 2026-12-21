@@ -11,11 +11,6 @@ export function MadhurawadaPage() {
   const [loading, setLoading] = useState(true)
 
   useEffect(() => {
-    document.title = 'Property in Madhurawada Vizag | Flats, Villas & Plots for Sale'
-    const metaDescription = document.querySelector('meta[name="description"]')
-    if (metaDescription) {
-      metaDescription.setAttribute('content', 'Find verified flats, villas and plots for sale & rent in Madhurawada, Vizag. AI-powered property search with transparent pricing.')
-    }
 
     loadMadhurawadaProperties()
   }, [])

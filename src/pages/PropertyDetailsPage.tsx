@@ -294,8 +294,11 @@ export function PropertyDetailsPage() {
     }
   };
 
-  const pageTitle = `${property.title} - ${property.location ?? property.city ?? 'Visakhapatnam'} | VizagProperty`;
-  const pageDesc = `${property.title} in ${property.location ?? property.city ?? 'Visakhapatnam'}. ${property.bedrooms ? property.bedrooms + ' BHK, ' : ''}${property.area_sqft} sqft. ${property.listing_type === 'sale' ? 'For Sale' : 'For Rent'}. Contact now for more details.`;
+  // Keep in step with scripts/prerender-meta.mjs, which writes the same title into static HTML.
+  const area = (property as any).localities?.name as string | undefined;
+  const where = area ? `${area}, Vizag` : 'Visakhapatnam';
+  const pageTitle = `${property.title} in ${where} | VizagProperty`;
+  const pageDesc = `${property.title} in ${where}. ${property.bedrooms ? property.bedrooms + ' BHK, ' : ''}${property.area_sqft ? property.area_sqft + ' sq.ft, ' : ''}${property.listing_type === 'sale' ? 'for sale' : 'for rent'}. Contact the owner directly on Vizag Property.`;
   const canonicalUrl = `https://vizagproperty.co.in/property/${property.id}`;
 
   return (

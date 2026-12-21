@@ -460,12 +460,12 @@ export function HubLandingPage() {
             </h3>
             <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-3">
               {[
-                { name: 'Madhurawada', slug: '/localities/madhurawada' },
-                { name: 'Yendada', slug: '/localities/yendada' },
+                { name: 'Madhurawada', slug: '/madhurawada' },
+                { name: 'Yendada', slug: '/yendada' },
                 { name: 'Rushikonda', slug: '/localities/rushikonda' },
-                { name: 'PM Palem', slug: '/localities/pm-palem' },
-                { name: 'Gajuwaka', slug: '/localities/gajuwaka' },
-                { name: 'MVP Colony', slug: '/localities/mvp-colony' }
+                { name: 'PM Palem', slug: '/pm-palem' },
+                { name: 'Gajuwaka', slug: '/gajuwaka' },
+                { name: 'MVP Colony', slug: '/mvp-colony' }
               ].map(loc => (
                 <Link
                   key={loc.name}

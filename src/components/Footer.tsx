@@ -4,11 +4,11 @@ import { Link } from 'react-router-dom'
 
 export function Footer() {
   const localities = [
-    { name: 'Madhurawada', path: '/vizag/madhurawada' },
-    { name: 'Yendada', path: '/vizag/yendada' },
-    { name: 'PM Palem', path: '/vizag/pm-palem' },
-    { name: 'MVP Colony', path: '/vizag/mvp-colony' },
-    { name: 'Gajuwaka', path: '/vizag/gajuwaka' },
+    { name: 'Madhurawada', path: '/madhurawada' },
+    { name: 'Yendada', path: '/yendada' },
+    { name: 'PM Palem', path: '/pm-palem' },
+    { name: 'MVP Colony', path: '/mvp-colony' },
+    { name: 'Gajuwaka', path: '/gajuwaka' },
     { name: 'All Vizag Areas', path: '/vizag' },
   ]
 

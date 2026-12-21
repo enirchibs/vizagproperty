@@ -1,3 +1,4 @@
+import { SEOHead } from '../components/SEOHead'
 import { useEffect, useState } from 'react'
 import { Home, TrendingUp, MapPin, DollarSign, Building2, Landmark, CheckCircle, ArrowLeft, MessageCircle } from 'lucide-react'
 import { supabase } from '../lib/supabase'
@@ -11,11 +12,6 @@ export function MVPColonyPage() {
   const [loading, setLoading] = useState(true)
 
   useEffect(() => {
-    document.title = 'Property in MVP Colony Vizag | Established Flats, Villas & Plots for Sale'
-    const metaDescription = document.querySelector('meta[name="description"]')
-    if (metaDescription) {
-      metaDescription.setAttribute('content', 'Find quality flats, villas and plots for sale & rent in MVP Colony, Vizag. Established locality with complete amenities and family-friendly environment.')
-    }
 
     loadMVPColonyProperties()
   }, [])
@@ -39,13 +35,18 @@ export function MVPColonyPage() {
   }
 
   const nearbyAreas = [
-    { name: 'Gajuwaka', distance: '5 km', link: '/vizag/gajuwaka' },
-    { name: 'PM Palem', distance: '7 km', link: '/vizag/pm-palem' },
-    { name: 'Madhurawada', distance: '10 km', link: '/vizag/madhurawada' },
+    { name: 'Gajuwaka', distance: '5 km', link: '/gajuwaka' },
+    { name: 'PM Palem', distance: '7 km', link: '/pm-palem' },
+    { name: 'Madhurawada', distance: '10 km', link: '/madhurawada' },
   ]
 
   return (
     <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">
+      <SEOHead
+        title="Property in MVP Colony, Vizag | Flats & Houses for Sale"
+        description="Flats and houses in MVP Colony, Vizag's established central neighbourhood. Prices, rentals and current listings."
+        canonicalUrl="https://vizagproperty.co.in/mvp-colony"
+      />
       <section className="bg-gradient-to-br from-orange-600 to-orange-800 text-white py-12 px-4">
         <div className="max-w-7xl mx-auto">
           <a

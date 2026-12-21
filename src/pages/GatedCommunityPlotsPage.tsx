@@ -1,3 +1,4 @@
+import { SEOHead } from '../components/SEOHead'
 import { useState, useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import { Search, MapPin, Building2, CheckCircle2, ArrowRight, Phone, Shield, Zap, Users, TrendingUp, Mic, MicOff, X, MessageCircle } from 'lucide-react'
@@ -16,12 +17,7 @@ export default function GatedCommunityPlotsPage() {
   const [selectedBudget, setSelectedBudget] = useState('')
 
   useEffect(() => {
-    document.title = 'Plots in Gated Community in Vizag | VMRDA Approved Plots for Sale'
 
-    const metaDescription = document.querySelector('meta[name="description"]')
-    if (metaDescription) {
-      metaDescription.setAttribute('content', 'Buy plots in gated community in Vizag with 24/7 security, modern amenities, and VMRDA approval. Secure living with growth potential as new data centres and IT companies come to Vizag. Explore gated projects.')
-    }
 
     const faqSchema = {
       "@context": "https://schema.org",
@@ -106,6 +102,11 @@ export default function GatedCommunityPlotsPage() {
 
   return (
     <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">
+      <SEOHead
+        title="Plots in Gated Community in Vizag | Visakhapatnam Gated Layouts"
+        description="Plots in gated communities in Vizag with security, internal roads and amenities. Compare gated layouts across Visakhapatnam and check VMRDA approval before buying."
+        canonicalUrl="https://vizagproperty.co.in/gated-community-plots-vizag"
+      />
       <section className="relative bg-gradient-to-r from-green-600 to-green-700 text-white py-20 px-4">
         <div className="absolute inset-0 bg-black/10"></div>
         <div className="relative max-w-7xl mx-auto">
