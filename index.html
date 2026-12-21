@@ -1,8 +1,7 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-4T741LN2PJ"></script>
+    <!-- Google tag (gtag.js): events queue in dataLayer at once; the script itself loads after the page (see end of <head>) -->
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
@@ -10,8 +9,11 @@
 
       gtag('config', 'G-4T741LN2PJ');
     </script>
+    <meta name="google-adsense-account" content="ca-pub-4884795866006801">
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/png" sizes="512x512" href="/dist/assets/favicon3.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/favicon.png" />
+    <link rel="preload" as="image" type="image/webp" href="/vizag_beach_kailasagiri.webp" fetchpriority="high" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Find your dream property in Vizag. Explore the best Vizag real estate, verified properties for sale, VMRDA plots, and flats. Leading Visakhapatnam property platform.">
     <meta name="keywords" content="vizag real estate, vizag properties, vizag property, vizag property for sale, visakhapatnam property, property in vizag, property in visakhapatnam">
@@ -21,10 +23,11 @@
     {
       "@context": "https://schema.org",
       "@type": "RealEstateAgent",
-      "name": "Vizag Property Experts",
-      "description": "Leading platform for vizag real estate, vizag properties for sale, and visakhapatnam property listings.",
+      "name": "VizagProperty",
+      "description": "Property listings for Visakhapatnam (Vizag): plots, flats, villas, hostels and commercial space from owners and builders.",
       "url": "https://vizagproperty.co.in",
       "logo": "https://vizagproperty.co.in/assets/logo/vizag-property-logo.png",
+      "image": "https://vizagproperty.co.in/og-image.jpg",
       "email": "admin@vizagproperty.co.in",
       "address": {
         "@type": "PostalAddress",
@@ -63,17 +66,15 @@
         "Buy Property",
         "Rent Property",
         "Sell Property",
-        "AI Property Recommendations",
         "Property Listing"
-      ],
-      "priceRange": "$$"
+      ]
     }
     </script>
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "WebSite",
-      "name": "Vizag Property Experts",
+      "name": "VizagProperty",
       "url": "https://vizagproperty.co.in",
       "potentialAction": {
         "@type": "SearchAction",
@@ -83,12 +84,28 @@
     }
     </script>
     
-    <!-- Google AdSense -->
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4884795866006801"
-     crossorigin="anonymous"></script>
+    <!-- Google Analytics and AdSense load once the page has finished loading, or on the first tap or scroll, so they don't hold up the first paint -->
+    <script>
+      (function () {
+        var done = false;
+        function add(src, cross) {
+          var s = document.createElement('script');
+          s.async = true; s.src = src;
+          if (cross) s.crossOrigin = 'anonymous';
+          document.head.appendChild(s);
+        }
+        function load() {
+          if (done) return; done = true;
+          add('https://www.googletagmanager.com/gtag/js?id=G-4T741LN2PJ');
+          add('https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4884795866006801', true);
+        }
+        ['pointerdown', 'keydown', 'scroll', 'touchstart'].forEach(function (e) {
+          window.addEventListener(e, load, { once: true, passive: true });
+        });
+        window.addEventListener('load', function () { setTimeout(load, 2500); });
+      })();
+    </script>
 
-    <!-- Google Maps JavaScript API -->
-    <script async src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDyFuyLSP9rUaNmZz3Yj45F-b0jM8Rs3UA&libraries=places"></script>
   </head>
   <body>
     <div id="root"></div>

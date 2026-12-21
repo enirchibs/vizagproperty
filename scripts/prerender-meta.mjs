@@ -24,12 +24,14 @@ function render(route, { title, description, image }) {
     `<meta property="og:title" content="${esc(title)}">`,
     `<meta property="og:description" content="${esc(description)}">`,
     `<meta property="og:url" content="${url}">`,
-    image ? `<meta property="og:image" content="${esc(image)}">` : '',
+    `<meta property="og:image" content="${esc(image || BASE + '/og-image.jpg')}">`,
   ].filter(Boolean).join('\n    ');
   let html = template
     .replace(/<title>[\s\S]*?<\/title>/, '')
     .replace(/<meta name="description"[^>]*>/, '')
     .replace(/<link rel="canonical"[^>]*>/, '');
+  // The hero image is only on the home page; don't make other pages download it first.
+  if (route !== '/') html = html.replace(/\s*<link rel="preload" as="image"[^>]*>/, '');
   return html.replace('<meta charset="UTF-8" />', `<meta charset="UTF-8" />\n    ${head}`);
 }
 

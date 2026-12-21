@@ -1,5 +1,5 @@
 // Google Maps Configuration for VizagProperty
-// Uses raw Google Maps JavaScript API loaded via script tag in index.html
+// Google Maps JavaScript API is loaded on demand by waitForGoogleMaps()
 
 /** Center of Visakhapatnam */
 export const VIZAG_CENTER = { lat: 17.6868, lng: 83.2185 } as const
@@ -160,35 +160,38 @@ export function getMarkerColor(propertyType: string): string {
   return MARKER_COLORS[propertyType] ?? MARKER_COLORS.default
 }
 
+const MAPS_SRC =
+  'https://maps.googleapis.com/maps/api/js?key=AIzaSyDyFuyLSP9rUaNmZz3Yj45F-b0jM8Rs3UA&libraries=places'
+
+let mapsPromise: Promise<void> | null = null
+
 /**
- * Polls for `window.google.maps` to become available.
- * Resolves once the Google Maps JS API is ready, or rejects after 10 s.
+ * Loads the Google Maps JS API the first time a map is shown, instead of on every page.
+ * Resolves once `google.maps` is ready, or rejects after 10 s.
  */
 export function waitForGoogleMaps(): Promise<void> {
-  return new Promise<void>((resolve, reject) => {
-    // Already loaded
-    if (typeof google !== 'undefined' && google.maps) {
+  if (typeof google !== 'undefined' && google.maps) return Promise.resolve()
+  if (mapsPromise) return mapsPromise
+
+  mapsPromise = new Promise<void>((resolve, reject) => {
+    const script = document.createElement('script')
+    script.src = MAPS_SRC
+    script.async = true
+    const timer = setTimeout(() => {
+      mapsPromise = null
+      reject(new Error('Google Maps JavaScript API failed to load within 10 seconds.'))
+    }, 10_000)
+    script.onload = () => {
+      clearTimeout(timer)
       resolve()
-      return
     }
-
-    const interval = 100 // ms
-    const timeout = 10_000 // ms
-    let elapsed = 0
-
-    const timer = setInterval(() => {
-      elapsed += interval
-
-      if (typeof google !== 'undefined' && google.maps) {
-        clearInterval(timer)
-        resolve()
-        return
-      }
-
-      if (elapsed >= timeout) {
-        clearInterval(timer)
-        reject(new Error('Google Maps JavaScript API failed to load within 10 seconds.'))
-      }
-    }, interval)
+    script.onerror = () => {
+      clearTimeout(timer)
+      mapsPromise = null
+      script.remove()
+      reject(new Error('Google Maps JavaScript API failed to load.'))
+    }
+    document.head.appendChild(script)
   })
+  return mapsPromise
 }

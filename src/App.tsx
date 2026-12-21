@@ -5,7 +5,6 @@ import { SearchProvider } from './contexts/SearchContext'
 import { ErrorBoundary } from './components/ErrorBoundary'
 import { Header } from './components/Header'
 import { Footer } from './components/Footer'
-import { ChatBot } from './components/ChatBot'
 import { ProtectedRoute } from './components/ProtectedRoute'
 import { UsernameModal } from './components/UsernameModal'
 import { HomePage } from './pages/HomePage'
@@ -23,6 +22,13 @@ const lazyWithRetry = (componentImport: () => Promise<any>) =>
       throw error
     }
   })
+
+// The chat widget isn't needed for the first paint; load it separately and never let it break the page.
+const ChatBot = lazy(() =>
+  import('./components/ChatBot')
+    .then(m => ({ default: m.ChatBot }))
+    .catch(() => ({ default: () => null }))
+)
 
 const LoginPage = lazyWithRetry(() => import('./pages/LoginPage').then(m => ({ default: m.LoginPage })))
 const PropertiesPage = lazyWithRetry(() => import('./pages/PropertiesPage').then(m => ({ default: m.PropertiesPage })))
@@ -244,7 +250,9 @@ function AppContent() {
           </ErrorBoundary>
         </Suspense>
         <Footer />
-        <ChatBot />
+        <Suspense fallback={null}>
+          <ChatBot />
+        </Suspense>
 
         {showUsernamePrompt && (
           <UsernameModal onClose={() => setShowUsernamePrompt(false)} />

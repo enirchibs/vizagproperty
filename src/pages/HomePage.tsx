@@ -8,7 +8,6 @@ import { CategoryCards } from '../components/CategoryCards'
 import { StickyMobileNav } from '../components/StickyMobileNav'
 import { AuthModal } from '../components/AuthModal'
 import { SEOHead } from '../components/SEOHead'
-import { HeatMap } from '../components/HeatMap'
 import { SponsoredBanners } from '../components/SponsoredBanners'
 
 import { PropertyCard } from '../components/PropertyCard'
@@ -82,13 +81,13 @@ export function HomePage() {
       {/* 1. Hero Section */}
       <div 
         className="relative flex flex-col justify-center items-center text-white px-4 pt-8 md:pt-12 pb-10 md:pb-14 bg-cover bg-center overflow-hidden"
-        style={{ backgroundImage: `url('/vizag_beach_kailasagiri.png')` }}
+        style={{ backgroundImage: `url('/vizag_beach_kailasagiri.webp')` }}
       >
-        <div className="absolute inset-0 bg-slate-950/75 z-0 backdrop-blur-[2px]"></div>
+        <div className="absolute inset-0 bg-slate-950/75 z-0"></div>
 
         {/* Animated ambient glow spheres */}
-        <div className="absolute -top-20 -left-20 w-80 h-80 bg-sky-500/20 rounded-full blur-3xl animate-pulse pointer-events-none"></div>
-        <div className="absolute -bottom-20 -right-20 w-80 h-80 bg-amber-500/20 rounded-full blur-3xl animate-pulse pointer-events-none" style={{ animationDelay: '1.5s' }}></div>
+        <div className="absolute -top-20 -left-20 w-80 h-80 bg-sky-500/20 rounded-full blur-3xl pointer-events-none"></div>
+        <div className="absolute -bottom-20 -right-20 w-80 h-80 bg-amber-500/20 rounded-full blur-3xl pointer-events-none"></div>
 
         <div className="relative z-10 w-full max-w-6xl mx-auto flex flex-col items-center text-center space-y-3">
           
@@ -106,8 +105,8 @@ export function HomePage() {
             <span className="tracking-wider font-black text-yellow-300 underline">7207550499</span>
           </a>
 
-          {/* Shrink and Expand Breathing Title */}
-          <div className="animate-pulse duration-1000">
+          {/* Title */}
+          <div>
             <h1 className="text-3xl md:text-5xl lg:text-6xl font-extrabold text-white leading-tight tracking-tight drop-shadow-xl transform hover:scale-105 transition-transform duration-500">
               Find Your <span className="text-yellow-400 drop-shadow-md">Dream Property</span> <br className="md:hidden" />
               <span className="text-teal-400 drop-shadow-md">in Vizag</span>
@@ -192,17 +191,6 @@ export function HomePage() {
       <SponsoredBanners />
 
 
-
-      {/* 5. Interactive Map Placeholder */}
-      <section className="py-20 px-4 bg-white">
-        <div className="max-w-7xl mx-auto text-center">
-          <h2 className="text-3xl md:text-4xl font-extrabold text-gray-900 mb-4">Explore Vizag on Map</h2>
-          <p className="text-gray-600 mb-10 max-w-2xl mx-auto">Click on localities to see average prices, price trends, and rental yields across Visakhapatnam.</p>
-          <div className="w-full mt-10">
-            <HeatMap />
-          </div>
-        </div>
-      </section>
 
       {/* 6. Why Choose VizagProperty */}
       <section className="py-20 bg-primary-900 text-white relative overflow-hidden">

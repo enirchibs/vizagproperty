@@ -215,7 +215,7 @@ export function HeroSearch({ onDropdownToggle }: { onDropdownToggle?: (open: boo
         ))}
         {/* Post free ad link */}
         <div className="ml-auto hidden lg:block pb-2 pr-4">
-          <Link to="/add-property" className="text-lg font-bold text-red-600 bg-yellow-400 hover:bg-yellow-500 px-6 py-2.5 rounded-lg transition-colors shadow-lg animate-heartbeat inline-block">
+          <Link to="/add-property" className="text-lg font-bold text-red-700 bg-yellow-400 hover:bg-yellow-500 px-6 py-2.5 rounded-lg transition-colors shadow-lg animate-heartbeat inline-block">
             Post Free Property Ad
           </Link>
         </div>
@@ -234,7 +234,7 @@ export function HeroSearch({ onDropdownToggle }: { onDropdownToggle?: (open: boo
               {selectedLocations.map(loc => (
                 <span key={loc} className="flex items-center gap-1 bg-gray-900 text-white px-2.5 py-1 rounded-md text-xs font-semibold whitespace-nowrap">
                   {loc}
-                  <button onClick={() => removeLocation(loc)} className="hover:text-red-300 rounded p-0.5 transition-colors ml-0.5">
+                  <button onClick={() => removeLocation(loc)} aria-label={`Remove ${loc}`} className="hover:text-red-300 rounded p-0.5 transition-colors ml-0.5">
                     <X className="w-3 h-3" />
                   </button>
                 </span>
@@ -555,7 +555,7 @@ export function HeroSearch({ onDropdownToggle }: { onDropdownToggle?: (open: boo
       {/* Mobile Post Ad Link */}
       {!showLocationDropdown && (
         <div className="lg:hidden w-full mt-6 flex justify-center">
-           <Link to="/add-property" className="text-lg font-bold text-red-600 bg-yellow-400 hover:bg-yellow-500 px-8 py-3.5 rounded-full shadow-[0_4px_20px_rgba(250,204,21,0.5)] transition-all animate-heartbeat">
+           <Link to="/add-property" className="text-lg font-bold text-red-700 bg-yellow-400 hover:bg-yellow-500 px-8 py-3.5 rounded-full shadow-[0_4px_20px_rgba(250,204,21,0.5)] transition-all animate-heartbeat">
               Post Free Property Ad
            </Link>
         </div>

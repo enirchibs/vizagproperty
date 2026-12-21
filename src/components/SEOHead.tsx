@@ -84,7 +84,7 @@ export function SEOHead({
     setMetaTag('meta[property="og:image"]', 'property', 'og:image', ogImage);
     setMetaTag('meta[property="og:url"]', 'property', 'og:url', targetCanonical);
     setMetaTag('meta[property="og:type"]', 'property', 'og:type', 'website');
-    setMetaTag('meta[property="og:site_name"]', 'property', 'og:site_name', 'Vizag Property Experts');
+    setMetaTag('meta[property="og:site_name"]', 'property', 'og:site_name', 'VizagProperty');
 
     // 7. Update Twitter Card Meta Tags
     setMetaTag('meta[name="twitter:card"]', 'name', 'twitter:card', 'summary_large_image');

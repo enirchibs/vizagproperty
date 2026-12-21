@@ -171,7 +171,7 @@ export function Header() {
                 <>
                   <a
                     href="/add-property"
-                    className="flex bg-yellow-400 text-red-600 px-3 md:px-7 py-1.5 md:py-2.5 rounded-full hover:bg-yellow-500 hover:shadow-lg transition-all font-bold shadow-sm text-sm md:text-lg whitespace-nowrap items-center animate-heartbeat"
+                    className="flex bg-yellow-400 text-red-700 px-3 md:px-7 py-1.5 md:py-2.5 rounded-full hover:bg-yellow-500 hover:shadow-lg transition-all font-bold shadow-sm text-sm md:text-lg whitespace-nowrap items-center animate-heartbeat"
                   >
                     Post Free Property Ad
                   </a>
@@ -232,13 +232,13 @@ export function Header() {
                 <>
                   <button
                     onClick={handlePostPropertyClick}
-                    className="flex bg-yellow-400 text-red-600 px-3 md:px-7 py-1.5 md:py-2.5 rounded-full hover:bg-yellow-500 hover:shadow-lg transition-all font-bold shadow-sm text-sm md:text-lg whitespace-nowrap items-center animate-heartbeat"
+                    className="flex bg-yellow-400 text-red-700 px-3 md:px-7 py-1.5 md:py-2.5 rounded-full hover:bg-yellow-500 hover:shadow-lg transition-all font-bold shadow-sm text-sm md:text-lg whitespace-nowrap items-center animate-heartbeat"
                   >
                     Post Free Property Ad
                   </button>
                   <button
                     onClick={handleLoginClick}
-                    className="md:hidden inline-flex h-10 min-w-0 items-center justify-center rounded-lg bg-green-500 px-2.5 text-xs font-semibold text-white whitespace-nowrap transition-colors hover:bg-green-600"
+                    className="md:hidden inline-flex h-10 min-w-0 items-center justify-center rounded-lg bg-green-700 px-2.5 text-xs font-semibold text-white whitespace-nowrap transition-colors hover:bg-green-800"
                   >
                     Login
                   </button>

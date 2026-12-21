@@ -215,7 +215,7 @@ export function PropertyCard({ property }: PropertyCardProps) {
             <div className="text-lg md:text-xl font-black text-primary-600">
               {formatPrice(property.price)}
             </div>
-            <span className="text-[11px] font-bold uppercase tracking-wider text-gray-500 bg-gray-100 px-2 py-0.5 rounded">
+            <span className="text-[11px] font-bold uppercase tracking-wider text-gray-600 bg-gray-100 px-2 py-0.5 rounded">
               {property.listing_type || 'Sale'}
             </span>
           </div>
@@ -261,7 +261,7 @@ export function PropertyCard({ property }: PropertyCardProps) {
           </button>
           <button
             onClick={handleWhatsApp}
-            className="flex-1 bg-green-600 text-white hover:bg-green-700 px-3 py-1.5 rounded-lg font-bold text-xs transition-all duration-200 active:scale-95 flex items-center justify-center gap-1.5 shadow-sm"
+            className="flex-1 bg-green-700 text-white hover:bg-green-800 px-3 py-1.5 rounded-lg font-bold text-xs transition-all duration-200 active:scale-95 flex items-center justify-center gap-1.5 shadow-sm"
           >
             <MessageCircle className="h-3.5 w-3.5" />
             WhatsApp
