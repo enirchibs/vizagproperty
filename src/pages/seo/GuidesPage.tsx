@@ -23,12 +23,11 @@ export function GuidesPage() {
 
   const projectGuides = [
     { title: 'New & Upcoming Projects in Vizag', link: '/projects', desc: 'Explore newly launched gated communities, luxury sea-facing apartments, and VMRDA plot townships.' },
-    { title: 'RERA Approved Projects Directory', link: '/rera-approved-projects-vizag', desc: 'Search official AP RERA registered building projects with verified escrow bank accounts.' },
-    { title: 'Top Builder Profiles & Reviews', link: '/top-builders-vizag', desc: 'Track records, construction quality standards, and delivered projects of leading Visakhapatnam developers.' }
+    { title: 'RERA Approved Projects Directory', link: '/rera-approved-projects-vizag', desc: 'Search official AP RERA registered building projects with verified escrow bank accounts.' }
   ];
 
   const newsGuides = [
-    { title: 'Vizag Real Estate News & Market Reports', link: '/news', desc: 'Latest updates on property price movements, market trends, and commercial real estate announcements.' },
+    { title: 'Vizag Market Trends & Valuation', link: '/market-trends', desc: 'Property price movements and market trends across Visakhapatnam localities.' },
     { title: 'Metro Rail & Infrastructure Expansion', link: '/blog', desc: 'Government announcements regarding Vizag Metro Rail, 6-lane coastal highways, and IT SEZ corridors.' }
   ];
 

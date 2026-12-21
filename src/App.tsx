@@ -71,8 +71,6 @@ const CalculatorPage = lazyWithRetry(() => import('./pages/CalculatorPage').then
 const MarketTrendsPage = lazyWithRetry(() => import('./pages/MarketTrendsPage').then(m => ({ default: m.MarketTrendsPage })))
 const NRIInvestmentPage = lazyWithRetry(() => import('./pages/NRIInvestmentPage').then(m => ({ default: m.NRIInvestmentPage })))
 const LegalVerificationPage = lazyWithRetry(() => import('./pages/LegalVerificationPage').then(m => ({ default: m.LegalVerificationPage })))
-const TopBuildersPage = lazyWithRetry(() => import('./pages/TopBuildersPage').then(m => ({ default: m.TopBuildersPage })))
-const RealEstateNewsPage = lazyWithRetry(() => import('./pages/RealEstateNewsPage').then(m => ({ default: m.RealEstateNewsPage })))
 const HomeLoanHubPage = lazyWithRetry(() => import('./pages/homeloans/HomeLoanHubPage').then(m => ({ default: m.HomeLoanHubPage })))
 const CompareBanksPage = lazyWithRetry(() => import('./pages/homeloans/CompareBanksPage').then(m => ({ default: m.CompareBanksPage })))
 const BankDetailsPage = lazyWithRetry(() => import('./pages/homeloans/BankDetailsPage').then(m => ({ default: m.BankDetailsPage })))
@@ -82,21 +80,19 @@ const AffordabilityCalculatorPage = lazyWithRetry(() => import('./pages/homeloan
 const StampDutyCalculatorPage = lazyWithRetry(() => import('./pages/homeloans/calculators/StampDutyCalculatorPage').then(m => ({ default: m.StampDutyCalculatorPage })))
 const DocumentChecklistPage = lazyWithRetry(() => import('./pages/homeloans/DocumentChecklistPage').then(m => ({ default: m.DocumentChecklistPage })))
 const HomeLoanGuidePage = lazyWithRetry(() => import('./pages/homeloans/HomeLoanGuidePage').then(m => ({ default: m.HomeLoanGuidePage })))
-const ProgrammaticSEOLandingPage = lazyWithRetry(() => import('./pages/seo/ProgrammaticSEOLandingPage').then(m => ({ default: m.ProgrammaticSEOLandingPage })))
 const HubLandingPage = lazyWithRetry(() => import('./pages/seo/HubLandingPage').then(m => ({ default: m.HubLandingPage })))
 const LocalityHubPage = lazyWithRetry(() => import('./pages/seo/LocalityHubPage').then(m => ({ default: m.LocalityHubPage })))
 const PropertyPricesPage = lazyWithRetry(() => import('./pages/seo/PropertyPricesPage').then(m => ({ default: m.PropertyPricesPage })))
 const LocalityDirectoryPage = lazyWithRetry(() => import('./pages/seo/LocalityDirectoryPage').then(m => ({ default: m.LocalityDirectoryPage })))
-const AgentsPage = lazyWithRetry(() => import('./pages/seo/AgentsPage').then(m => ({ default: m.AgentsPage })))
 const NewProjectsPage = lazyWithRetry(() => import('./pages/seo/NewProjectsPage').then(m => ({ default: m.NewProjectsPage })))
 const GuidesPage = lazyWithRetry(() => import('./pages/seo/GuidesPage').then(m => ({ default: m.GuidesPage })))
 const VMRDAAuthorityPage = lazyWithRetry(() => import('./pages/seo/VMRDAAuthorityPage').then(m => ({ default: m.VMRDAAuthorityPage })))
-const VMRDALpDetailPage = lazyWithRetry(() => import('./pages/seo/VMRDALpDetailPage').then(m => ({ default: m.VMRDALpDetailPage })))
 const VMRDAMasterPlanPage = lazyWithRetry(() => import('./pages/seo/VMRDAMasterPlanPage').then(m => ({ default: m.VMRDAMasterPlanPage })))
 const VMRDAMasterPlanLandUsePage = lazyWithRetry(() => import('./pages/seo/VMRDAMasterPlanLandUsePage').then(m => ({ default: m.VMRDAMasterPlanLandUsePage })))
 const VMRDAMasterPlanRoadsPage = lazyWithRetry(() => import('./pages/seo/VMRDAMasterPlanRoadsPage').then(m => ({ default: m.VMRDAMasterPlanRoadsPage })))
 const VMRDAMasterPlanLocalityPage = lazyWithRetry(() => import('./pages/seo/VMRDAMasterPlanLocalityPage').then(m => ({ default: m.VMRDAMasterPlanLocalityPage })))
 const RERAAuthorityPage = lazyWithRetry(() => import('./pages/seo/RERAAuthorityPage').then(m => ({ default: m.RERAAuthorityPage })))
+const NotFoundPage = lazyWithRetry(() => import('./pages/NotFoundPage').then(m => ({ default: m.NotFoundPage })))
 const SEODashboardPage = lazyWithRetry(() => import('./pages/admin/SEODashboardPage').then(m => ({ default: m.SEODashboardPage })))
 function ScrollToTop() {
   const { pathname } = useLocation()
@@ -179,8 +175,6 @@ function AppContent() {
               <Route path="/market-trends" element={<MarketTrendsPage />} />
               <Route path="/nri-investments" element={<NRIInvestmentPage />} />
               <Route path="/legal-verification" element={<LegalVerificationPage />} />
-              <Route path="/builders" element={<TopBuildersPage />} />
-              <Route path="/news" element={<RealEstateNewsPage />} />
               {/* Premium Home Loan Ecosystem */}
               <Route path="/home-loans" element={<HomeLoanHubPage />} />
               <Route path="/home-loans/compare" element={<CompareBanksPage />} />
@@ -193,7 +187,6 @@ function AppContent() {
               <Route path="/home-loans/guide" element={<HomeLoanGuidePage />} />
               
               {/* New SEO Silo Routes */}
-              <Route path="/explore/:propertyType/in/:location" element={<ProgrammaticSEOLandingPage />} />
               <Route path="/plots/bhogapuram" element={<BhogapuramPlotsPage />} />
               <Route path="/residential/madhurawada" element={<MadhurawadaResidentialPage />} />
               <Route path="/commercial/office-space" element={<OfficeSpacePage />} />
@@ -219,7 +212,6 @@ function AppContent() {
               <Route path="/vmrda-approved-layouts-vizag" element={<VMRDAAuthorityPage />} />
               <Route path="/vmrda-approved-plots-vizag" element={<VMRDAAuthorityPage />} />
               <Route path="/vmrda-plots" element={<VMRDAAuthorityPage />} />
-              <Route path="/vmrda/lp/:slug" element={<VMRDALpDetailPage />} />
               <Route path="/vmrda/master-plan" element={<VMRDAMasterPlanPage />} />
               <Route path="/vmrda/master-plan-2041" element={<VMRDAMasterPlanPage />} />
               <Route path="/vmrda/master-plan/land-use" element={<VMRDAMasterPlanLandUsePage />} />
@@ -233,7 +225,6 @@ function AppContent() {
               <Route path="/localities/:localitySlug" element={<LocalityHubPage />} />
               
               <Route path="/projects" element={<NewProjectsPage />} />
-              <Route path="/agents" element={<AgentsPage />} />
               <Route path="/guides" element={<GuidesPage />} />
               
               {/* Partners */}
@@ -246,7 +237,14 @@ function AppContent() {
               <Route path="/admin/seo-dashboard" element={<SEODashboardPage />} />
 
               {/* 404 Catch-All Fallback */}
-              <Route path="*" element={<Navigate to="/" replace />} />
+              {/* Old URLs that were in the sitemap: send them to the real pages */}
+              <Route path="/about-us" element={<Navigate to="/about" replace />} />
+              <Route path="/nri-investment-vizag" element={<Navigate to="/nri-investments" replace />} />
+              <Route path="/home-loans/stamp-duty-calculator" element={<Navigate to="/home-loans/stamp-duty" replace />} />
+              <Route path="/home-loans/document-checklist" element={<Navigate to="/home-loans/documents" replace />} />
+
+              {/* 404: a real not-found page (noindex) instead of silently showing the homepage */}
+              <Route path="*" element={<NotFoundPage />} />
             </Routes>
           </ErrorBoundary>
         </Suspense>

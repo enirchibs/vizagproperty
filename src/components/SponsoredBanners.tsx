@@ -4,11 +4,11 @@ import { Star, Award, Crown, ArrowRight } from 'lucide-react';
 export function SponsoredBanners() {
   const sponsors = [
     {
-      title: "Top Builders in Vizag",
-      desc: "Premium builders offering luxury and quality constructions.",
+      title: "New Projects in Vizag",
+      desc: "Recently launched apartments and layouts listed on the site.",
       icon: Crown,
       color: "from-amber-500 to-orange-600",
-      link: "/builders",
+      link: "/projects",
       tag: "Premium"
     },
     {

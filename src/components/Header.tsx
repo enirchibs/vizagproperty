@@ -123,12 +123,6 @@ export function Header() {
               <a href="/about" className="text-white hover:text-primary-100 transition-colors font-medium text-sm lg:text-base whitespace-nowrap">
                 About Us
               </a>
-              <a href="/builders" className="text-white hover:text-primary-100 transition-colors font-medium text-sm lg:text-base whitespace-nowrap">
-                Top Builders
-              </a>
-              <a href="/news" className="text-white hover:text-primary-100 transition-colors font-medium text-sm lg:text-base whitespace-nowrap">
-                Daily News
-              </a>
               <a href="/home-loans" className="text-white hover:text-primary-100 transition-colors font-medium text-sm lg:text-base whitespace-nowrap">
                 Home Loans
               </a>
