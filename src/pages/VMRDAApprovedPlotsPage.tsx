@@ -579,7 +579,7 @@ export default function VMRDAApprovedPlotsPage() {
               </div>
             </Link>
 
-            <Link to="/vmrda-plots" className="block group">
+            <Link to="/properties?q=plot" className="block group">
               <div className="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all border-2 border-gray-200 hover:border-primary-500">
                 <div className="bg-gradient-to-br from-red-600 to-red-700 p-6 text-white">
                   <Shield className="h-8 w-8 mb-2" />

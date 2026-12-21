@@ -2,7 +2,6 @@ import { useState, useEffect } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { supabase } from '../../lib/supabase';
 import { Property } from '../../types';
-import { CategorySiloBar } from '../../components/CategorySiloBar';
 import { PropertyCard } from '../../components/PropertyCard';
 import { SEOHead } from '../../components/SEOHead';
 import { sortPropertiesGlobalPreference } from '../../lib/searchFilters';
@@ -417,8 +416,6 @@ export function HubLandingPage() {
 
       {/* Listings Section */}
       <main className="max-w-7xl mx-auto px-4 py-10 space-y-10">
-        {/* Phase 11 Category Internal Linking Graph Silo Bar */}
-        <CategorySiloBar categoryTitle={config.title} />
 
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-6 gap-2 border-b border-gray-200 pb-4">
           <div>
@@ -481,34 +478,6 @@ export function HubLandingPage() {
             </div>
           </div>
 
-          {/* Tier 1 Money Pages Linking Silo Bar */}
-          <div className="pt-6 border-t border-gray-100 mt-6">
-            <h3 className="text-lg font-bold text-gray-900 mb-4">
-              Tier 1 Real Estate Money Pages in Vizag
-            </h3>
-            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3">
-              {[
-                { name: 'Property in Vizag', slug: '/property-in-vizag' },
-                { name: 'Real Estate Vizag', slug: '/real-estate-vizag' },
-                { name: 'Property for Sale', slug: '/property-for-sale-vizag' },
-                { name: 'Plots for Sale', slug: '/plots-for-sale-vizag' },
-                { name: 'Flats for Sale', slug: '/flats-for-sale-vizag' },
-                { name: 'Villas for Sale', slug: '/villas-for-sale-vizag' },
-                { name: 'Property for Rent', slug: '/property-for-rent-vizag' },
-                { name: 'Property Prices', slug: '/property-prices-vizag' },
-                { name: 'Real Estate Market', slug: '/vizag-real-estate-market' },
-                { name: 'Property Investment', slug: '/property-investment-vizag' }
-              ].map(tier => (
-                <Link
-                  key={tier.name}
-                  to={tier.slug}
-                  className="bg-primary-50/60 hover:bg-primary-100 border border-primary-200 p-2.5 rounded-xl text-center text-xs font-extrabold text-primary-900 transition-all"
-                >
-                  {tier.name}
-                </Link>
-              ))}
-            </div>
-          </div>
         </section>
 
         {/* FAQs */}

@@ -36,7 +36,6 @@ const YendadaPage = lazyWithRetry(() => import('./pages/YendadaPage').then(m => 
 const PMPalemPage = lazyWithRetry(() => import('./pages/PMPalemPage').then(m => ({ default: m.PMPalemPage })))
 const MVPColonyPage = lazyWithRetry(() => import('./pages/MVPColonyPage').then(m => ({ default: m.MVPColonyPage })))
 const GajuwakaPage = lazyWithRetry(() => import('./pages/GajuwakaPage').then(m => ({ default: m.GajuwakaPage })))
-const VMRDAplotsPage = lazyWithRetry(() => import('./pages/VMRDAplotsPage'))
 const VMRDAApprovedPlotsPage = lazyWithRetry(() => import('./pages/VMRDAApprovedPlotsPage'))
 const ResidentialPropertyPage = lazyWithRetry(() => import('./pages/ResidentialPropertyPage'))
 const FlatsForSalePage = lazyWithRetry(() => import('./pages/FlatsForSalePage'))
@@ -50,15 +49,12 @@ const AdminPropertiesPage = lazyWithRetry(() => import('./pages/AdminPropertiesP
 const EditPropertyPage = lazyWithRetry(() => import('./pages/EditPropertyPage').then(m => ({ default: m.EditPropertyPage })))
 const SearchPage = lazyWithRetry(() => import('./pages/SearchPage').then(m => ({ default: m.SearchPage })))
 const MobileSearchPage = lazyWithRetry(() => import('./pages/MobileSearchPage').then(m => ({ default: m.MobileSearchPage })))
-const BlogPage = lazyWithRetry(() => import('./pages/BlogPage').then(m => ({ default: m.BlogPage })))
-const BlogPostPage = lazyWithRetry(() => import('./pages/BlogPostPage').then(m => ({ default: m.BlogPostPage })))
 const AboutUsPage = lazyWithRetry(() => import('./pages/AboutUsPage').then(m => ({ default: m.AboutUsPage })))
 const ContactUsPage = lazyWithRetry(() => import('./pages/ContactUsPage').then(m => ({ default: m.ContactUsPage })))
 const PrivacyPolicyPage = lazyWithRetry(() => import('./pages/PrivacyPolicyPage').then(m => ({ default: m.PrivacyPolicyPage })))
 const TermsAndConditionsPage = lazyWithRetry(() => import('./pages/TermsAndConditionsPage').then(m => ({ default: m.TermsAndConditionsPage })))
 const DisclaimerPage = lazyWithRetry(() => import('./pages/DisclaimerPage').then(m => ({ default: m.DisclaimerPage })))
 const BhogapuramPlotsPage = lazyWithRetry(() => import('./pages/BhogapuramPlotsPage').then(m => ({ default: m.BhogapuramPlotsPage })))
-const MadhurawadaResidentialPage = lazyWithRetry(() => import('./pages/MadhurawadaResidentialPage').then(m => ({ default: m.MadhurawadaResidentialPage })))
 const OfficeSpacePage = lazyWithRetry(() => import('./pages/OfficeSpacePage').then(m => ({ default: m.OfficeSpacePage })))
 const BhogapuramImpactPage = lazyWithRetry(() => import('./pages/BhogapuramImpactPage').then(m => ({ default: m.BhogapuramImpactPage })))
 const PartnersPage = lazyWithRetry(() => import('./pages/PartnersPage').then(m => ({ default: m.PartnersPage })))
@@ -67,7 +63,6 @@ const PartnerApplyPage = lazyWithRetry(() => import('./pages/partner/PartnerAppl
 const PartnerDashboardPage = lazyWithRetry(() => import('./pages/partner/PartnerDashboardPage').then(m => ({ default: m.PartnerDashboardPage })))
 const PartnerReferralDetailsPage = lazyWithRetry(() => import('./pages/partner/PartnerReferralDetailsPage').then(m => ({ default: m.PartnerReferralDetailsPage })))
 const AIAssistantPage = lazyWithRetry(() => import('./pages/AIAssistantPage').then(m => ({ default: m.AIAssistantPage })))
-const CalculatorPage = lazyWithRetry(() => import('./pages/CalculatorPage').then(m => ({ default: m.CalculatorPage })))
 const MarketTrendsPage = lazyWithRetry(() => import('./pages/MarketTrendsPage').then(m => ({ default: m.MarketTrendsPage })))
 const NRIInvestmentPage = lazyWithRetry(() => import('./pages/NRIInvestmentPage').then(m => ({ default: m.NRIInvestmentPage })))
 const LegalVerificationPage = lazyWithRetry(() => import('./pages/LegalVerificationPage').then(m => ({ default: m.LegalVerificationPage })))
@@ -79,7 +74,6 @@ const EligibilityCalculatorPage = lazyWithRetry(() => import('./pages/homeloans/
 const AffordabilityCalculatorPage = lazyWithRetry(() => import('./pages/homeloans/calculators/AffordabilityCalculatorPage').then(m => ({ default: m.AffordabilityCalculatorPage })))
 const StampDutyCalculatorPage = lazyWithRetry(() => import('./pages/homeloans/calculators/StampDutyCalculatorPage').then(m => ({ default: m.StampDutyCalculatorPage })))
 const DocumentChecklistPage = lazyWithRetry(() => import('./pages/homeloans/DocumentChecklistPage').then(m => ({ default: m.DocumentChecklistPage })))
-const HomeLoanGuidePage = lazyWithRetry(() => import('./pages/homeloans/HomeLoanGuidePage').then(m => ({ default: m.HomeLoanGuidePage })))
 const HubLandingPage = lazyWithRetry(() => import('./pages/seo/HubLandingPage').then(m => ({ default: m.HubLandingPage })))
 const LocalityHubPage = lazyWithRetry(() => import('./pages/seo/LocalityHubPage').then(m => ({ default: m.LocalityHubPage })))
 const PropertyPricesPage = lazyWithRetry(() => import('./pages/seo/PropertyPricesPage').then(m => ({ default: m.PropertyPricesPage })))
@@ -121,7 +115,6 @@ function AppContent() {
               <Route path="/mobile-search" element={<MobileSearchPage />} />
               <Route path="/ai-assistant" element={<AIAssistantPage />} />
               <Route path="/vizag" element={<VizagPage />} />
-              <Route path="/vmrda-plots" element={<VMRDAplotsPage />} />
               <Route path="/vmrda-approved-plots-vizag" element={<VMRDAApprovedPlotsPage />} />
               <Route path="/residential-property-in-vizag" element={<ResidentialPropertyPage />} />
               <Route path="/flats-for-sale-in-vizag" element={<FlatsForSalePage />} />
@@ -134,11 +127,6 @@ function AppContent() {
               <Route path="/pm-palem" element={<PMPalemPage />} />
               <Route path="/mvp-colony" element={<MVPColonyPage />} />
               <Route path="/gajuwaka" element={<GajuwakaPage />} />
-              <Route path="/vizag/madhurawada" element={<MadhurawadaPage />} />
-              <Route path="/vizag/yendada" element={<YendadaPage />} />
-              <Route path="/vizag/pm-palem" element={<PMPalemPage />} />
-              <Route path="/vizag/mvp-colony" element={<MVPColonyPage />} />
-              <Route path="/vizag/gajuwaka" element={<GajuwakaPage />} />
               <Route path="/properties" element={<PropertiesPage />} />
               <Route path="/property/:id" element={<PropertyDetailsPage />} />
               <Route path="/recommendations" element={<RecommendationsPage />} />
@@ -164,14 +152,11 @@ function AppContent() {
               <Route path="/admin/partners" element={<ProtectedRoute allowedRoles={['super_admin', 'partner_admin', 'admin']}><AdminPartnersPage /></ProtectedRoute>} />
 
               {/* Public Info Pages */}
-              <Route path="/blog" element={<BlogPage />} />
-              <Route path="/blog/:slug" element={<BlogPostPage />} />
               <Route path="/about" element={<AboutUsPage />} />
               <Route path="/contact" element={<ContactUsPage />} />
               <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
               <Route path="/terms-and-conditions" element={<TermsAndConditionsPage />} />
               <Route path="/disclaimer" element={<DisclaimerPage />} />
-              <Route path="/home-loan-emi-calculator" element={<CalculatorPage />} />
               <Route path="/market-trends" element={<MarketTrendsPage />} />
               <Route path="/nri-investments" element={<NRIInvestmentPage />} />
               <Route path="/legal-verification" element={<LegalVerificationPage />} />
@@ -184,42 +169,27 @@ function AppContent() {
               <Route path="/home-loans/affordability" element={<AffordabilityCalculatorPage />} />
               <Route path="/home-loans/stamp-duty" element={<StampDutyCalculatorPage />} />
               <Route path="/home-loans/documents" element={<DocumentChecklistPage />} />
-              <Route path="/home-loans/guide" element={<HomeLoanGuidePage />} />
               
               {/* New SEO Silo Routes */}
               <Route path="/plots/bhogapuram" element={<BhogapuramPlotsPage />} />
-              <Route path="/residential/madhurawada" element={<MadhurawadaResidentialPage />} />
               <Route path="/commercial/office-space" element={<OfficeSpacePage />} />
               <Route path="/insights/bhogapuram-airport-impact" element={<BhogapuramImpactPage />} />
               
               {/* PHASE 2 — Master SEO Website Architecture Routes */}
               <Route path="/property-in-vizag" element={<HubLandingPage />} />
-              <Route path="/property-for-sale-vizag" element={<HubLandingPage />} />
-              <Route path="/real-estate-vizag" element={<HubLandingPage />} />
               
               <Route path="/plots-for-sale-vizag" element={<HubLandingPage />} />
-              <Route path="/villas-for-sale-vizag" element={<HubLandingPage />} />
               <Route path="/houses-for-sale-vizag" element={<HubLandingPage />} />
               <Route path="/commercial-property-vizag" element={<HubLandingPage />} />
-              <Route path="/property-for-rent-vizag" element={<HubLandingPage />} />
               
               <Route path="/property-prices-vizag" element={<PropertyPricesPage />} />
-              <Route path="/plot-prices-vizag" element={<PropertyPricesPage />} />
-              <Route path="/flat-prices-vizag" element={<PropertyPricesPage />} />
-              <Route path="/vizag-real-estate-market" element={<PropertyPricesPage />} />
-              <Route path="/property-investment-vizag" element={<PropertyPricesPage />} />
               
               <Route path="/vmrda-approved-layouts-vizag" element={<VMRDAAuthorityPage />} />
-              <Route path="/vmrda-approved-plots-vizag" element={<VMRDAAuthorityPage />} />
-              <Route path="/vmrda-plots" element={<VMRDAAuthorityPage />} />
               <Route path="/vmrda/master-plan" element={<VMRDAMasterPlanPage />} />
-              <Route path="/vmrda/master-plan-2041" element={<VMRDAMasterPlanPage />} />
               <Route path="/vmrda/master-plan/land-use" element={<VMRDAMasterPlanLandUsePage />} />
               <Route path="/vmrda/master-plan/roads" element={<VMRDAMasterPlanRoadsPage />} />
               <Route path="/vmrda/master-plan/:locality" element={<VMRDAMasterPlanLocalityPage />} />
               <Route path="/rera-approved-projects-vizag" element={<RERAAuthorityPage />} />
-              <Route path="/rera-approved-flats" element={<RERAAuthorityPage />} />
-              <Route path="/rera-projects-vizag" element={<RERAAuthorityPage />} />
               
               <Route path="/localities" element={<LocalityDirectoryPage />} />
               <Route path="/localities/:localitySlug" element={<LocalityHubPage />} />
@@ -242,6 +212,29 @@ function AppContent() {
               <Route path="/nri-investment-vizag" element={<Navigate to="/nri-investments" replace />} />
               <Route path="/home-loans/stamp-duty-calculator" element={<Navigate to="/home-loans/stamp-duty" replace />} />
               <Route path="/home-loans/document-checklist" element={<Navigate to="/home-loans/documents" replace />} />
+
+              {/* Duplicate keyword URLs: one page per topic */}
+              <Route path="/vmrda-plots" element={<Navigate to="/vmrda-approved-plots-vizag" replace />} />
+              <Route path="/home-loan-emi-calculator" element={<Navigate to="/home-loans/emi-calculator" replace />} />
+              <Route path="/residential/madhurawada" element={<Navigate to="/madhurawada" replace />} />
+              <Route path="/vmrda/master-plan-2041" element={<Navigate to="/vmrda/master-plan" replace />} />
+              <Route path="/home-loans/guide" element={<Navigate to="/home-loans" replace />} />
+              <Route path="/property-for-sale-vizag" element={<Navigate to="/property-in-vizag" replace />} />
+              <Route path="/real-estate-vizag" element={<Navigate to="/property-in-vizag" replace />} />
+              <Route path="/villas-for-sale-vizag" element={<Navigate to="/villas-in-vizag" replace />} />
+              <Route path="/property-for-rent-vizag" element={<Navigate to="/flats-for-rent-vizag" replace />} />
+              <Route path="/plot-prices-vizag" element={<Navigate to="/property-prices-vizag" replace />} />
+              <Route path="/flat-prices-vizag" element={<Navigate to="/property-prices-vizag" replace />} />
+              <Route path="/vizag-real-estate-market" element={<Navigate to="/property-prices-vizag" replace />} />
+              <Route path="/property-investment-vizag" element={<Navigate to="/property-prices-vizag" replace />} />
+              <Route path="/rera-approved-flats" element={<Navigate to="/rera-approved-projects-vizag" replace />} />
+              <Route path="/rera-projects-vizag" element={<Navigate to="/rera-approved-projects-vizag" replace />} />
+              <Route path="/vizag/madhurawada" element={<Navigate to="/madhurawada" replace />} />
+              <Route path="/vizag/yendada" element={<Navigate to="/yendada" replace />} />
+              <Route path="/vizag/pm-palem" element={<Navigate to="/pm-palem" replace />} />
+              <Route path="/vizag/mvp-colony" element={<Navigate to="/mvp-colony" replace />} />
+              <Route path="/vizag/gajuwaka" element={<Navigate to="/gajuwaka" replace />} />
+              <Route path="/flats-for-sale-vizag" element={<Navigate to="/flats-for-sale-in-vizag" replace />} />
 
               {/* 404: a real not-found page (noindex) instead of silently showing the homepage */}
               <Route path="*" element={<NotFoundPage />} />

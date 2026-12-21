@@ -117,9 +117,6 @@ export function Header() {
               <a href="/properties?q=commercial" className="text-white hover:text-primary-100 transition-colors font-medium text-sm lg:text-base whitespace-nowrap">
                 Commercial
               </a>
-              <a href="/blog" className="text-white hover:text-primary-100 transition-colors font-medium text-sm lg:text-base whitespace-nowrap">
-                VizagInformation
-              </a>
               <a href="/about" className="text-white hover:text-primary-100 transition-colors font-medium text-sm lg:text-base whitespace-nowrap">
                 About Us
               </a>
@@ -331,9 +328,6 @@ export function Header() {
               <a href="/recommendations" className="text-white hover:text-primary-100 py-3 min-h-[44px] flex items-center space-x-2" onClick={() => setShowMenu(false)}>
                 <span>Insights</span>
                 <span className="ml-1 px-1.5 py-0.5 text-[10px] font-bold bg-accent-500 text-white rounded">NEW</span>
-              </a>
-              <a href="/blog" className="text-white hover:text-primary-100 py-3 min-h-[44px] flex items-center" onClick={() => setShowMenu(false)}>
-                VizagInformation
               </a>
               <a href="/vizag" className="text-white hover:text-primary-100 py-3 min-h-[44px] flex items-center" onClick={() => setShowMenu(false)}>
                 About

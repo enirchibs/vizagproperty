@@ -1,5 +1,5 @@
 // Builds public/sitemap.xml from the site's real pages plus live listings and
-// published blog posts in Supabase. Run with: npm run sitemap
+// approved listings in Supabase. Run with: npm run sitemap
 // Only list pages that exist and have their own content: no search-result URLs,
 // no keyword variants, no redirects.
 import fs from 'fs';
@@ -23,7 +23,7 @@ async function rows(query) {
 }
 
 const STATIC = [
-  '/', '/properties', '/about', '/contact', '/blog', '/guides',
+  '/', '/properties', '/about', '/contact', '/guides',
   '/privacy-policy', '/terms-and-conditions', '/disclaimer',
   // Category pages
   '/flats-for-sale-in-vizag', '/flats-for-rent-vizag', '/villas-in-vizag', '/pg-hostels-in-vizag',
@@ -32,12 +32,12 @@ const STATIC = [
   // Localities
   '/localities', '/madhurawada', '/yendada', '/pm-palem', '/mvp-colony', '/gajuwaka',
   // Tools and guides
-  '/market-trends', '/home-loan-emi-calculator', '/legal-verification', '/nri-investments',
+  '/market-trends', '/legal-verification', '/nri-investments',
   '/insights/bhogapuram-airport-impact', '/rera-approved-projects-vizag', '/vmrda-approved-layouts-vizag',
   '/vmrda/master-plan', '/vmrda/master-plan/land-use', '/vmrda/master-plan/roads',
   '/property-prices-vizag',
   '/home-loans', '/home-loans/compare', '/home-loans/emi-calculator', '/home-loans/eligibility',
-  '/home-loans/affordability', '/home-loans/stamp-duty', '/home-loans/documents', '/home-loans/guide',
+  '/home-loans/affordability', '/home-loans/stamp-duty', '/home-loans/documents',
 ];
 
 const day = d => (d ? new Date(d) : new Date()).toISOString().slice(0, 10);
@@ -46,14 +46,11 @@ const urls = STATIC.map(p => ({ loc: BASE + p, lastmod: day() }));
 const props = await rows('properties?select=id,updated_at,created_at&status=eq.approved');
 props.forEach(p => urls.push({ loc: `${BASE}/property/${p.id}`, lastmod: day(p.updated_at || p.created_at) }));
 
-const hidden = new Set(JSON.parse(fs.readFileSync(path.join(root, 'src', 'data', 'hiddenBlogSlugs.json'), 'utf8')));
-const posts = (await rows('blog_posts?select=slug,updated_at,created_at&published=eq.true')).filter(p => !hidden.has(p.slug));
-posts.forEach(p => urls.push({ loc: `${BASE}/blog/${encodeURIComponent(p.slug)}`, lastmod: day(p.updated_at || p.created_at) }));
-
+// The blog was taken off the site for the AdSense review, so no blog URLs are listed.
 const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map(u => `  <url><loc>${u.loc}</loc><lastmod>${u.lastmod}</lastmod></url>`).join('\n')}
 </urlset>
 `;
 fs.writeFileSync(path.join(root, 'public', 'sitemap.xml'), xml);
-console.log(`sitemap.xml: ${STATIC.length} pages, ${props.length} properties, ${posts.length} blog posts`);
+console.log(`sitemap.xml: ${STATIC.length} pages, ${props.length} properties, no blog`);

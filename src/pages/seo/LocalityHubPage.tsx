@@ -4,7 +4,6 @@ import { supabase } from '../../lib/supabase';
 import { Property } from '../../types';
 import { PropertyCard } from '../../components/PropertyCard';
 import { SEOHead } from '../../components/SEOHead';
-import { LocalitySiloBar } from '../../components/LocalitySiloBar';
 import { sortPropertiesGlobalPreference } from '../../lib/searchFilters';
 import { openWhatsApp } from '../../lib/whatsapp';
 import { MapPin, MessageCircle } from 'lucide-react';
@@ -327,8 +326,6 @@ export function LocalityHubPage() {
 
       {/* Content Body */}
       <main className="max-w-7xl mx-auto px-4 py-10 space-y-10">
-        {/* Phase 11 Locality Internal Linking Graph Silo Bar */}
-        <LocalitySiloBar localityName={info.name} localitySlug={slug} />
 
         {/* Connectivity Metrics Cards */}
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 mb-10">

@@ -18,7 +18,7 @@ export function GuidesPage() {
     { title: 'Best Areas to Invest in Vizag 2026', link: '/property-investment-vizag', desc: 'High-ROI investment hubs including Madhurawada IT SEZ, Yendada, Rushikonda, and Bhogapuram highway.' },
     { title: 'Bhogapuram Airport Real Estate Impact', link: '/insights/bhogapuram-airport-impact', desc: 'Comprehensive appreciation report on land prices along the 6-lane beach highway and airport zone.' },
     { title: 'Vizag Locality Price Index 2026', link: '/property-prices-vizag', desc: 'Compare flat prices per sq.ft. and land rates per sq.yd. across P0 & P1 Visakhapatnam neighborhoods.' },
-    { title: 'Rental Yield & ROI Analysis', link: '/vizag-real-estate-market', desc: 'Evaluate 4.8% to 5.5% rental returns for residential flats near IT hubs, universities, and hospitals.' }
+    { title: 'Rental Yield & ROI Analysis', link: '/property-prices-vizag', desc: 'Evaluate 4.8% to 5.5% rental returns for residential flats near IT hubs, universities, and hospitals.' }
   ];
 
   const projectGuides = [
@@ -27,8 +27,7 @@ export function GuidesPage() {
   ];
 
   const newsGuides = [
-    { title: 'Vizag Market Trends & Valuation', link: '/market-trends', desc: 'Property price movements and market trends across Visakhapatnam localities.' },
-    { title: 'Metro Rail & Infrastructure Expansion', link: '/blog', desc: 'Government announcements regarding Vizag Metro Rail, 6-lane coastal highways, and IT SEZ corridors.' }
+    { title: 'Vizag Market Trends & Valuation', link: '/market-trends', desc: 'Property price movements and market trends across Visakhapatnam localities.' }
   ];
 
   const guidesSchema = [

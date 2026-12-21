@@ -92,7 +92,6 @@ export function Footer() {
               <li><Link to="/contact" className="hover:text-primary-400 transition-colors">Contact</Link></li>
               <li><Link to="/home-loans" className="hover:text-primary-400 transition-colors text-primary-300 font-semibold">Home Loans</Link></li>
               <li><Link to="/nri-investments" className="hover:text-primary-400 transition-colors font-semibold text-primary-300">NRI Corner</Link></li>
-              <li><Link to="/blog" className="hover:text-primary-400 transition-colors">Blog & Insights</Link></li>
               <li><Link to="/market-trends" className="hover:text-primary-400 transition-colors">Market Trends & Valuation</Link></li>
               <li><Link to="/legal-verification" className="hover:text-primary-400 transition-colors">VMRDA & RERA Guide</Link></li>
               <li><Link to="/legal-verification" className="hover:text-primary-400 transition-colors text-primary-300 font-semibold">Real Estate Legal Advice Cell</Link></li>

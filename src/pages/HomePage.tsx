@@ -7,11 +7,9 @@ import { HeroSearch } from '../components/HeroSearch'
 import { CategoryCards } from '../components/CategoryCards'
 import { StickyMobileNav } from '../components/StickyMobileNav'
 import { AuthModal } from '../components/AuthModal'
-import { HomeBlogSection } from '../components/HomeBlogSection'
 import { SEOHead } from '../components/SEOHead'
 import { HeatMap } from '../components/HeatMap'
 import { SponsoredBanners } from '../components/SponsoredBanners'
-import { SeoKeywordsSection } from '../components/SeoKeywordsSection'
 
 import { PropertyCard } from '../components/PropertyCard'
 import { sortPropertiesGlobalPreference } from '../lib/searchFilters'
@@ -262,24 +260,8 @@ export function HomePage() {
         </div>
       </section>
 
-      {/* SEO Rich Text Content */}
-      <section className="py-12 px-4 bg-white border-t border-gray-100">
-        <div className="max-w-7xl mx-auto">
-          <div className="prose prose-lg text-gray-600 max-w-none text-center">
-            <p>
-              Looking for a <strong>property in Vizag</strong>? VizagProperty.co.in is the leading destination for <strong>vizag real estate</strong> and verified <strong>vizag properties</strong>. Whether you are searching for a premium <strong>vizag property for sale</strong>, exploring VMRDA approved plots, or looking for flats and villas, we connect you directly with top builders and owners. Experience a seamless search for any <strong>visakhapatnam property</strong> and invest in the future with the most trusted <strong>property in visakhapatnam</strong>.
-            </p>
-          </div>
-        </div>
-      </section>
 
-      {/* SEO Keywords Section - Magicbricks style */}
-      <SeoKeywordsSection />
 
-      {/* 8. Latest Blogs */}
-      <div className="border-t border-gray-200">
-        <HomeBlogSection />
-      </div>
 
       {showAuthModal && <AuthModal onClose={() => setShowAuthModal(false)} />}
       
