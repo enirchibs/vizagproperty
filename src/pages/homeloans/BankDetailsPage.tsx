@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { RatesNotice, BankInitials } from '../../components/homeloans/RatesNotice';
 import { useParams, Link, Navigate } from 'react-router-dom';
 import { SEOHead } from '../../components/SEOHead';
 import { MOCK_BANKS } from '../../data/mockBanks';
@@ -34,7 +35,7 @@ export function BankDetailsPage() {
     <div className="min-h-screen bg-gray-50 pb-20">
       <SEOHead 
         title={`${bank.name} Home Loan Interest Rates, Processing Fees & Eligibility | VizagProperty`} 
-        description={`Get the latest home loan interest rates from ${bank.name}. Starting at ${bank.interestRate.min}%. Check eligibility, processing fees, and apply online.`} 
+        description={`${bank.name} home loan: indicative interest rates, processing fees, tenure and eligibility, with a link to check the current rate on the lender's website.`} 
         schema={schema} 
       />
 
@@ -47,7 +48,7 @@ export function BankDetailsPage() {
           
           <div className="flex flex-col md:flex-row items-center md:items-end gap-6 mb-8">
             <div className="w-32 h-32 bg-white rounded-3xl p-4 shadow-xl flex items-center justify-center flex-shrink-0">
-              <img src={bank.logo} alt={bank.name} className="max-w-full max-h-full rounded-xl" />
+              <BankInitials name={bank.name} />
             </div>
             <div className="text-center md:text-left text-white">
               <h1 className="text-4xl md:text-5xl font-black mb-2">{bank.name} Home Loan</h1>
@@ -84,14 +85,17 @@ export function BankDetailsPage() {
               </div>
             </div>
 
+            <RatesNotice />
+
             {/* Overview & Features */}
             <div className="bg-white rounded-3xl p-8 shadow-sm border border-gray-100">
               <h2 className="text-2xl font-black text-gray-900 mb-6">Overview & Key Features</h2>
               <div className="prose max-w-none text-gray-600 mb-8">
                 <p>
-                  {bank.name} offers highly competitive home loan interest rates starting from just {bank.interestRate.min}%. 
-                  Whether you are purchasing a new apartment, buying a plot, or constructing a house, {bank.name} provides flexible 
-                  repayment options and maximum tenure up to {bank.maxTenureYears} years to ensure your EMI stays affordable.
+                  {bank.name} offers home loans for buying a flat or plot, or building a house, with tenures up to {bank.maxTenureYears} years.
+                  Check the current interest rate and fees on{' '}
+                  <a href={bank.website} target="_blank" rel="noopener noreferrer" className="text-primary-700 underline">{bank.name}’s website</a>{' '}
+                  before you apply.
                 </p>
               </div>
               

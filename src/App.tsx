@@ -36,7 +36,6 @@ const PropertyDetailsPage = lazyWithRetry(() => import('./pages/PropertyDetailsP
 const DashboardPage = lazyWithRetry(() => import('./pages/DashboardPage').then(m => ({ default: m.DashboardPage })))
 const AddPropertyPage = lazyWithRetry(() => import('./pages/AddPropertyPage').then(m => ({ default: m.AddPropertyPage })))
 const RecommendationsPage = lazyWithRetry(() => import('./pages/RecommendationsPage').then(m => ({ default: m.RecommendationsPage })))
-const VizagPage = lazyWithRetry(() => import('./pages/VizagPage').then(m => ({ default: m.VizagPage })))
 const MadhurawadaPage = lazyWithRetry(() => import('./pages/MadhurawadaPage').then(m => ({ default: m.MadhurawadaPage })))
 const YendadaPage = lazyWithRetry(() => import('./pages/YendadaPage').then(m => ({ default: m.YendadaPage })))
 const PMPalemPage = lazyWithRetry(() => import('./pages/PMPalemPage').then(m => ({ default: m.PMPalemPage })))
@@ -66,7 +65,6 @@ const PartnerApplyPage = lazyWithRetry(() => import('./pages/partner/PartnerAppl
 const PartnerDashboardPage = lazyWithRetry(() => import('./pages/partner/PartnerDashboardPage').then(m => ({ default: m.PartnerDashboardPage })))
 const PartnerReferralDetailsPage = lazyWithRetry(() => import('./pages/partner/PartnerReferralDetailsPage').then(m => ({ default: m.PartnerReferralDetailsPage })))
 const AIAssistantPage = lazyWithRetry(() => import('./pages/AIAssistantPage').then(m => ({ default: m.AIAssistantPage })))
-const MarketTrendsPage = lazyWithRetry(() => import('./pages/MarketTrendsPage').then(m => ({ default: m.MarketTrendsPage })))
 const NRIInvestmentPage = lazyWithRetry(() => import('./pages/NRIInvestmentPage').then(m => ({ default: m.NRIInvestmentPage })))
 const LegalVerificationPage = lazyWithRetry(() => import('./pages/LegalVerificationPage').then(m => ({ default: m.LegalVerificationPage })))
 const HomeLoanHubPage = lazyWithRetry(() => import('./pages/homeloans/HomeLoanHubPage').then(m => ({ default: m.HomeLoanHubPage })))
@@ -117,7 +115,7 @@ function AppContent() {
               <Route path="/search" element={<SearchPage />} />
               <Route path="/mobile-search" element={<MobileSearchPage />} />
               <Route path="/ai-assistant" element={<AIAssistantPage />} />
-              <Route path="/vizag" element={<VizagPage />} />
+              <Route path="/vizag" element={<Navigate to="/localities" replace />} />
               <Route path="/vmrda-approved-plots-vizag" element={<VMRDAApprovedPlotsPage />} />
               <Route path="/residential-property-in-vizag" element={<ResidentialPropertyPage />} />
               <Route path="/flats-for-sale-in-vizag" element={<FlatsForSalePage />} />
@@ -160,7 +158,7 @@ function AppContent() {
               <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
               <Route path="/terms-and-conditions" element={<TermsAndConditionsPage />} />
               <Route path="/disclaimer" element={<DisclaimerPage />} />
-              <Route path="/market-trends" element={<MarketTrendsPage />} />
+              <Route path="/market-trends" element={<Navigate to="/property-prices-vizag" replace />} />
               <Route path="/nri-investments" element={<NRIInvestmentPage />} />
               <Route path="/legal-verification" element={<LegalVerificationPage />} />
               {/* Premium Home Loan Ecosystem */}
@@ -200,6 +198,8 @@ function AppContent() {
               <Route path="/localities/pm-palem" element={<Navigate to="/pm-palem" replace />} />
               <Route path="/localities/mvp-colony" element={<Navigate to="/mvp-colony" replace />} />
               <Route path="/localities/gajuwaka" element={<Navigate to="/gajuwaka" replace />} />
+              <Route path="/localities/tagarapuvalasa" element={<Navigate to="/localities/thagarapuvalasa" replace />} />
+              <Route path="/localities/bheemili" element={<Navigate to="/localities/bheemunipatnam" replace />} />
               <Route path="/localities/:localitySlug" element={<LocalityHubPage />} />
               
               <Route path="/projects" element={<NewProjectsPage />} />

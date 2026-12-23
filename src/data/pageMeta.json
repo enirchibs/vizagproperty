@@ -8,8 +8,8 @@
     "description": "Browse current property listings in Vizag: flats, plots, villas, houses and rentals in Madhurawada, Yendada, PM Palem, MVP Colony, Gajuwaka and more."
   },
   "/property-prices-vizag": {
-    "title": "Vizag Real Estate Prices 2026 | Land, Plot & Flat Rates Visakhapatnam",
-    "description": "Vizag land prices, plot rates per sq. yard and flat prices per sq. ft. by locality, plus what could push prices up: IT companies, data centres, the steel plant and the new airport."
+    "title": "Property Prices in Vizag | Flat, Plot & Land Asking Prices by Area",
+    "description": "Asking prices for flats, plots, land, houses and hostels in Visakhapatnam, area by area, from live listings. Plus what could push prices up: IT companies, data centres, the steel plant and the new airport."
   },
   "/plots-for-sale-vizag": {
     "title": "Plots for Sale in Vizag | Open & Residential Plots in Visakhapatnam",
@@ -61,7 +61,7 @@
   },
   "/localities": {
     "title": "Best Areas to Live in Vizag | Visakhapatnam Locality Guide",
-    "description": "Compare Vizag localities: Madhurawada, Yendada, Rushikonda, MVP Colony, PM Palem, Gajuwaka, Bhogapuram and more, with prices and what drives demand in each."
+    "description": "Vizag areas with live listings: Madhurawada, Yendada, Rushikonda, MVP Colony, PM Palem, Gajuwaka, Thagarapuvalasa, Bhogapuram and more, with what drives demand in each."
   },
   "/madhurawada": {
     "title": "Plots & Flats for Sale in Madhurawada, Vizag | Property Guide",
@@ -95,10 +95,6 @@
     "title": "Property in Seethammadhara, Vizag | Flats & Houses for Sale",
     "description": "Flats and houses in Seethammadhara, a central Vizag neighbourhood with established schools and hospitals."
   },
-  "/localities/bheemili": {
-    "title": "Plots in Bheemili, Vizag | Beach-side Land & Villas for Sale",
-    "description": "Plots, land and villas in Bheemili on the Vizag–Bheemili beach road."
-  },
   "/localities/bheemunipatnam": {
     "title": "Property in Bheemunipatnam, Vizag | Plots & Houses",
     "description": "Layout plots and houses in Bheemunipatnam along the coastal highway north of Vizag."
@@ -106,10 +102,6 @@
   "/localities/pendurthi": {
     "title": "Plots & Flats in Pendurthi, Vizag | Budget Property",
     "description": "Budget plots, flats and houses in Pendurthi, Vizag, with improving road and rail connectivity."
-  },
-  "/localities/tagarapuvalasa": {
-    "title": "Plots in Tagarapuvalasa, Vizag | Highway & Airport Corridor",
-    "description": "Plots and land in Tagarapuvalasa on the Vizag–Bhogapuram airport corridor."
   },
   "/localities/duvvada": {
     "title": "Flats & Houses in Duvvada, Vizag | Near Railway Station",
@@ -154,5 +146,9 @@
   "/contact": {
     "title": "Contact Vizag Property | Real Estate Help in Visakhapatnam",
     "description": "Contact the Vizag Property team by phone or WhatsApp for help buying, selling or renting property in Visakhapatnam."
+  },
+  "/localities/thagarapuvalasa": {
+    "title": "Hostels in Thagarapuvalasa near ANITS | PG & Property, Vizag",
+    "description": "Boys’ and girls’ hostels in Thagarapuvalasa (Tagarapuvalasa) near ANITS, with monthly rent, photos and direct owner contact. Plus flats and plots nearby."
   }
 }

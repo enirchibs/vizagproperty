@@ -1,0 +1,268 @@
+{
+  "rushikonda": {
+    "pin": "530017",
+    "nearby": [
+      {
+        "name": "Yendada",
+        "km": 4.0
+      },
+      {
+        "name": "Madhurawada",
+        "km": 4.7
+      },
+      {
+        "name": "PM Palem",
+        "km": 4.8
+      },
+      {
+        "name": "MVP Colony",
+        "km": 7.0
+      }
+    ],
+    "schools": [
+      {
+        "name": "School of Law",
+        "km": 0.9
+      }
+    ],
+    "hospitals": [
+      {
+        "name": "GITAM Hospital",
+        "km": 1.3
+      }
+    ]
+  },
+  "kommadi": {
+    "pin": "530041",
+    "nearby": [
+      {
+        "name": "Madhurawada",
+        "km": 3.0
+      },
+      {
+        "name": "Kapuluppada",
+        "km": 5.8
+      },
+      {
+        "name": "Yendada",
+        "km": 7.5
+      },
+      {
+        "name": "Arilova",
+        "km": 7.6
+      }
+    ],
+    "schools": [
+      {
+        "name": "Vijayam School",
+        "km": 1.9
+      }
+    ],
+    "hospitals": []
+  },
+  "seethammadhara": {
+    "pin": null,
+    "nearby": [
+      {
+        "name": "Maddilapalem",
+        "km": 0.7
+      },
+      {
+        "name": "Akkayyapalem",
+        "km": 1.5
+      },
+      {
+        "name": "Dwaraka Nagar",
+        "km": 1.8
+      },
+      {
+        "name": "MVP Colony",
+        "km": 1.8
+      }
+    ],
+    "schools": [
+      {
+        "name": "NBM Law college",
+        "km": 0.3
+      },
+      {
+        "name": "Aditya Degree College",
+        "km": 0.7
+      },
+      {
+        "name": "Sri Viswa School",
+        "km": 1.0
+      },
+      {
+        "name": "Akshara English Medium School",
+        "km": 1.1
+      }
+    ],
+    "hospitals": [
+      {
+        "name": "Amg Hospital",
+        "km": 0.0
+      },
+      {
+        "name": "Dr. Ravi Child Clinic",
+        "km": 0.1
+      },
+      {
+        "name": "National Orthopaedic Centre",
+        "km": 0.4
+      },
+      {
+        "name": "Raphah Hospital",
+        "km": 0.4
+      }
+    ]
+  },
+  "bheemunipatnam": {
+    "pin": "531163",
+    "nearby": [
+      {
+        "name": "Thagarapuvalasa",
+        "km": 4.1
+      },
+      {
+        "name": "Kapuluppada",
+        "km": 8.1
+      },
+      {
+        "name": "Anandapuram",
+        "km": 8.8
+      },
+      {
+        "name": "Madhurawada",
+        "km": 13.6
+      }
+    ],
+    "schools": [],
+    "hospitals": [
+      {
+        "name": "Dr. Perumallu Clinic",
+        "km": 0.1
+      },
+      {
+        "name": "Dr. Ramarao Clinic",
+        "km": 0.1
+      },
+      {
+        "name": "Aditya Physiotherapy And First Aid Clinic",
+        "km": 0.1
+      },
+      {
+        "name": "Navratna Kesava Rao Hospital",
+        "km": 0.2
+      }
+    ]
+  },
+  "pendurthi": {
+    "pin": "530047",
+    "nearby": [
+      {
+        "name": "Simhachalam",
+        "km": 5.6
+      },
+      {
+        "name": "Gopalapatnam",
+        "km": 6.9
+      },
+      {
+        "name": "NAD Junction",
+        "km": 7.7
+      },
+      {
+        "name": "Sabbavaram",
+        "km": 9.1
+      }
+    ],
+    "schools": [
+      {
+        "name": "Ravindra Bharathi School",
+        "km": 1.3
+      }
+    ],
+    "hospitals": [
+      {
+        "name": "Dr. Gunturu Indira",
+        "km": 0.0
+      },
+      {
+        "name": "Eye Hospitals",
+        "km": 0.0
+      },
+      {
+        "name": "Pendurthi Govt Hospital",
+        "km": 0.1
+      },
+      {
+        "name": "Maathrusree",
+        "km": 0.2
+      }
+    ]
+  },
+  "thagarapuvalasa": {
+    "pin": "531163",
+    "nearby": [
+      {
+        "name": "Bheemunipatnam",
+        "km": 4.1
+      },
+      {
+        "name": "Anandapuram",
+        "km": 5.8
+      },
+      {
+        "name": "Kapuluppada",
+        "km": 8.0
+      },
+      {
+        "name": "Kommadi",
+        "km": 13.3
+      }
+    ],
+    "schools": [],
+    "hospitals": [
+      {
+        "name": "NRI General Hospital",
+        "km": 0.7
+      },
+      {
+        "name": "ESI Hospital",
+        "km": 1.4
+      },
+      {
+        "name": "Dr. Ramakrishna Hospital",
+        "km": 1.7
+      },
+      {
+        "name": "Arogya Hospital",
+        "km": 1.8
+      }
+    ]
+  },
+  "bhogapuram": {
+    "pin": null,
+    "nearby": [
+      {
+        "name": "Sabbavaram",
+        "km": 18.0
+      },
+      {
+        "name": "Aganampudi",
+        "km": 21.7
+      },
+      {
+        "name": "Kurmannapalem",
+        "km": 24.9
+      },
+      {
+        "name": "Autonagar",
+        "km": 26.4
+      }
+    ],
+    "schools": [],
+    "hospitals": []
+  }
+}

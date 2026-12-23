@@ -9,7 +9,7 @@ export function Footer() {
     { name: 'PM Palem', path: '/pm-palem' },
     { name: 'MVP Colony', path: '/mvp-colony' },
     { name: 'Gajuwaka', path: '/gajuwaka' },
-    { name: 'All Vizag Areas', path: '/vizag' },
+    { name: 'All Vizag Areas', path: '/localities' },
   ]
 
   return (
@@ -92,7 +92,7 @@ export function Footer() {
               <li><Link to="/contact" className="hover:text-primary-400 transition-colors">Contact</Link></li>
               <li><Link to="/home-loans" className="hover:text-primary-400 transition-colors text-primary-300 font-semibold">Home Loans</Link></li>
               <li><Link to="/nri-investments" className="hover:text-primary-400 transition-colors font-semibold text-primary-300">NRI Corner</Link></li>
-              <li><Link to="/market-trends" className="hover:text-primary-400 transition-colors">Market Trends & Valuation</Link></li>
+              <li><Link to="/property-prices-vizag" className="hover:text-primary-400 transition-colors">Property Prices in Vizag</Link></li>
               <li><Link to="/legal-verification" className="hover:text-primary-400 transition-colors">VMRDA & RERA Guide</Link></li>
               <li><Link to="/legal-verification" className="hover:text-primary-400 transition-colors text-primary-300 font-semibold">Real Estate Legal Advice Cell</Link></li>
               <li><Link to="/home-loan-emi-calculator" className="hover:text-primary-400 transition-colors">EMI Calculator</Link></li>

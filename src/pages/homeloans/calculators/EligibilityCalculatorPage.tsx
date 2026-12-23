@@ -1,4 +1,5 @@
 import { useState, useMemo } from 'react';
+import { BankInitials } from '../../../components/homeloans/RatesNotice';
 import { SEOHead } from '../../../components/SEOHead';
 import { ArrowLeft, CheckCircle2 } from 'lucide-react';
 import { Link, useLocation } from 'react-router-dom';
@@ -137,7 +138,7 @@ export function EligibilityCalculatorPage() {
                     {recommendedBanks.map((bank: any) => (
                       <div key={bank.id} className="flex items-center justify-between bg-white p-3 rounded-xl border border-gray-100 shadow-sm">
                         <div className="flex items-center gap-3">
-                          <img src={bank.logo} alt={bank.name} className="w-10 h-10 rounded-lg object-contain bg-gray-50 p-1 border border-gray-100" />
+                          <div className="w-10 h-10"><BankInitials name={bank.name} /></div>
                           <div>
                             <p className="font-bold text-gray-900 text-sm">{bank.name}</p>
                             <p className="text-xs text-gray-500 font-semibold">{bank.interestRate.min}% p.a.</p>

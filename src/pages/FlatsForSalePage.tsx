@@ -513,7 +513,7 @@ export default function FlatsForSalePage() {
               <div className="text-center">
                 <Building2 className="h-12 w-12 mx-auto mb-4 text-blue-400" />
                 <h3 className="text-xl font-bold mb-2">Explore More Areas</h3>
-                <Link to="/vizag" className="inline-flex items-center gap-2 text-blue-400 hover:text-blue-300 font-semibold">
+                <Link to="/localities" className="inline-flex items-center gap-2 text-blue-400 hover:text-blue-300 font-semibold">
                   View All Localities
                   <ArrowRight className="h-5 w-5" />
                 </Link>

@@ -52,7 +52,7 @@ export function YendadaPage() {
       <section className="bg-gradient-to-br from-blue-600 to-blue-800 text-white py-12 px-4">
         <div className="max-w-7xl mx-auto">
           <a
-            href="/vizag"
+            href="/localities"
             className="inline-flex items-center gap-2 text-blue-100 hover:text-white mb-6 transition-colors"
           >
             <ArrowLeft className="h-5 w-5" />
@@ -324,7 +324,7 @@ export function YendadaPage() {
                     ))}
                   </div>
                   <a
-                    href="/vizag"
+                    href="/localities"
                     className="mt-4 block text-center text-blue-600 hover:text-blue-700 font-medium text-sm"
                   >
                     View All Vizag Areas →

@@ -1,4 +1,5 @@
 import { useSearchParams, Link, Navigate } from 'react-router-dom';
+import { RatesNotice, BankInitials } from '../../components/homeloans/RatesNotice';
 import { SEOHead } from '../../components/SEOHead';
 import { MOCK_BANKS } from '../../data/mockBanks';
 import { ArrowLeft, CheckCircle2, XCircle } from 'lucide-react';
@@ -39,6 +40,7 @@ export function CompareBanksPage() {
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-20">
         <div className="bg-white rounded-3xl shadow-xl overflow-hidden border border-gray-200">
+          <RatesNotice className="m-4" />
           <div className="overflow-x-auto">
             <table className="w-full text-left border-collapse min-w-[800px]">
               <thead>
@@ -49,7 +51,7 @@ export function CompareBanksPage() {
                   {banksToCompare.map((bank) => (
                     <th key={bank.id} className="p-6 bg-white border-b border-gray-200 text-center min-w-[250px] align-top">
                       <div className="w-16 h-16 mx-auto bg-gray-50 rounded-xl p-2 mb-3 border border-gray-100 flex items-center justify-center">
-                        <img src={bank.logo} alt={bank.name} className="max-w-full max-h-full rounded-lg" />
+                        <BankInitials name={bank.name} />
                       </div>
                       <h3 className="font-black text-gray-900 text-lg mb-4">{bank.name}</h3>
                       <button className="w-full bg-primary-600 hover:bg-primary-700 text-white font-bold py-2.5 rounded-xl transition-colors">

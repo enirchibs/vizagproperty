@@ -50,7 +50,7 @@ export function PMPalemPage() {
       <section className="bg-gradient-to-br from-green-600 to-green-800 text-white py-12 px-4">
         <div className="max-w-7xl mx-auto">
           <a
-            href="/vizag"
+            href="/localities"
             className="inline-flex items-center gap-2 text-green-100 hover:text-white mb-6 transition-colors"
           >
             <ArrowLeft className="h-5 w-5" />
@@ -322,7 +322,7 @@ export function PMPalemPage() {
                     ))}
                   </div>
                   <a
-                    href="/vizag"
+                    href="/localities"
                     className="mt-4 block text-center text-green-600 hover:text-green-700 font-medium text-sm"
                   >
                     View All Vizag Areas →

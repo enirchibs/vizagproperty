@@ -32,7 +32,7 @@ const STATIC = [
   // Localities
   '/localities', '/madhurawada', '/yendada', '/pm-palem', '/mvp-colony', '/gajuwaka',
   // Tools and guides
-  '/market-trends', '/legal-verification', '/nri-investments',
+  '/legal-verification', '/nri-investments',
   '/rera-approved-projects-vizag', '/vmrda-approved-layouts-vizag',
   '/vmrda/master-plan', '/vmrda/master-plan/land-use', '/vmrda/master-plan/roads',
   '/property-prices-vizag',

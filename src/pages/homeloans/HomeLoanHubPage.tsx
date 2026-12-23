@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { RatesNotice } from '../../components/homeloans/RatesNotice';
 import { SEOHead } from '../../components/SEOHead';
 import { MOCK_BANKS } from '../../data/mockBanks';
 import { BankCard } from '../../components/homeloans/BankCard';
@@ -203,8 +204,9 @@ export function HomeLoanHubPage() {
           <div className="lg:w-3/4 space-y-6">
             <div className="flex items-center justify-between mb-8">
               <h2 className="text-2xl font-black text-gray-900">Top Home Loan Offers</h2>
-              <span className="text-sm font-semibold text-gray-500">{MOCK_BANKS.length} Banks Available</span>
+              <span className="text-sm font-semibold text-gray-500">{MOCK_BANKS.length} lenders</span>
             </div>
+            <RatesNotice />
             
             <div className="space-y-6">
               {MOCK_BANKS.map((bank) => (

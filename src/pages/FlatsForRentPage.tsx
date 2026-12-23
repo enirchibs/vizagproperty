@@ -488,7 +488,7 @@ export default function FlatsForRentPage() {
               <div className="text-center">
                 <Building2 className="h-12 w-12 mx-auto mb-4 text-orange-400" />
                 <h3 className="text-xl font-bold mb-2">More Areas</h3>
-                <Link to="/vizag" className="inline-flex items-center gap-2 text-orange-400 hover:text-orange-300 font-semibold">
+                <Link to="/localities" className="inline-flex items-center gap-2 text-orange-400 hover:text-orange-300 font-semibold">
                   Explore All
                   <ArrowRight className="h-5 w-5" />
                 </Link>

@@ -50,7 +50,7 @@ export function MVPColonyPage() {
       <section className="bg-gradient-to-br from-orange-600 to-orange-800 text-white py-12 px-4">
         <div className="max-w-7xl mx-auto">
           <a
-            href="/vizag"
+            href="/localities"
             className="inline-flex items-center gap-2 text-orange-100 hover:text-white mb-6 transition-colors"
           >
             <ArrowLeft className="h-5 w-5" />
@@ -322,7 +322,7 @@ export function MVPColonyPage() {
                     ))}
                   </div>
                   <a
-                    href="/vizag"
+                    href="/localities"
                     className="mt-4 block text-center text-orange-600 hover:text-orange-700 font-medium text-sm"
                   >
                     View All Vizag Areas →

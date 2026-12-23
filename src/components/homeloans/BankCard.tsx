@@ -1,4 +1,5 @@
 import { ShieldCheck, Percent, Clock, IndianRupee, CheckCircle2, ChevronRight } from 'lucide-react';
+import { BankInitials } from './RatesNotice';
 import { BankOffer } from '../../data/mockBanks';
 
 interface BankCardProps {
@@ -23,7 +24,7 @@ export function BankCard({ bank, onApply, onCompareToggle, isCompared = false }:
         <div className="flex items-center gap-4 w-full md:w-1/3">
           <div className="w-16 h-16 rounded-2xl bg-gray-50 border border-gray-100 p-2 flex items-center justify-center flex-shrink-0 group-hover:scale-105 transition-transform">
             {/* Real logos would go here, using a generic building icon for mock if image fails */}
-            <img src={bank.logo} alt={bank.name} className="w-full h-full object-contain rounded-xl" />
+            <BankInitials name={bank.name} />
           </div>
           <div>
             <h3 className="text-xl font-bold text-gray-900 leading-tight mb-1">{bank.name}</h3>

@@ -6,21 +6,27 @@ export function LocalityDirectoryPage() {
   const canonicalUrl = 'https://vizagproperty.co.in/localities';
 
   const localities = [
-    { name: 'Madhurawada', slug: '/madhurawada', type: 'IT & Residential Hub', price: '₹4,500 - ₹6,500/sq.ft', growth: 'IT companies in the IT SEZ and proposed data centres' },
-    { name: 'Yendada', slug: '/yendada', type: 'Luxury Gated Communities', price: '₹5,800 - ₹8,200/sq.ft', growth: 'Nearby IT hill offices and the beach road' },
-    { name: 'Rushikonda', slug: '/localities/rushikonda', type: 'Sea View & IT SEZ', price: '₹6,500 - ₹9,500/sq.ft', growth: 'IT hill offices and the beach road' },
-    { name: 'PM Palem', slug: '/pm-palem', type: 'Affordable Residential', price: '₹4,000 - ₹5,800/sq.ft', growth: 'Close to the IT SEZ and the cricket stadium' },
-    { name: 'Gajuwaka', slug: '/gajuwaka', type: 'Industrial & Commercial', price: '₹3,800 - ₹5,500/sq.ft', growth: 'Vizag Steel Plant, the port and industrial jobs' },
-    { name: 'MVP Colony', slug: '/mvp-colony', type: 'Prime Central Enclave', price: '₹7,000 - ₹10,500/sq.ft', growth: 'Established central area with little new land' },
-    { name: 'Kommadi', slug: '/localities/kommadi', type: 'Affordable Layout Hub', price: '₹3,500 - ₹5,000/sq.ft', growth: 'Close to the IT corridor' },
-    { name: 'Bhogapuram', slug: '/localities/bhogapuram', type: 'Airport Growth Belt', price: '₹15,000 - ₹32,000/sq.yd', growth: 'New Bhogapuram international airport' }
+    { name: 'Madhurawada', slug: '/madhurawada', type: 'IT & residential', growth: 'IT companies in the IT SEZ and proposed data centres' },
+    { name: 'Yendada', slug: '/yendada', type: 'Gated communities', growth: 'Nearby IT hill offices and the beach road' },
+    { name: 'Rushikonda', slug: '/localities/rushikonda', type: 'Beach & IT SEZ', growth: 'IT hill offices and the beach road' },
+    { name: 'PM Palem', slug: '/pm-palem', type: 'Residential', growth: 'Close to the IT SEZ and the cricket stadium' },
+    { name: 'Kommadi', slug: '/localities/kommadi', type: 'Newer flats & layouts', growth: 'Close to the IT corridor' },
+    { name: 'MVP Colony', slug: '/mvp-colony', type: 'Central & established', growth: 'Established central area with little new land' },
+    { name: 'Seethammadhara', slug: '/localities/seethammadhara', type: 'Central & established', growth: 'Schools, colleges and hospitals close by' },
+    { name: 'Visalakshi Nagar', slug: '/localities/visalakshi-nagar', type: 'Residential', growth: 'Close to the beach road' },
+    { name: 'Gajuwaka', slug: '/gajuwaka', type: 'Industrial & commercial', growth: 'Vizag Steel Plant, the port and industrial jobs' },
+    { name: 'Duvvada', slug: '/localities/duvvada', type: 'Railway & SEZ', growth: 'Visakhapatnam SEZ and the steel plant' },
+    { name: 'Pendurthi', slug: '/localities/pendurthi', type: 'Lower-priced suburb', growth: 'Railway station and road links' },
+    { name: 'Thagarapuvalasa', slug: '/localities/thagarapuvalasa', type: 'Student hostels', growth: 'Colleges nearby, including ANITS' },
+    { name: 'Bheemunipatnam', slug: '/localities/bheemunipatnam', type: 'Coastal town', growth: 'The beach road and the new airport' },
+    { name: 'Bhogapuram', slug: '/localities/bhogapuram', type: 'Plots near the airport', growth: 'New Bhogapuram international airport' }
   ];
 
   return (
     <div className="min-h-screen bg-gray-50 pb-16">
       <SEOHead
         title="Vizag Localities Directory | Top Property Areas in Visakhapatnam"
-        description="Explore top residential & commercial localities in Vizag. Compare property prices, infrastructure, and growth trends across Madhurawada, Yendada, MVP Colony, Gajuwaka."
+        description="Areas of Visakhapatnam with live property listings: Madhurawada, Yendada, Rushikonda, Gajuwaka, Thagarapuvalasa and more, with what drives demand in each."
         canonicalUrl={canonicalUrl}
         url={canonicalUrl}
         keywords="vizag localities, top areas in vizag, property in vizag localities, madhurawada, yendada, rushikonda"
@@ -49,14 +55,10 @@ export function LocalityDirectoryPage() {
                   <span className="bg-primary-50 text-primary-700 text-xs font-extrabold px-3 py-1 rounded-full border border-primary-200">
                     {loc.type}
                   </span>
-                  <span className="text-xs font-bold text-emerald-600 bg-emerald-50 px-2 py-0.5 rounded-md">
-                    {loc.growth}
-                  </span>
+                  
                 </div>
                 <h2 className="text-2xl font-extrabold text-gray-900 mb-2">{loc.name}</h2>
-                <p className="text-xs text-gray-500 mb-4">
-                  Avg Rate: <strong className="text-gray-900">{loc.price}</strong>
-                </p>
+                <p className="text-xs text-gray-600 mb-2">What drives demand: {loc.growth}</p>
               </div>
 
               <Link

@@ -2,6 +2,8 @@ export interface BankOffer {
   id: string;
   name: string;
   logo: string;
+  /** Lender's official website, for checking the current rate. */
+  website: string;
   interestRate: {
     min: number;
     max: number;
@@ -19,7 +21,8 @@ export const MOCK_BANKS: BankOffer[] = [
   {
     id: 'sbi',
     name: 'State Bank of India',
-    logo: 'https://images.unsplash.com/photo-1616803140344-6682afb13cda?auto=format&fit=crop&q=80&w=100&h=100',
+    logo: '',
+    website: 'https://sbi.co.in/',
     interestRate: { min: 8.40, max: 9.65, type: 'Floating' },
     processingFee: '0.35% (Max ₹10,000)',
     maxLoanAmount: 'No Limit',
@@ -31,7 +34,8 @@ export const MOCK_BANKS: BankOffer[] = [
   {
     id: 'hdfc',
     name: 'HDFC Bank',
-    logo: 'https://images.unsplash.com/photo-1565514020179-026b92b84bb6?auto=format&fit=crop&q=80&w=100&h=100',
+    logo: '',
+    website: 'https://www.hdfcbank.com/',
     interestRate: { min: 8.50, max: 9.80, type: 'Both' },
     processingFee: 'Up to 0.50% (Max ₹3000)',
     maxLoanAmount: 'No Limit',
@@ -43,7 +47,8 @@ export const MOCK_BANKS: BankOffer[] = [
   {
     id: 'icici',
     name: 'ICICI Bank',
-    logo: 'https://images.unsplash.com/photo-1501167783584-60c7f24f92bc?auto=format&fit=crop&q=80&w=100&h=100',
+    logo: '',
+    website: 'https://www.icicibank.com/',
     interestRate: { min: 8.75, max: 9.90, type: 'Floating' },
     processingFee: '0.50% - 2.00%',
     maxLoanAmount: '₹5 Crores',
@@ -55,7 +60,8 @@ export const MOCK_BANKS: BankOffer[] = [
   {
     id: 'axis',
     name: 'Axis Bank',
-    logo: 'https://images.unsplash.com/photo-1542296332-2e4473faf563?auto=format&fit=crop&q=80&w=100&h=100',
+    logo: '',
+    website: 'https://www.axisbank.com/',
     interestRate: { min: 8.75, max: 10.05, type: 'Floating' },
     processingFee: 'Up to 1%',
     maxLoanAmount: '₹5 Crores',
@@ -66,7 +72,8 @@ export const MOCK_BANKS: BankOffer[] = [
   {
     id: 'canara',
     name: 'Canara Bank',
-    logo: 'https://images.unsplash.com/photo-1616803140344-6682afb13cda?auto=format&fit=crop&q=80&w=100&h=100',
+    logo: '',
+    website: 'https://canarabank.com/',
     interestRate: { min: 8.40, max: 9.85, type: 'Floating' },
     processingFee: '0.50% (Max ₹10,000)',
     maxLoanAmount: 'No Limit',
@@ -77,7 +84,8 @@ export const MOCK_BANKS: BankOffer[] = [
   {
     id: 'bob',
     name: 'Bank of Baroda',
-    logo: 'https://images.unsplash.com/photo-1565514020179-026b92b84bb6?auto=format&fit=crop&q=80&w=100&h=100',
+    logo: '',
+    website: 'https://www.bankofbaroda.in/',
     interestRate: { min: 8.40, max: 10.60, type: 'Floating' },
     processingFee: 'Nil (During Offers)',
     maxLoanAmount: '₹20 Crores',
@@ -88,7 +96,8 @@ export const MOCK_BANKS: BankOffer[] = [
   {
     id: 'pnb',
     name: 'Punjab National Bank',
-    logo: 'https://images.unsplash.com/photo-1501167783584-60c7f24f92bc?auto=format&fit=crop&q=80&w=100&h=100',
+    logo: '',
+    website: 'https://www.pnbindia.in/',
     interestRate: { min: 8.45, max: 10.25, type: 'Floating' },
     processingFee: '0.35%',
     maxLoanAmount: 'No Limit',
@@ -99,7 +108,8 @@ export const MOCK_BANKS: BankOffer[] = [
   {
     id: 'union',
     name: 'Union Bank of India',
-    logo: 'https://images.unsplash.com/photo-1542296332-2e4473faf563?auto=format&fit=crop&q=80&w=100&h=100',
+    logo: '',
+    website: 'https://www.unionbankofindia.co.in/',
     interestRate: { min: 8.35, max: 10.15, type: 'Floating' },
     processingFee: '0.50%',
     maxLoanAmount: 'No Limit',
@@ -110,7 +120,8 @@ export const MOCK_BANKS: BankOffer[] = [
   {
     id: 'indian-bank',
     name: 'Indian Bank',
-    logo: 'https://images.unsplash.com/photo-1616803140344-6682afb13cda?auto=format&fit=crop&q=80&w=100&h=100',
+    logo: '',
+    website: 'https://www.indianbank.in/',
     interestRate: { min: 8.50, max: 9.90, type: 'Floating' },
     processingFee: '0.23% (Max ₹20,000)',
     maxLoanAmount: 'No Limit',
@@ -121,7 +132,8 @@ export const MOCK_BANKS: BankOffer[] = [
   {
     id: 'boi',
     name: 'Bank of India',
-    logo: 'https://images.unsplash.com/photo-1565514020179-026b92b84bb6?auto=format&fit=crop&q=80&w=100&h=100',
+    logo: '',
+    website: 'https://bankofindia.co.in/',
     interestRate: { min: 8.30, max: 10.50, type: 'Floating' },
     processingFee: 'Nil (During Offers)',
     maxLoanAmount: '₹5 Crores',
@@ -132,7 +144,8 @@ export const MOCK_BANKS: BankOffer[] = [
   {
     id: 'lichfl',
     name: 'LIC Housing Finance',
-    logo: 'https://images.unsplash.com/photo-1501167783584-60c7f24f92bc?auto=format&fit=crop&q=80&w=100&h=100',
+    logo: '',
+    website: 'https://www.lichousing.com/',
     interestRate: { min: 8.50, max: 10.35, type: 'Floating' },
     processingFee: '0.25% - 0.50%',
     maxLoanAmount: '₹15 Crores',
@@ -143,7 +156,8 @@ export const MOCK_BANKS: BankOffer[] = [
   {
     id: 'pnbhfl',
     name: 'PNB Housing Finance',
-    logo: 'https://images.unsplash.com/photo-1542296332-2e4473faf563?auto=format&fit=crop&q=80&w=100&h=100',
+    logo: '',
+    website: 'https://www.pnbhousing.com/',
     interestRate: { min: 8.50, max: 11.25, type: 'Floating' },
     processingFee: 'Up to 1%',
     maxLoanAmount: 'No Limit',
@@ -154,7 +168,8 @@ export const MOCK_BANKS: BankOffer[] = [
   {
     id: 'tata',
     name: 'Tata Capital',
-    logo: 'https://images.unsplash.com/photo-1616803140344-6682afb13cda?auto=format&fit=crop&q=80&w=100&h=100',
+    logo: '',
+    website: 'https://www.tatacapital.com/',
     interestRate: { min: 8.70, max: 12.00, type: 'Floating' },
     processingFee: 'Up to 2%',
     maxLoanAmount: '₹5 Crores',
@@ -165,7 +180,8 @@ export const MOCK_BANKS: BankOffer[] = [
   {
     id: 'bajaj',
     name: 'Bajaj Housing Finance',
-    logo: 'https://images.unsplash.com/photo-1565514020179-026b92b84bb6?auto=format&fit=crop&q=80&w=100&h=100',
+    logo: '',
+    website: 'https://www.bajajhousingfinance.in/',
     interestRate: { min: 8.50, max: 13.50, type: 'Floating' },
     processingFee: 'Up to 2%',
     maxLoanAmount: '₹5 Crores',
@@ -176,7 +192,8 @@ export const MOCK_BANKS: BankOffer[] = [
   {
     id: 'aavas',
     name: 'Aavas Finance',
-    logo: 'https://images.unsplash.com/photo-1501167783584-60c7f24f92bc?auto=format&fit=crop&q=80&w=100&h=100',
+    logo: '',
+    website: 'https://www.aavas.in/',
     interestRate: { min: 9.00, max: 14.00, type: 'Fixed' },
     processingFee: 'Up to 2.5%',
     maxLoanAmount: '₹50 Lakhs',
@@ -187,7 +204,8 @@ export const MOCK_BANKS: BankOffer[] = [
   {
     id: 'shriram',
     name: 'Shriram Housing Finance',
-    logo: 'https://images.unsplash.com/photo-1542296332-2e4473faf563?auto=format&fit=crop&q=80&w=100&h=100',
+    logo: '',
+    website: 'https://www.shriramhousing.in/',
     interestRate: { min: 9.50, max: 15.00, type: 'Floating' },
     processingFee: 'Up to 2%',
     maxLoanAmount: '₹10 Crores',

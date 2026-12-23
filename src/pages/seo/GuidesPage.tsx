@@ -1,5 +1,5 @@
 import { SEOHead } from '../../components/SEOHead';
-import { BookOpen, ArrowRight, Home, TrendingUp, Building2, Newspaper, MessageCircle } from 'lucide-react';
+import { BookOpen, ArrowRight, Home, TrendingUp, Building2, MessageCircle } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { openWhatsApp } from '../../lib/whatsapp';
 
@@ -17,16 +17,12 @@ export function GuidesPage() {
   const investmentGuides = [
     { title: 'Areas to Watch in Vizag', link: '/localities', desc: 'Localities near IT companies, the steel plant and the new airport: Madhurawada, Yendada, Rushikonda and Bhogapuram.' },
     { title: 'Bhogapuram Airport Real Estate Impact', link: '/localities/bhogapuram', desc: 'What the new airport means for land and plots along the Bhogapuram and beach road corridor.' },
-    { title: 'Vizag Locality Price Index 2026', link: '/property-prices-vizag', desc: 'Compare flat prices per sq.ft. and land rates per sq.yd. across P0 & P1 Visakhapatnam neighborhoods.' }
+    { title: 'Property prices in Vizag', link: '/property-prices-vizag', desc: 'Asking prices by area, taken from live listings on this site.' }
   ];
 
   const projectGuides = [
     { title: 'New & Upcoming Projects in Vizag', link: '/projects', desc: 'Explore newly launched gated communities, luxury sea-facing apartments, and VMRDA plot townships.' },
     { title: 'RERA Approved Projects Directory', link: '/rera-approved-projects-vizag', desc: 'Search official AP RERA registered building projects with verified escrow bank accounts.' }
-  ];
-
-  const newsGuides = [
-    { title: 'Vizag Market Trends & Valuation', link: '/market-trends', desc: 'Property price movements and market trends across Visakhapatnam localities.' }
   ];
 
   const guidesSchema = [
@@ -138,32 +134,6 @@ export function GuidesPage() {
                   className="inline-flex items-center gap-1 text-xs font-bold text-sky-600 hover:text-sky-800"
                 >
                   View Directory <ArrowRight className="w-3.5 h-3.5" />
-                </Link>
-              </div>
-            ))}
-          </div>
-        </div>
-
-        {/* Pillar 4: News & Infrastructure */}
-        <div>
-          <div className="flex items-center gap-2 text-amber-600 font-extrabold text-xs uppercase tracking-wider mb-2">
-            <Newspaper className="w-4 h-4" /> Pillar 4
-          </div>
-          <h2 className="text-2xl font-extrabold text-gray-900 mb-6 pb-2 border-b border-gray-200">
-            📰 Market News & Infrastructure Updates
-          </h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
-            {newsGuides.map((guide, idx) => (
-              <div key={idx} className="bg-white p-6 rounded-3xl border border-gray-200 shadow-2xs hover:shadow-md transition-all flex flex-col justify-between">
-                <div>
-                  <h3 className="text-lg font-bold text-gray-900 mb-2">{guide.title}</h3>
-                  <p className="text-xs text-gray-600 leading-relaxed mb-4">{guide.desc}</p>
-                </div>
-                <Link
-                  to={guide.link}
-                  className="inline-flex items-center gap-1 text-xs font-bold text-amber-600 hover:text-amber-800"
-                >
-                  Read News Updates <ArrowRight className="w-3.5 h-3.5" />
                 </Link>
               </div>
             ))}
