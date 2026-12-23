@@ -5,6 +5,7 @@ import { supabase } from '../lib/supabase'
 import { Home, Upload, X, ArrowLeft } from 'lucide-react'
 import { VizagLocality, Property } from '../types'
 import { compressImage, extensionFor } from '../lib/imageCompression'
+import { formatRupees, priceWarning } from '../lib/listingPrices'
 
 export function EditPropertyPage() {
   const { id } = useParams()
@@ -238,6 +239,13 @@ export function EditPropertyPage() {
     if (!user?.id || !property) {
       alert('Invalid request')
       return
+    }
+
+    {
+      const warning = priceWarning(parseFloat(formData.price), formData.listing_type, formData.property_type, parseInt(formData.area_sqft) || undefined)
+      if (warning && !window.confirm(`${warning}\n\nPress OK to submit anyway, or Cancel to fix the price.`)) {
+        return
+      }
     }
 
     if (imagePreviews.length === 0) {
@@ -482,6 +490,11 @@ export function EditPropertyPage() {
                   onChange={(e) => setFormData({ ...formData, price: e.target.value })}
                   className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent"
                 />
+                {Number(formData.price) > 0 && (
+                  <p className="text-xs text-gray-600 mt-1">
+                    = {formatRupees(Number(formData.price))}{formData.listing_type === 'rent' || formData.property_type === 'pg_hostel' ? ' per month' : ''}
+                  </p>
+                )}
               </div>
 
               <div>

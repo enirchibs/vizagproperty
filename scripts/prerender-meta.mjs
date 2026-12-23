@@ -60,7 +60,7 @@ const env = readEnv();
 let props = 0;
 if (env.VITE_SUPABASE_URL && env.VITE_SUPABASE_ANON_KEY) {
   try {
-    const res = await fetch(`${env.VITE_SUPABASE_URL}/rest/v1/properties?select=id,title,bedrooms,area_sqft,listing_type,images,localities(name)&status=eq.approved`, {
+    const res = await fetch(`${env.VITE_SUPABASE_URL}/rest/v1/properties?select=id,title,bedrooms,area_sqft,listing_type,property_type,images,localities(name)&status=eq.approved`, {
       headers: { apikey: env.VITE_SUPABASE_ANON_KEY, Authorization: `Bearer ${env.VITE_SUPABASE_ANON_KEY}` },
     });
     if (!res.ok) throw new Error(`${res.status}`);
@@ -68,7 +68,7 @@ if (env.VITE_SUPABASE_URL && env.VITE_SUPABASE_ANON_KEY) {
       const where = p.localities?.name ? `${p.localities.name}, Vizag` : 'Visakhapatnam';
       write(`/property/${p.id}`, {
         title: `${p.title} in ${where} | VizagProperty`,
-        description: `${p.title} in ${where}. ${p.bedrooms ? p.bedrooms + ' BHK, ' : ''}${p.area_sqft ? p.area_sqft + ' sq.ft, ' : ''}${p.listing_type === 'sale' ? 'for sale' : 'for rent'}. Contact the owner directly on Vizag Property.`,
+        description: `${p.title} in ${where}. ${p.bedrooms && p.property_type !== 'pg_hostel' ? p.bedrooms + ' BHK, ' : ''}${p.area_sqft && p.property_type !== 'pg_hostel' ? p.area_sqft + ' sq.ft, ' : ''}${p.property_type === 'pg_hostel' ? 'Hostel, monthly rent' : p.listing_type === 'sale' ? 'for sale' : 'for rent'}. Contact the owner directly on Vizag Property.`,
         image: Array.isArray(p.images) ? p.images[0] : undefined,
       });
       props++;

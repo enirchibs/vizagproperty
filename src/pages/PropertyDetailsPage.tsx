@@ -252,7 +252,7 @@ export function PropertyDetailsPage() {
           "longitude": lng.toString()
         }
       } : {}),
-      ...(property.area_sqft ? {
+      ...(property.area_sqft && property.property_type !== 'pg_hostel' ? {
         "floorSize": {
           "@type": "QuantitativeValue",
           "value": property.area_sqft.toString(),
@@ -298,7 +298,7 @@ export function PropertyDetailsPage() {
   const area = (property as any).localities?.name as string | undefined;
   const where = area ? `${area}, Vizag` : 'Visakhapatnam';
   const pageTitle = `${property.title} in ${where} | VizagProperty`;
-  const pageDesc = `${property.title} in ${where}. ${property.bedrooms ? property.bedrooms + ' BHK, ' : ''}${property.area_sqft ? property.area_sqft + ' sq.ft, ' : ''}${property.listing_type === 'sale' ? 'for sale' : 'for rent'}. Contact the owner directly on Vizag Property.`;
+  const pageDesc = `${property.title} in ${where}. ${property.bedrooms && property.property_type !== 'pg_hostel' ? property.bedrooms + ' BHK, ' : ''}${property.area_sqft && property.property_type !== 'pg_hostel' ? property.area_sqft + ' sq.ft, ' : ''}${property.property_type === 'pg_hostel' ? 'Hostel, monthly rent' : property.listing_type === 'sale' ? 'for sale' : 'for rent'}. Contact the owner directly on Vizag Property.`;
   const canonicalUrl = `https://vizagproperty.co.in/property/${property.id}`;
 
   return (
@@ -396,10 +396,12 @@ export function PropertyDetailsPage() {
                     <span className="text-gray-900 font-medium text-sm md:text-base">{property.bathrooms} Bathrooms</span>
                   </div>
                 )}
-                <div className="flex items-center">
-                  <Maximize className="h-5 w-5 mr-2 text-gray-600" />
-                  <span className="text-gray-900 font-medium text-sm md:text-base">{property.area_sqft} sqft</span>
-                </div>
+                {property.area_sqft && property.property_type !== 'pg_hostel' && (
+                  <div className="flex items-center">
+                    <Maximize className="h-5 w-5 mr-2 text-gray-600" />
+                    <span className="text-gray-900 font-medium text-sm md:text-base">{property.area_sqft} sqft</span>
+                  </div>
+                )}
               </div>
 
               {/* Structured Property Specifications Matrix (Phase 6 SEO Database Grid) */}
@@ -419,15 +421,19 @@ export function PropertyDetailsPage() {
                     <strong className="text-gray-900">{property.bedrooms ? `${property.bedrooms} BHK (${property.bathrooms || 1} Bath)` : 'Plot / Open Land'}</strong>
                   </div>
 
-                  <div className="bg-white p-3.5 rounded-xl border border-gray-200 shadow-2xs">
-                    <span className="text-gray-500 font-medium block mb-0.5">Built-up / Plot Area</span>
-                    <strong className="text-gray-900">{property.area_sqft} Sq.Ft.</strong>
-                  </div>
+                  {property.area_sqft && property.property_type !== 'pg_hostel' && (
+                    <div className="bg-white p-3.5 rounded-xl border border-gray-200 shadow-2xs">
+                      <span className="text-gray-500 font-medium block mb-0.5">Built-up / Plot Area</span>
+                      <strong className="text-gray-900">{property.area_sqft} Sq.Ft.</strong>
+                    </div>
+                  )}
 
-                  <div className="bg-white p-3.5 rounded-xl border border-gray-200 shadow-2xs">
-                    <span className="text-gray-500 font-medium block mb-0.5">Price Per Sq.Ft.</span>
-                    <strong className="text-primary-700">₹{property.area_sqft ? Math.round(property.price / property.area_sqft).toLocaleString('en-IN') : 'N/A'} / sq.ft.</strong>
-                  </div>
+                  {property.area_sqft && property.listing_type === 'sale' && property.property_type !== 'pg_hostel' && (
+                    <div className="bg-white p-3.5 rounded-xl border border-gray-200 shadow-2xs">
+                      <span className="text-gray-500 font-medium block mb-0.5">Price Per Sq.Ft.</span>
+                      <strong className="text-primary-700">₹{Math.round(property.price / property.area_sqft).toLocaleString('en-IN')} / sq.ft.</strong>
+                    </div>
+                  )}
 
                   <div className="bg-white p-3.5 rounded-xl border border-gray-200 shadow-2xs">
                     <span className="text-gray-500 font-medium block mb-0.5">Locality / Zone</span>

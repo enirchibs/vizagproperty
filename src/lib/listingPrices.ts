@@ -72,3 +72,29 @@ export function askingPriceSummary(listings: PricedListing[]): PriceRow[] {
   }
   return rows;
 }
+
+/**
+ * A plain-language warning when an entered price looks like a typo, or null if it looks fine.
+ * Used on the post/edit property forms; the owner can still submit after confirming.
+ */
+export function priceWarning(price: number, listingType: string, propertyType: string, areaSqft?: number): string | null {
+  if (!price || price <= 0) return null;
+  const rentLike = listingType === 'rent' || listingType === 'lease' || propertyType === 'pg_hostel';
+  if (propertyType === 'pg_hostel' && listingType === 'sale' && price < 1_00_000) {
+    return `${formatRupees(price)} looks like a monthly rent. If this hostel is for rent, choose "Rent" as the listing type.`;
+  }
+  if (rentLike) {
+    if (price < 1_000) return `A rent of ${formatRupees(price)} a month looks too low. Please enter the full monthly rent in rupees.`;
+    if (price > 5_00_000) return `A rent of ${formatRupees(price)} a month looks too high. Is this a sale price?`;
+    return null;
+  }
+  if (price < 1_00_000) {
+    return `${formatRupees(price)} looks too low for a sale price. Enter the full amount in rupees: for example 4500000 for ₹45 lakh.`;
+  }
+  if ((propertyType === 'flat_apartment' || propertyType === 'independent_house_villa') && areaSqft && areaSqft >= 300) {
+    const rate = price / areaSqft;
+    if (rate < 1_500) return `${formatRupees(price)} for ${areaSqft} sq.ft is about ₹${Math.round(rate)} per sq.ft, which looks too low. Is a zero missing?`;
+    if (rate > 30_000) return `${formatRupees(price)} for ${areaSqft} sq.ft is about ₹${Math.round(rate).toLocaleString('en-IN')} per sq.ft, which looks too high. Is there an extra zero?`;
+  }
+  return null;
+}

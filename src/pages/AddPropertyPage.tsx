@@ -6,6 +6,7 @@ import { VizagLocality, PropertyCategory, ResidentialPropertyType, CommercialPro
 import { AuthGuard } from '../components/AuthGuard'
 import { openWhatsApp } from '../lib/whatsapp'
 import { compressImage, extensionFor } from '../lib/imageCompression'
+import { formatRupees, priceWarning } from '../lib/listingPrices'
 
 interface PropertyDetails {
   [key: string]: string
@@ -350,6 +351,13 @@ export function AddPropertyPage() {
       return
     }
 
+    {
+      const warning = priceWarning(parseFloat(formData.price), formData.listing_type, formData.property_type, parseInt(formData.area_sqft) || undefined)
+      if (warning && !window.confirm(`${warning}\n\nPress OK to submit anyway, or Cancel to fix the price.`)) {
+        return
+      }
+    }
+
     if (selectedFiles.length === 0) {
       setErrorMessage('Please add at least one property image before submitting.')
       window.scrollTo({ top: 0, behavior: 'smooth' })
@@ -653,6 +661,11 @@ export function AddPropertyPage() {
                   className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent"
                   placeholder="5000000"
                 />
+                {Number(formData.price) > 0 && (
+                  <p className="text-xs text-gray-600 mt-1">
+                    = {formatRupees(Number(formData.price))}{formData.listing_type === 'rent' || formData.property_type === 'pg_hostel' ? ' per month' : ''}
+                  </p>
+                )}
               </div>
 
               <div>

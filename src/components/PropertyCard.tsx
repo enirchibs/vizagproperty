@@ -238,7 +238,7 @@ export function PropertyCard({ property }: PropertyCardProps) {
                 <span>{property.bedrooms} BHK</span>
               </div>
             )}
-            {property.area_sqft && (
+            {property.area_sqft && property.property_type !== 'pg_hostel' && (
               <div className="flex items-center gap-1">
                 <Maximize2 className="h-3.5 w-3.5 text-primary-500" />
                 <span>{property.area_sqft.toLocaleString()} sqft</span>
