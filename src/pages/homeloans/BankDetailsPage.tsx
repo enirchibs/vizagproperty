@@ -2,8 +2,8 @@ import { useState } from 'react';
 import { RatesNotice, BankInitials } from '../../components/homeloans/RatesNotice';
 import { useParams, Link, Navigate } from 'react-router-dom';
 import { SEOHead } from '../../components/SEOHead';
-import { MOCK_BANKS, rateText, RATES_CHECKED_ON } from '../../data/mockBanks';
-import { ArrowLeft, CheckCircle2, ShieldCheck, Clock, Percent, IndianRupee } from 'lucide-react';
+import { MOCK_BANKS } from '../../data/mockBanks';
+import { ArrowLeft, CheckCircle2, Clock, Percent, IndianRupee } from 'lucide-react';
 import { LoanLeadModal } from '../../components/homeloans/LoanLeadModal';
 
 export function BankDetailsPage() {
@@ -34,8 +34,8 @@ export function BankDetailsPage() {
   return (
     <div className="min-h-screen bg-gray-50 pb-20">
       <SEOHead 
-        title={`${bank.name} Home Loan Interest Rates, Processing Fees & Eligibility | VizagProperty`} 
-        description={`${bank.name} home loan: indicative interest rates, processing fees, tenure and eligibility, with a link to check the current rate on the lender's website.`} 
+        title={`${bank.name} Home Loan: Eligibility, Tenure & Official Rates Link | VizagProperty`} 
+        description={`${bank.name} home loan: tenure, eligibility and a link to check the current interest rate and fees on the lender's website.`} 
         schema={schema} 
       />
 
@@ -52,7 +52,7 @@ export function BankDetailsPage() {
             </div>
             <div className="text-center md:text-left text-white">
               <h1 className="text-4xl md:text-5xl font-black mb-2">{bank.name} Home Loan</h1>
-              <p className="text-slate-300 text-lg">Trusted by millions of Indians for their dream homes.</p>
+              <p className="text-slate-300 text-lg">Home loans for flats, plots and house construction.</p>
             </div>
           </div>
         </div>
@@ -68,13 +68,7 @@ export function BankDetailsPage() {
             <div className="bg-white rounded-3xl p-8 shadow-xl border border-gray-100 grid grid-cols-2 md:grid-cols-4 gap-6">
               <div>
                 <p className="text-sm font-semibold text-gray-500 mb-2 flex items-center gap-1.5"><Percent className="w-4 h-4 text-primary-500" /> Interest Rate</p>
-                <p className="text-xl font-black text-gray-900">{rateText(bank)}</p>
-                <a href={bank.rateUrl} target="_blank" rel="noopener noreferrer" className="text-xs text-primary-700 underline mt-1 inline-block">Official rate page (checked {RATES_CHECKED_ON})</a>
-                {bank.rateNote && <p className="text-xs text-gray-500 mt-1">{bank.rateNote}</p>}
-              </div>
-              <div>
-                <p className="text-sm font-semibold text-gray-500 mb-2 flex items-center gap-1.5"><ShieldCheck className="w-4 h-4 text-primary-500" /> Processing Fee</p>
-                <p className="text-xl font-black text-gray-900">{bank.processingFee.split('(')[0]}</p>
+                <a href={bank.rateUrl} target="_blank" rel="noopener noreferrer" className="text-base font-bold text-primary-700 underline">Check current rate ↗</a>
               </div>
               <div>
                 <p className="text-sm font-semibold text-gray-500 mb-2 flex items-center gap-1.5"><IndianRupee className="w-4 h-4 text-primary-500" /> Max Loan</p>
@@ -147,8 +141,8 @@ export function BankDetailsPage() {
               
               <div className="bg-primary-50 p-4 rounded-xl mb-6">
                 <div className="flex items-center justify-between">
-                  <span className="text-sm font-semibold text-gray-600">Published rate:</span>
-                  <span className="font-black text-primary-700">{rateText(bank)}</span>
+                  <span className="text-sm font-semibold text-gray-600">Interest rate:</span>
+                  <a href={bank.rateUrl} target="_blank" rel="noopener noreferrer" className="font-bold text-primary-700 underline">Check current rate ↗</a>
                 </div>
               </div>
 

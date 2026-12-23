@@ -24,7 +24,7 @@ export function HomeLoanHubPage() {
     "@context": "https://schema.org",
     "@type": "WebPage",
     "name": "Compare Home Loans from India's Top Banks | VizagProperty",
-    "description": "Compare lowest home loan interest rates from SBI, HDFC, ICICI, Axis and 10+ more banks. Instant eligibility check, zero processing fee offers.",
+    "description": "Home loan lenders for Vizag buyers, with links to each lender's official rates, plus EMI, eligibility and stamp duty calculators.",
     "url": "https://vizagproperty.co.in/home-loans"
   };
 
@@ -54,8 +54,8 @@ export function HomeLoanHubPage() {
   return (
     <div className="min-h-screen bg-[#F8FAFC]">
       <SEOHead 
-        title="Compare Home Loans | Lowest Interest Rates | VizagProperty"
-        description="Compare home loan interest rates from India's top 15+ banks. Check your eligibility instantly, use our advanced EMI calculator, and apply 100% online."
+        title="Home Loans for Vizag Property | Lenders, EMI & Eligibility | VizagProperty"
+        description="Home loan lenders for Vizag buyers, with links to each lender's official rates, plus EMI, eligibility and stamp duty calculators."
         schema={schema}
       />
 
@@ -76,7 +76,7 @@ export function HomeLoanHubPage() {
             </span>
           </h1>
           <p className="text-xl text-blue-100 max-w-2xl mx-auto mb-12 font-medium">
-            Lowest Interest Rates • Instant Eligibility Check • Fast Approval • 100% Online Process
+            16 lenders • EMI and eligibility calculators • Links to official rates
           </p>
 
           {/* Large Search Box */}

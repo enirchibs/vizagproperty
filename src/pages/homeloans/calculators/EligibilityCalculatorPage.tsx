@@ -3,7 +3,7 @@ import { BankInitials } from '../../../components/homeloans/RatesNotice';
 import { SEOHead } from '../../../components/SEOHead';
 import { ArrowLeft, CheckCircle2 } from 'lucide-react';
 import { Link, useLocation } from 'react-router-dom';
-import { MOCK_BANKS, rateText } from '../../../data/mockBanks';
+import { MOCK_BANKS } from '../../../data/mockBanks';
 
 export function EligibilityCalculatorPage() {
   const location = useLocation();
@@ -141,7 +141,7 @@ export function EligibilityCalculatorPage() {
                           <div className="w-10 h-10"><BankInitials name={bank.name} /></div>
                           <div>
                             <p className="font-bold text-gray-900 text-sm">{bank.name}</p>
-                            <p className="text-xs text-gray-500 font-semibold">{rateText(bank)}</p>
+                            <a href={bank.rateUrl} target="_blank" rel="noopener noreferrer" className="text-xs text-primary-700 underline">Check current rate ↗</a>
                           </div>
                         </div>
                         <Link to={`/home-loans/banks/${bank.id}`} className="text-xs font-bold text-primary-600 hover:text-primary-800 bg-primary-50 px-3 py-1.5 rounded-lg transition-colors">

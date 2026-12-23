@@ -1,29 +1,29 @@
 import { useState } from 'react';
 import { Calculator, ChevronRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import { MOCK_BANKS } from '../../data/mockBanks';
 import { LoanLeadModal } from './LoanLeadModal';
 
 interface PropertyLoanWidgetProps {
   propertyPrice: number;
 }
 
+/** Assumed rate for the example EMI only. Users check real rates with lenders. */
+const EXAMPLE_RATE = 8.5;
+
 export function PropertyLoanWidget({ propertyPrice }: PropertyLoanWidgetProps) {
   const [showModal, setShowModal] = useState(false);
   const [selectedBankName, setSelectedBankName] = useState<string | undefined>();
   
-  // Down payment 20%, Loan 80%, Standard 20 years, Lowest available rate
+  // Down payment 20%, loan 80%, 20 years
   const loanAmount = propertyPrice * 0.8;
-  // EMI estimate at the lowest starting rate published by a listed lender (rates subject to change).
-  const priced = MOCK_BANKS.filter(b => b.interestRate.min != null);
-  const bestBank = priced.reduce((prev, curr) => ((prev.interestRate.min as number) < (curr.interestRate.min as number) ? prev : curr), priced[0]);
-  const rate = bestBank.interestRate.min as number;
+  // Example EMI at an assumed rate; not any lender's offer.
+  const rate = EXAMPLE_RATE;
   const R = (rate / 12) / 100;
   const N = 20 * 12;
   const emi = Math.round((loanAmount * R * Math.pow(1 + R, N)) / (Math.pow(1 + R, N) - 1));
 
   const handleApply = () => {
-    setSelectedBankName(bestBank.name);
+    setSelectedBankName(undefined);
     setShowModal(true);
   };
 
@@ -38,7 +38,7 @@ export function PropertyLoanWidget({ propertyPrice }: PropertyLoanWidgetProps) {
         </div>
         <div>
           <h3 className="font-black text-lg">Need a Home Loan?</h3>
-          <p className="text-blue-100 text-xs font-medium">Estimated EMI for this property</p>
+          <p className="text-blue-100 text-xs font-medium">Example EMI for this property at 8.5%; your rate may differ</p>
         </div>
       </div>
 
@@ -49,7 +49,7 @@ export function PropertyLoanWidget({ propertyPrice }: PropertyLoanWidgetProps) {
             <p className="text-3xl font-black">₹ {emi.toLocaleString('en-IN')}</p>
           </div>
           <div className="text-right">
-            <p className="text-blue-200 text-xs font-bold uppercase tracking-wider mb-1">At (est.)</p>
+            <p className="text-blue-200 text-xs font-bold uppercase tracking-wider mb-1">Example rate</p>
             <p className="text-xl font-bold">{rate}%</p>
           </div>
         </div>

@@ -1,5 +1,4 @@
-import { ShieldCheck, Percent, Clock, IndianRupee, CheckCircle2, ChevronRight } from 'lucide-react';
-import { rateText } from '../../data/mockBanks';
+import { Percent, Clock, IndianRupee, CheckCircle2, ChevronRight } from 'lucide-react';
 import { BankInitials } from './RatesNotice';
 import { BankOffer } from '../../data/mockBanks';
 
@@ -33,19 +32,8 @@ export function BankCard({ bank, onApply, onCompareToggle, isCompared = false }:
             <p className="text-sm font-semibold text-gray-500 mb-1 flex items-center gap-1">
               <Percent className="w-4 h-4 text-primary-500" /> Interest Rate
             </p>
-            <p className="text-lg font-black text-gray-900">{rateText(bank)}</p>
-            <a href={bank.rateUrl} target="_blank" rel="noopener noreferrer" onClick={e => e.stopPropagation()} className="text-xs text-primary-700 underline">Official rate page</a>
-            {bank.rateNote && <p className="text-[11px] text-gray-500 mt-1 max-w-[16rem]">{bank.rateNote}</p>}
-          </div>
-          
-          <div>
-            <p className="text-sm font-semibold text-gray-500 mb-1 flex items-center gap-1">
-              <ShieldCheck className="w-4 h-4 text-primary-500" /> Processing Fee
-            </p>
-            <p className="text-lg font-black text-gray-900">{bank.processingFee.split('(')[0]}</p>
-            {bank.processingFee.includes('(') && (
-              <p className="text-xs text-gray-500">({bank.processingFee.split('(')[1]}</p>
-            )}
+            <a href={bank.rateUrl} target="_blank" rel="noopener noreferrer" onClick={e => e.stopPropagation()} className="text-base font-bold text-primary-700 underline">Check current rate ↗</a>
+            <p className="text-xs text-gray-500">On {bank.name}’s website</p>
           </div>
           
           <div className="hidden lg:block">
