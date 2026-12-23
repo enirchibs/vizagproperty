@@ -14,8 +14,11 @@ export function PropertyLoanWidget({ propertyPrice }: PropertyLoanWidgetProps) {
   
   // Down payment 20%, Loan 80%, Standard 20 years, Lowest available rate
   const loanAmount = propertyPrice * 0.8;
-  const bestBank = MOCK_BANKS.reduce((prev, curr) => (prev.interestRate.min < curr.interestRate.min) ? prev : curr);
-  const R = (bestBank.interestRate.min / 12) / 100;
+  // EMI estimate at the lowest starting rate published by a listed lender (rates subject to change).
+  const priced = MOCK_BANKS.filter(b => b.interestRate.min != null);
+  const bestBank = priced.reduce((prev, curr) => ((prev.interestRate.min as number) < (curr.interestRate.min as number) ? prev : curr), priced[0]);
+  const rate = bestBank.interestRate.min as number;
+  const R = (rate / 12) / 100;
   const N = 20 * 12;
   const emi = Math.round((loanAmount * R * Math.pow(1 + R, N)) / (Math.pow(1 + R, N) - 1));
 
@@ -46,8 +49,8 @@ export function PropertyLoanWidget({ propertyPrice }: PropertyLoanWidgetProps) {
             <p className="text-3xl font-black">₹ {emi.toLocaleString('en-IN')}</p>
           </div>
           <div className="text-right">
-            <p className="text-blue-200 text-xs font-bold uppercase tracking-wider mb-1">Interest</p>
-            <p className="text-xl font-bold">{bestBank.interestRate.min}%</p>
+            <p className="text-blue-200 text-xs font-bold uppercase tracking-wider mb-1">At (est.)</p>
+            <p className="text-xl font-bold">{rate}%</p>
           </div>
         </div>
         <div className="flex justify-between items-center text-sm font-medium">

@@ -3,7 +3,7 @@ import { BankInitials } from '../../../components/homeloans/RatesNotice';
 import { SEOHead } from '../../../components/SEOHead';
 import { ArrowLeft, CheckCircle2 } from 'lucide-react';
 import { Link, useLocation } from 'react-router-dom';
-import { MOCK_BANKS } from '../../../data/mockBanks';
+import { MOCK_BANKS, rateText } from '../../../data/mockBanks';
 
 export function EligibilityCalculatorPage() {
   const location = useLocation();
@@ -133,7 +133,7 @@ export function EligibilityCalculatorPage() {
                 </div>
 
                 <div className="mt-auto">
-                  <h4 className="font-bold text-gray-900 mb-4">Recommended Banks for You</h4>
+                  <h4 className="font-bold text-gray-900 mb-4">Lenders to compare</h4>
                   <div className="space-y-3">
                     {recommendedBanks.map((bank: any) => (
                       <div key={bank.id} className="flex items-center justify-between bg-white p-3 rounded-xl border border-gray-100 shadow-sm">
@@ -141,7 +141,7 @@ export function EligibilityCalculatorPage() {
                           <div className="w-10 h-10"><BankInitials name={bank.name} /></div>
                           <div>
                             <p className="font-bold text-gray-900 text-sm">{bank.name}</p>
-                            <p className="text-xs text-gray-500 font-semibold">{bank.interestRate.min}% p.a.</p>
+                            <p className="text-xs text-gray-500 font-semibold">{rateText(bank)}</p>
                           </div>
                         </div>
                         <Link to={`/home-loans/banks/${bank.id}`} className="text-xs font-bold text-primary-600 hover:text-primary-800 bg-primary-50 px-3 py-1.5 rounded-lg transition-colors">

@@ -1,4 +1,5 @@
 import { Info } from 'lucide-react';
+import { RATES_CHECKED_ON } from '../../data/mockBanks';
 
 /** Shown wherever lender interest rates appear: the figures are indicative, not live. */
 export function RatesNotice({ className = '' }: { className?: string }) {
@@ -6,8 +7,9 @@ export function RatesNotice({ className = '' }: { className?: string }) {
     <div className={`flex gap-2 items-start bg-amber-50 border border-amber-200 text-amber-900 text-xs rounded-xl px-4 py-3 ${className}`}>
       <Info className="w-4 h-4 flex-shrink-0 mt-0.5" />
       <p>
-        Interest rates and fees shown here are indicative and may be out of date. Lenders change them often,
-        especially after RBI repo rate changes. Check the current rate on the lender’s own website before you apply.
+        Rates are subject to change. Interest rates are the starting rates shown on each lender’s official website on {RATES_CHECKED_ON};
+        fees and features are indicative. Your rate depends on your credit score, income and loan amount.
+        Use each lender’s “Official rate page” link to check the current rate before you apply.
       </p>
     </div>
   );

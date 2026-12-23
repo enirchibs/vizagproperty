@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { RatesNotice, BankInitials } from '../../components/homeloans/RatesNotice';
 import { useParams, Link, Navigate } from 'react-router-dom';
 import { SEOHead } from '../../components/SEOHead';
-import { MOCK_BANKS } from '../../data/mockBanks';
+import { MOCK_BANKS, rateText, RATES_CHECKED_ON } from '../../data/mockBanks';
 import { ArrowLeft, CheckCircle2, ShieldCheck, Clock, Percent, IndianRupee } from 'lucide-react';
 import { LoanLeadModal } from '../../components/homeloans/LoanLeadModal';
 
@@ -68,8 +68,9 @@ export function BankDetailsPage() {
             <div className="bg-white rounded-3xl p-8 shadow-xl border border-gray-100 grid grid-cols-2 md:grid-cols-4 gap-6">
               <div>
                 <p className="text-sm font-semibold text-gray-500 mb-2 flex items-center gap-1.5"><Percent className="w-4 h-4 text-primary-500" /> Interest Rate</p>
-                <p className="text-xl font-black text-gray-900">{bank.interestRate.min}% onwards</p>
-                <p className="text-xs text-gray-400 mt-1">{bank.interestRate.type}</p>
+                <p className="text-xl font-black text-gray-900">{rateText(bank)}</p>
+                <a href={bank.rateUrl} target="_blank" rel="noopener noreferrer" className="text-xs text-primary-700 underline mt-1 inline-block">Official rate page (checked {RATES_CHECKED_ON})</a>
+                {bank.rateNote && <p className="text-xs text-gray-500 mt-1">{bank.rateNote}</p>}
               </div>
               <div>
                 <p className="text-sm font-semibold text-gray-500 mb-2 flex items-center gap-1.5"><ShieldCheck className="w-4 h-4 text-primary-500" /> Processing Fee</p>
@@ -141,13 +142,13 @@ export function BankDetailsPage() {
             <div className="sticky top-24 bg-white rounded-3xl p-6 shadow-xl border border-primary-100">
               <h3 className="text-xl font-black text-gray-900 mb-4">Interested in {bank.name}?</h3>
               <p className="text-gray-600 text-sm mb-6">
-                Apply now through VizagProperty to get exclusive processing fee waivers and priority processing.
+                Share your details and we’ll help you with the application. The lender decides the final rate and fees.
               </p>
               
               <div className="bg-primary-50 p-4 rounded-xl mb-6">
                 <div className="flex items-center justify-between">
-                  <span className="text-sm font-semibold text-gray-600">Current Rate:</span>
-                  <span className="font-black text-primary-700">{bank.interestRate.min}%</span>
+                  <span className="text-sm font-semibold text-gray-600">Published rate:</span>
+                  <span className="font-black text-primary-700">{rateText(bank)}</span>
                 </div>
               </div>
 

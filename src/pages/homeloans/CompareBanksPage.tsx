@@ -1,7 +1,7 @@
 import { useSearchParams, Link, Navigate } from 'react-router-dom';
 import { RatesNotice, BankInitials } from '../../components/homeloans/RatesNotice';
 import { SEOHead } from '../../components/SEOHead';
-import { MOCK_BANKS } from '../../data/mockBanks';
+import { MOCK_BANKS, rateText } from '../../data/mockBanks';
 import { ArrowLeft, CheckCircle2, XCircle } from 'lucide-react';
 
 export function CompareBanksPage() {
@@ -67,7 +67,8 @@ export function CompareBanksPage() {
                   <td className="p-5 bg-gray-50 font-bold text-gray-700 border-r border-gray-200 sticky left-0 z-10">Interest Rate</td>
                   {banksToCompare.map((bank) => (
                     <td key={bank.id} className="p-5 text-center font-black text-gray-900 text-lg">
-                      {bank.interestRate.min}% - {bank.interestRate.max}%
+                      {rateText(bank)}
+                      <a href={bank.rateUrl} target="_blank" rel="noopener noreferrer" className="block text-xs font-normal text-primary-700 underline mt-1">Official rate page</a>
                     </td>
                   ))}
                 </tr>

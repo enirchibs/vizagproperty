@@ -1,4 +1,5 @@
 import { ShieldCheck, Percent, Clock, IndianRupee, CheckCircle2, ChevronRight } from 'lucide-react';
+import { rateText } from '../../data/mockBanks';
 import { BankInitials } from './RatesNotice';
 import { BankOffer } from '../../data/mockBanks';
 
@@ -12,11 +13,6 @@ interface BankCardProps {
 export function BankCard({ bank, onApply, onCompareToggle, isCompared = false }: BankCardProps) {
   return (
     <div className="bg-white rounded-3xl p-6 border border-gray-100 shadow-[0_4px_20px_-4px_rgba(0,0,0,0.05)] hover:shadow-[0_8px_30px_-4px_rgba(15,82,186,0.15)] transition-all duration-300 relative overflow-hidden group">
-      {bank.isRecommended && (
-        <div className="absolute top-0 right-0 bg-gradient-to-r from-green-500 to-emerald-600 text-white text-[10px] font-bold px-4 py-1.5 rounded-bl-2xl uppercase tracking-wider shadow-md">
-          Recommended
-        </div>
-      )}
       
       <div className="flex flex-col md:flex-row gap-6 items-start md:items-center justify-between">
         
@@ -37,8 +33,9 @@ export function BankCard({ bank, onApply, onCompareToggle, isCompared = false }:
             <p className="text-sm font-semibold text-gray-500 mb-1 flex items-center gap-1">
               <Percent className="w-4 h-4 text-primary-500" /> Interest Rate
             </p>
-            <p className="text-lg font-black text-gray-900">{bank.interestRate.min}% - {bank.interestRate.max}%</p>
-            <p className="text-xs text-gray-500">{bank.interestRate.type}</p>
+            <p className="text-lg font-black text-gray-900">{rateText(bank)}</p>
+            <a href={bank.rateUrl} target="_blank" rel="noopener noreferrer" onClick={e => e.stopPropagation()} className="text-xs text-primary-700 underline">Official rate page</a>
+            {bank.rateNote && <p className="text-[11px] text-gray-500 mt-1 max-w-[16rem]">{bank.rateNote}</p>}
           </div>
           
           <div>
